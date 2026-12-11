@@ -27,6 +27,30 @@ inline std::string preset_rig_summary(const MarkIParams& params) {
     return result;
 }
 
+// The browser list shows this many rows; longer lists scroll.
+inline constexpr std::size_t kBrowserVisibleRows = 16;
+
+// First visible row that keeps `selected` on screen, moving the window as little as possible.
+inline std::size_t browser_first_row(std::size_t first, std::size_t selected, std::size_t count) {
+    const auto last_first = count > kBrowserVisibleRows ? count - kBrowserVisibleRows : 0;
+    if (selected < first) { first = selected; }
+    else if (selected >= first + kBrowserVisibleRows) { first = selected + 1 - kBrowserVisibleRows; }
+    return std::min(first, last_first);
+}
+
+// Scroll the window by `rows` (negative = up), clamped to the list.
+inline std::size_t browser_scroll(std::size_t first, int rows, std::size_t count) {
+    const auto last_first = count > kBrowserVisibleRows ? count - kBrowserVisibleRows : 0;
+    if (rows < 0) { return first > static_cast<std::size_t>(-rows) ? first - static_cast<std::size_t>(-rows) : 0; }
+    return std::min(first + static_cast<std::size_t>(rows), last_first);
+}
+
+// Keep the selection inside the visible window after a scroll.
+inline std::size_t browser_clamp_selection(std::size_t selected, std::size_t first, std::size_t count) {
+    if (count == 0) { return 0; }
+    return std::clamp(selected, first, std::min(first + kBrowserVisibleRows, count) - 1);
+}
+
 inline std::string lowercase_ascii(std::string_view text) {
     std::string result(text);
     for (auto& c : result) {

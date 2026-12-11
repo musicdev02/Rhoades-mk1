@@ -27,6 +27,7 @@
 #include <cstring>
 #include <limits>
 #include <numbers>
+#include <optional>
 #include <string>
 #include <utility>
 #include <vector>
@@ -187,12 +188,10 @@ public:
                 }
             } else if (kFavoritesFilter.pointInside(where)) {
                 toggle_favorites_filter();
-            } else if (where.x >= kBrowserRowsLeft && where.x < kBrowserRowsRight &&
-                       where.y >= kBrowserRowsTop &&
-                       where.y < kBrowserRowsTop + kBrowserRowHeight * static_cast<CCoord>(matches_.size())) {
-                const auto row = static_cast<std::size_t>((where.y - kBrowserRowsTop) / kBrowserRowHeight);
-                if (where.x >= kFavoriteColumn) { toggle_favorite(row); }
-                else { load_row(row); }
+            } else if (const auto row = row_at(where.y);
+                       where.x >= kBrowserRowsLeft && where.x < kBrowserRowsRight && row) {
+                if (where.x >= kFavoriteColumn) { toggle_favorite(*row); }
+                else { load_row(*row); }
             } else if (auto* owner = getFrame()) { owner->setFocusView(this); }
             return kMouseDownEventHandledButDontNeedMovedOrUpEvents;
         }
@@ -341,6 +340,13 @@ public:
     }
 
     void onMouseWheelEvent(MouseWheelEvent& event) override {
+        if (browse_open_ && !style_open_ && std::isfinite(event.deltaY) && event.deltaY != 0.0) {
+            event.consumed = true;
+            first_row_ = mark_i_ui::browser_scroll(first_row_, event.deltaY > 0.0 ? -3 : 3, matches_.size());
+            selected_row_ = mark_i_ui::browser_clamp_selection(selected_row_, first_row_, matches_.size());
+            invalid();
+            return;
+        }
         if (!controller_ || browse_open_ || velocity_open_ || dragging_knob_ >= 0 ||
             audition_drag_.active() || !std::isfinite(event.deltaY) || event.deltaY == 0.0) {
             return;
@@ -457,9 +463,11 @@ public:
                 break;
             case VirtualKey::Up:
                 if (selected_row_ > 0) { --selected_row_; }
+                follow_selection();
                 break;
             case VirtualKey::Down:
                 if (selected_row_ + 1 < matches_.size()) { ++selected_row_; }
+                follow_selection();
                 break;
             case VirtualKey::Back:
                 if (!query_.empty()) {
@@ -785,6 +793,18 @@ private:
             std::erase_if(matches_, [&](std::size_t index) { return !favorites_[index]; });
         }
         selected_row_ = 0;
+        first_row_ = 0;
+    }
+
+    void follow_selection() {
+        first_row_ = mark_i_ui::browser_first_row(first_row_, selected_row_, matches_.size());
+    }
+
+    std::optional<std::size_t> row_at(CCoord y) const {
+        if (y < kBrowserRowsTop) { return std::nullopt; }
+        const auto row = first_row_ + static_cast<std::size_t>((y - kBrowserRowsTop) / kBrowserRowHeight);
+        if (row >= matches_.size() || row >= first_row_ + mark_i_ui::kBrowserVisibleRows) { return std::nullopt; }
+        return row;
     }
 
     void open_browser() {
@@ -799,6 +819,7 @@ private:
         update_matches();
         const auto active = std::find(matches_.begin(), matches_.end(), current_preset_index());
         if (active != matches_.end()) { selected_row_ = static_cast<std::size_t>(active - matches_.begin()); }
+        follow_selection();
         setWantsFocus(true);
         if (auto* owner = getFrame()) { owner->setFocusView(this); }
         invalid();
@@ -832,6 +853,7 @@ private:
         if (favorites_only_) {
             update_matches();
             if (!matches_.empty()) { selected_row_ = std::min(row, matches_.size() - 1); }
+            follow_selection();
         }
         invalid();
     }
@@ -868,9 +890,10 @@ private:
         const auto field = query_.empty() ? "Type a name, style, or sound keyword…" : query_;
         draw_text(ctx, CRect(227, 117, 813, 145), field.c_str(), 13.0, title, kLeftText, false);
 
-        for (std::size_t row = 0; row < matches_.size(); ++row) {
+        const auto last_row = std::min(matches_.size(), first_row_ + mark_i_ui::kBrowserVisibleRows);
+        for (std::size_t row = first_row_; row < last_row; ++row) {
             const auto index = matches_[row];
-            const CCoord y = kBrowserRowsTop + static_cast<CCoord>(row) * kBrowserRowHeight;
+            const CCoord y = kBrowserRowsTop + static_cast<CCoord>(row - first_row_) * kBrowserRowHeight;
             const auto& preset = kMarkIPresets[index];
             if (row == selected_row_) {
                 ctx->setFillColor(CColor(87, 66, 38, 255));
@@ -887,6 +910,16 @@ private:
             draw_text(ctx, CRect(kFavoriteColumn, y, kBrowserRowsRight, y + kBrowserRowHeight),
                       favorites_[index] ? "★" : "☆", 13.0,
                       favorites_[index] ? CColor(246, 192, 87, 255) : muted, kCenterText, false);
+        }
+        if (matches_.size() > mark_i_ui::kBrowserVisibleRows) {
+            const auto track = kBrowserRowHeight * static_cast<CCoord>(mark_i_ui::kBrowserVisibleRows);
+            const auto total = static_cast<CCoord>(matches_.size());
+            const auto top = kBrowserRowsTop + track * static_cast<CCoord>(first_row_) / total;
+            ctx->setFillColor(CColor(56, 59, 66, 255));
+            ctx->drawRect(CRect(819, kBrowserRowsTop, 822, kBrowserRowsTop + track), kDrawFilled);
+            ctx->setFillColor(CColor(237, 184, 97, 255));
+            ctx->drawRect(CRect(819, top, 822, top + track * static_cast<CCoord>(mark_i_ui::kBrowserVisibleRows) / total),
+                          kDrawFilled);
         }
         if (matches_.empty()) {
             draw_text(ctx, CRect(226, 155, 815, 185),
@@ -1157,6 +1190,7 @@ private:
     std::string query_;
     std::vector<std::size_t> matches_;
     std::size_t selected_row_ = 0;
+    std::size_t first_row_ = 0;
 };
 
 class MarkIEditor final : public VST3Editor, public VST3EditorDelegate {

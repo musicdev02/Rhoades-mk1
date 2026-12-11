@@ -22,6 +22,7 @@
 #include <iostream>
 #include <mutex>
 #include <numbers>
+#include <optional>
 #include <string>
 #include <string_view>
 #include <thread>
@@ -556,6 +557,16 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
     std::string query;
     std::vector<std::size_t> matches;
     std::size_t selected_row = 0;
+    std::size_t first_row = 0;
+    const auto follow_selection = [&]() {
+        first_row = mark_i_ui::browser_first_row(first_row, selected_row, matches.size());
+    };
+    const auto row_at = [&](double y) -> std::optional<std::size_t> {
+        if (y < row_top) { return std::nullopt; }
+        const auto row = first_row + static_cast<std::size_t>((y - row_top) / row_height);
+        if (row >= matches.size() || row >= first_row + mark_i_ui::kBrowserVisibleRows) { return std::nullopt; }
+        return row;
+    };
 
     auto update_matches = [&]() {
         matches = mark_i_ui::matching_presets(query, styles[style]);
@@ -563,6 +574,7 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
             std::erase_if(matches, [&](const std::size_t index) { return !favorites[index]; });
         }
         selected_row = 0;
+        first_row = 0;
     };
     auto toggle_favorite = [&](std::size_t row) {
         if (row >= matches.size()) { return; }
@@ -574,6 +586,7 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
             const auto previous_row = selected_row;
             update_matches();
             if (!matches.empty()) { selected_row = std::min(previous_row, matches.size() - 1); }
+            follow_selection();
         }
     };
     auto open_browser = [&]() {
@@ -590,6 +603,7 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
         if (active != matches.end()) {
             selected_row = static_cast<std::size_t>(active - matches.begin());
         }
+        follow_selection();
     };
     auto load_row = [&](std::size_t row) {
         if (row >= matches.size()) { return; }
@@ -922,9 +936,10 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
             cairo_fill(cr);
             draw_text(227, 136, query.empty() ? "Type a name, style, or sound keyword…" : query.c_str(),
                       13.0, 0.89, 0.87, 0.81);
-            for (std::size_t row = 0; row < matches.size(); ++row) {
+            const auto last_row = std::min(matches.size(), first_row + mark_i_ui::kBrowserVisibleRows);
+            for (std::size_t row = first_row; row < last_row; ++row) {
                 const auto index = matches[row];
-                const double y = row_top + static_cast<double>(row) * row_height;
+                const double y = row_top + static_cast<double>(row - first_row) * row_height;
                 if (row == selected_row) {
                     cairo_set_source_rgb(cr, 0.34, 0.26, 0.15);
                     cairo_rectangle(cr, 217, y, 606, row_height);
@@ -936,6 +951,17 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
                 draw_text(625, y + 13, preset.category, 11.0, 0.75, 0.74, 0.71);
                 draw_text(799, y + 13, favorites[index] ? "★" : "☆", 14.0,
                           favorites[index] ? 0.98 : 0.65, 0.74, 0.43);
+            }
+            if (matches.size() > mark_i_ui::kBrowserVisibleRows) {
+                const double track = row_height * static_cast<double>(mark_i_ui::kBrowserVisibleRows);
+                const double total = static_cast<double>(matches.size());
+                cairo_set_source_rgb(cr, 0.22, 0.23, 0.26);
+                cairo_rectangle(cr, 819, row_top, 3, track);
+                cairo_fill(cr);
+                cairo_set_source_rgb(cr, 0.93, 0.72, 0.38);
+                cairo_rectangle(cr, 819, row_top + track * static_cast<double>(first_row) / total, 3,
+                                track * static_cast<double>(mark_i_ui::kBrowserVisibleRows) / total);
+                cairo_fill(cr);
             }
             if (matches.empty()) {
                 draw_text(226, 180, favorites_only ? "No matching favorites" : "No matching presets",
@@ -991,6 +1017,12 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
                 }
             } else if (ev.type == ButtonPress &&
                        (ev.xbutton.button == Button4 || ev.xbutton.button == Button5)) {
+                if (browsing && !style_open) {
+                    first_row = mark_i_ui::browser_scroll(first_row, ev.xbutton.button == Button4 ? -3 : 3,
+                                                          matches.size());
+                    selected_row = mark_i_ui::browser_clamp_selection(selected_row, first_row, matches.size());
+                    continue;
+                }
                 if (browsing || touch_open || dragging_knob >= 0 || audition_drag.active()) { continue; }
                 const auto point = panel_view.to_panel(ev.xbutton.x, ev.xbutton.y);
                 if (!panel_view.contains(point)) { continue; }
@@ -1024,11 +1056,9 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
                     } else if (filter_favorites.contains(px, py)) {
                         favorites_only = !favorites_only;
                         update_matches();
-                    } else if (px >= 217 && px < 823 && py >= row_top &&
-                               py < row_top + row_height * static_cast<double>(matches.size())) {
-                        const auto row = static_cast<std::size_t>((py - row_top) / row_height);
-                        if (px >= 792) { toggle_favorite(row); }
-                        else { load_row(row); }
+                    } else if (const auto row = row_at(py); px >= 217 && px < 823 && row) {
+                        if (px >= 792) { toggle_favorite(*row); }
+                        else { load_row(*row); }
                     }
                 } else if (touch_btn.contains(px, py)) {
                     touch_open = !touch_open;
@@ -1117,10 +1147,7 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
                 }
             } else if (ev.type == MotionNotify && browsing && !style_open && !(ev.xmotion.state & Button1Mask)) {
                 const auto [x, y] = panel_view.to_panel(ev.xmotion.x, ev.xmotion.y);
-                if (x >= 217 && x < 823 && y >= row_top &&
-                    y < row_top + row_height * static_cast<double>(matches.size())) {
-                    selected_row = static_cast<std::size_t>((y - row_top) / row_height);
-                }
+                if (const auto row = row_at(y); x >= 217 && x < 823 && row) { selected_row = *row; }
             } else if (ev.type == MotionNotify && (ev.xmotion.state & Button1Mask)) {
                 if (touch_drag) {
                     set_touch_from_y(panel_view.to_panel(ev.xmotion.x, ev.xmotion.y).y);
@@ -1186,8 +1213,13 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
                     else if (ks == XK_F4) {
                         favorites_only = !favorites_only;
                         update_matches();
-                    } else if (ks == XK_Up && selected_row > 0) { --selected_row; }
-                    else if (ks == XK_Down && selected_row + 1 < matches.size()) { ++selected_row; }
+                    } else if (ks == XK_Up && selected_row > 0) {
+                        --selected_row;
+                        follow_selection();
+                    } else if (ks == XK_Down && selected_row + 1 < matches.size()) {
+                        ++selected_row;
+                        follow_selection();
+                    }
                     else if (ks == XK_Return || ks == XK_KP_Enter) { load_row(selected_row); }
                     else if (ks == XK_BackSpace && !query.empty()) {
                         query.pop_back();
@@ -1294,8 +1326,8 @@ void print_usage() {
         << "Fender Rhodes Mark I Standalone 73\n"
         << "Usage:\n"
         << "  rhodes_mark_i_standalone                       Launch interactive standalone instrument\n"
-        << "  rhodes_mark_i_standalone --list-presets        List all 16 factory presets\n"
-        << "  rhodes_mark_i_standalone --preset <0..15>      Select initial preset\n"
+        << "  rhodes_mark_i_standalone --list-presets        List all factory presets\n"
+        << "  rhodes_mark_i_standalone --preset <index>      Select initial preset\n"
         << "  rhodes_mark_i_standalone --render-demo <wav>   Render 11s stereo WAV showcase\n"
         << "  rhodes_mark_i_standalone --headless-test       Run non-interactive verification\n"
         << "  rhodes_mark_i_standalone --gui-smoke-test      Launch GUI for 5 frames and exit cleanly\n";

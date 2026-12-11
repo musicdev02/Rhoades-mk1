@@ -14,7 +14,7 @@ struct MarkIPreset {
     MarkIParams params;
 };
 
-inline constexpr std::size_t kMarkIPresetCount = 16;
+inline constexpr std::size_t kMarkIPresetCount = 21;
 
 inline constexpr std::array<MarkIPreset, kMarkIPresetCount> kMarkIPresets{{
     {
@@ -128,6 +128,41 @@ inline constexpr std::array<MarkIPreset, kMarkIPresetCount> kMarkIPresets{{
         "Wide-dynamic direct Stage 73 with balanced bell/bark and transparent room sheen.",
         {0.77, 0.48, 0.56, 0.50, 0.26, 0.58, 0.52, 0.50, 0.52, 0.05,
          CabinetMode::DirectDI, false, 0.00, 0.40, 1.00, 0.00, 0.25, 0.00, 0.35, 0.50, 0.16, 0.44}
+    },
+    {
+        "Late-Night Trio",
+        "Jazz",
+        "Rounded Suitcase tone with a slow, shallow pan and a short room for brushes and upright bass.",
+        {0.64, 0.45, 0.42, 0.45, 0.30, 0.62, 0.50, 0.58, 0.46, 0.12,
+         CabinetMode::Suitcase4x12, true, 0.22, 0.30, 1.00, 0.00, 0.25, 0.00, 0.35, 0.50, 0.20, 0.50}
+    },
+    {
+        "Crate-Digger Keys",
+        "Lo-Fi",
+        "Dark sampled-record character: rolled-off top, heavy key noise, saturated preamp and mono tremolo.",
+        {0.70, 0.62, 0.30, 0.38, 0.60, 0.50, 0.46, 0.62, 0.32, 0.42,
+         CabinetMode::Suitcase4x12, true, 0.30, 0.36, 0.00, 0.12, 0.40, 0.00, 0.35, 0.50, 0.18, 0.40}
+    },
+    {
+        "Open Stage Ballad",
+        "Ballad",
+        "Clear DI Stage with lifted tine shimmer, long sustain, light chorus and a spacious plate.",
+        {0.76, 0.40, 0.66, 0.58, 0.25, 0.72, 0.55, 0.52, 0.60, 0.06,
+         CabinetMode::DirectDI, false, 0.00, 0.40, 1.00, 0.20, 0.24, 0.00, 0.35, 0.50, 0.34, 0.70}
+    },
+    {
+        "Overdriven Fusion Stack",
+        "Jazz",
+        "Hard hammers into a hot Twin preamp with slow phasing for biting, sustained lead lines.",
+        {0.84, 0.84, 0.56, 0.74, 0.30, 0.48, 0.40, 0.50, 0.62, 0.62,
+         CabinetMode::TwinTubeAmp, false, 0.00, 0.40, 1.00, 0.10, 0.30, 0.28, 0.30, 0.50, 0.16, 0.36}
+    },
+    {
+        "Dream Pop Shimmer",
+        "FX / Ambient",
+        "Glassy DI bells through slow stereo pan, deep chorus, gentle phasing and a long hall-like tail.",
+        {0.80, 0.34, 0.74, 0.56, 0.18, 0.76, 0.55, 0.50, 0.62, 0.08,
+         CabinetMode::DirectDI, true, 0.34, 0.20, 1.00, 0.46, 0.22, 0.18, 0.16, 0.40, 0.56, 0.90}
     },
 }};
 

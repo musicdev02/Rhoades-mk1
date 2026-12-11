@@ -786,7 +786,7 @@ void run(const char* bundle, std::string_view selector) {
         // with chorus off and must not inherit Suitcase's remembered 0.14.
         click(605, 7);
         click(879, 30, 35);
-        require(host.last_mark_i_preset == 1.0 / 15.0, "next preset not loaded");
+        require(host.last_mark_i_preset == 1.0 / 20.0, "next preset not loaded");
         click(605, 31);
         require(host.last_mark_i_parameter[15] == 0.18, "chorus inherited wet mix from prior preset");
         fixture.finish();
@@ -890,9 +890,9 @@ void run(const char* bundle, std::string_view selector) {
             require(host.last_mark_i_preset == expected, "resized search loaded wrong preset");
         };
         fixture.resize_mark_i(780, 420);
-        choose("dirty twin", 0.75, 1, 7.0 / 15.0);
+        choose("dirty twin", 0.75, 1, 7.0 / 20.0);
         fixture.resize_mark_i(1248, 672);
-        choose("gospel warmth", 1.2, 2, 9.0 / 15.0);
+        choose("gospel warmth", 1.2, 2, 9.0 / 20.0);
         fixture.resize_mark_i(1040, 560);
         fixture.finish();
         return;
@@ -920,7 +920,7 @@ void run(const char* bundle, std::string_view selector) {
         for (const char c : std::string_view{"dirty twin"}) { fixture.key(static_cast<xcb_keysym_t>(c)); }
         fixture.key(XK_Return);
         host.until([&] { return host.mark_i_preset_edits == 1; }, "search did not load a preset");
-        require(host.last_mark_i_preset == 7.0 / 15.0, "search loaded the wrong factory preset");
+        require(host.last_mark_i_preset == 7.0 / 20.0, "search loaded the wrong factory preset");
         fixture.await_pixel(210, 88, {36, 38, 46}, false);
         require(host.begins == 23 && host.performs == 23 && host.ends == 23,
                 "factory load did not balance preset and parameter edits");
@@ -930,9 +930,17 @@ void run(const char* bundle, std::string_view selector) {
         host.pump();
         click(350, 163);
         host.until([&] { return host.mark_i_preset_edits == 2; }, "search row click did not load a preset");
-        require(host.last_mark_i_preset == 9.0 / 15.0, "search row click loaded the wrong preset");
+        require(host.last_mark_i_preset == 9.0 / 20.0, "search row click loaded the wrong preset");
         require(host.begins == 23 && host.performs == 23 && host.ends == 23,
                 "mouse factory load did not balance edits");
+        // 21 presets overflow the 16-row list: the keyboard keeps the selection
+        // visible and row clicks map through the scrolled window.
+        click(402, 28);
+        for (int i = 0; i < 11; ++i) { fixture.key(XK_Down); }
+        fixture.await_pixel(218, 430, {87, 66, 38});
+        click(350, 163);
+        host.until([&] { return host.mark_i_preset_edits == 3; }, "scrolled row click did not load a preset");
+        require(host.last_mark_i_preset == 5.0 / 20.0, "scrolled row click loaded the wrong preset");
         // Seed the standalone-compatible file, then change it from the
         // real editor. The test uses its own XDG directory.
         char directory[] = "/tmp/rhodes-mark-i-favorites-XXXXXX";
@@ -951,8 +959,8 @@ void run(const char* bundle, std::string_view selector) {
         click(402, 28);
         click(690, 98);
         fixture.key(XK_Return);
-        host.until([&] { return host.mark_i_preset_edits == 3; }, "shared favorite did not load");
-        require(host.last_mark_i_preset == 7.0 / 15.0, "favorites filter loaded the wrong row");
+        host.until([&] { return host.mark_i_preset_edits == 4; }, "shared favorite did not load");
+        require(host.last_mark_i_preset == 7.0 / 20.0, "favorites filter loaded the wrong row");
 
         click(402, 28);
         for (const char c : std::string_view{"gospel warmth"}) { fixture.key(static_cast<xcb_keysym_t>(c)); }
@@ -960,8 +968,8 @@ void run(const char* bundle, std::string_view selector) {
         click(808, 163);
         std::string saved;
         { std::ifstream in{file}; std::getline(in, saved); }
-        require(saved == "0000000101000000", "starring a preset did not preserve shared favorites");
-        require(host.mark_i_preset_edits == 3, "starring a preset loaded it");
+        require(saved == "000000010100000000000", "starring a preset did not preserve shared favorites");
+        require(host.mark_i_preset_edits == 4, "starring a preset loaded it");
         require(fixture.view->removed() == sdk::kResultOk, "favorite browser close failed");
         fixture.require_closed("favorite browser left a native child");
         fixture.attach();
@@ -970,17 +978,17 @@ void run(const char* bundle, std::string_view selector) {
         host.pump();
         fixture.key(XK_Down);
         fixture.key(XK_Return);
-        host.until([&] { return host.mark_i_preset_edits == 4; }, "saved favorite lost after reopening");
-        require(host.last_mark_i_preset == 9.0 / 15.0, "reopened favorites list is wrong");
+        host.until([&] { return host.mark_i_preset_edits == 5; }, "saved favorite lost after reopening");
+        require(host.last_mark_i_preset == 9.0 / 20.0, "reopened favorites list is wrong");
         click(402, 28);
         fixture.key(XK_F5);
         fixture.key(XK_Down);
         fixture.key(XK_Return);
         host.pump();
-        require(host.mark_i_preset_edits == 4, "choosing a style loaded a preset");
+        require(host.mark_i_preset_edits == 5, "choosing a style loaded a preset");
         fixture.key(XK_Return);
-        host.until([&] { return host.mark_i_preset_edits == 5; }, "style-filtered row did not load");
-        require(host.last_mark_i_preset == 3.0 / 15.0, "style filter did not select Ballad");
+        host.until([&] { return host.mark_i_preset_edits == 6; }, "style-filtered row did not load");
+        require(host.last_mark_i_preset == 3.0 / 20.0, "style filter did not select Ballad");
         const auto user = cleanup.directory / "fender-rhoades" / "user-sound-v1";
         {
             std::ofstream out{user};
@@ -1005,7 +1013,7 @@ void run(const char* bundle, std::string_view selector) {
         click(160, 395);
         host.until([&] { return host.group_ends == groups_before_user + 2; }, "user recall did not close group");
         require(host.group_begins == groups_before_user + 2 && host.begins == 23 && host.performs == 23 && host.ends == 23 &&
-                host.last_mark_i_preset == 7.0 / 15.0, "user recall did not publish the full grouped sound");
+                host.last_mark_i_preset == 7.0 / 20.0, "user recall did not publish the full grouped sound");
         for (vst::ParamID id = 0; id < 22; ++id) {
             const auto expected = id == 10 ? 0.5 : id == 11 ? 0.0 : 0.37;
             require(controller.getParamNormalized(id) == expected &&
@@ -1037,7 +1045,7 @@ void run(const char* bundle, std::string_view selector) {
         host.until([&] { return host.group_ends == groups_before_factory + 1; },
                    "refused factory preset did not close group");
         require(host.begins == 23 && host.ends == 23 && host.performs == 1 &&
-                controller.getParamNormalized(Host::mark_i_preset_id) == 7.0 / 15.0 &&
+                controller.getParamNormalized(Host::mark_i_preset_id) == 7.0 / 20.0 &&
                 controller.getParamNormalized(0) == 0.41,
                 "refused factory preset changed the editor");
         host.reject_mark_i_perform = false;

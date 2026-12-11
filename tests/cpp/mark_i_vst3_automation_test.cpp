@@ -68,9 +68,9 @@ Render<Sample> render(bool split, bool preset_first) {
             require(queue && queue->addPoint(frame - begin, value, index) == kResultOk,
                     "add automation point");
         };
-        if (preset_first) { param(kParamPreset, preset_at, 2.0 / 15.0); }
+        if (preset_first) { param(kParamPreset, preset_at, 2.0 / 20.0); }
         param(volume, preset_at, 0.43);
-        if (!preset_first) { param(kParamPreset, preset_at, 2.0 / 15.0); }
+        if (!preset_first) { param(kParamPreset, preset_at, 2.0 / 20.0); }
         param(kParamExpression, mute_at, 0.0);
         param(kParamExpression, restore_at, 1.0);
         param(kParamSustain, release_at, 0.25);

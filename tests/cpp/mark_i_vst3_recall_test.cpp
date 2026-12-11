@@ -148,7 +148,7 @@ void exercise(const char* path) {
         require(component_state(*component) == expected, "processor did not write canonical state");
     };
     accepts(valid, valid);
-    require(controller->getParamNormalized(preset_id) == 7.0 / 15.0 &&
+    require(controller->getParamNormalized(preset_id) == 7.0 / 20.0 &&
             controller->getParamNormalized(6) == 0.25, "preset/velocity not recalled");
 
     corrupt = valid;
@@ -157,7 +157,7 @@ void exercise(const char* path) {
     param(corrupt, 10, 0.3);
     param(corrupt, 11, 0.7);
     auto canonical = valid;
-    put(canonical, 8, 4, 15);
+    put(canonical, 8, 4, 20);
     param(canonical, 0, 0.0);
     param(canonical, 10, 0.5);
     param(canonical, 11, 1.0);

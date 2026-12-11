@@ -17,10 +17,20 @@ int main() {
     const auto& styles = rhodes::mark_i_ui::preset_styles();
     if (styles.empty() || !styles.front().empty() || !std::is_sorted(styles.begin(), styles.end()) ||
         std::adjacent_find(styles.begin(), styles.end()) != styles.end() ||
-        rhodes::mark_i_ui::matching_presets("", "Ballad") != std::vector<std::size_t>{3} ||
+        rhodes::mark_i_ui::matching_presets("", "Ballad") != std::vector<std::size_t>{3, 18} ||
         rhodes::mark_i_ui::matching_presets("warmth", "Soul / R&B") != std::vector<std::size_t>{9} ||
         !rhodes::mark_i_ui::matching_presets("dirty twin", "Ballad").empty()) {
         std::cerr << "Style filters lost exact categories or stopped composing with search\n";
+        return 1;
+    }
+    namespace ui = rhodes::mark_i_ui;
+    if (ui::browser_first_row(0, 15, 21) != 0 || ui::browser_first_row(0, 20, 21) != 5 ||
+        ui::browser_first_row(5, 3, 21) != 3 || ui::browser_first_row(9, 9, 12) != 0 ||
+        ui::browser_scroll(0, 3, 21) != 3 || ui::browser_scroll(4, 3, 21) != 5 ||
+        ui::browser_scroll(2, -3, 21) != 0 || ui::browser_scroll(0, 3, 10) != 0 ||
+        ui::browser_clamp_selection(0, 5, 21) != 5 || ui::browser_clamp_selection(20, 0, 21) != 15 ||
+        ui::browser_clamp_selection(3, 0, 0) != 0) {
+        std::cerr << "Preset browser scrolling lost the selection or left the list\n";
         return 1;
     }
     const auto classic = rhodes::mark_i_ui::preset_rig_summary(rhodes::kMarkIPresets[0].params);

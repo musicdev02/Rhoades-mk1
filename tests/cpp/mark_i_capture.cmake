@@ -22,7 +22,7 @@ if(rig STREQUAL dry OR dry STREQUAL baseline)
     message(FATAL_ERROR "Preset voicing or rig selection did not change the capture")
 endif()
 file(REMOVE "${OUT}/invalid.wav")
-execute_process(COMMAND "${CAPTURE}" "${OUT}/events.tsv" 4800 "${OUT}/invalid.wav" --preset 16
+execute_process(COMMAND "${CAPTURE}" "${OUT}/events.tsv" 4800 "${OUT}/invalid.wav" --preset 21
     RESULT_VARIABLE status OUTPUT_QUIET ERROR_QUIET)
 if(status EQUAL 0 OR EXISTS "${OUT}/invalid.wav")
     message(FATAL_ERROR "Invalid preset must fail before writing the WAV")
