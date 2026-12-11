@@ -422,10 +422,10 @@ void test_effect_delay_timing_across_rates() {
 void test_damper_pulse_matches_direct_sine() {
     constexpr std::array sample_frames{767U, 1007U, 1149U, 2601U};
     constexpr std::array<rhodes::MarkIStereoFrame, 4> reference{{
-        {0.18551800374903199, 0.21769961132845045},
-        {-0.01310738476693606, -0.02218750287569048},
-        {-0.15879718718703997, -0.18207024690154136},
-        {-0.14766974405418043, -0.16348952055829422},
+        {0.26702329264603042, 0.31289266420546952},
+        {-0.090837635167190539, -0.10698561761018199},
+        {-0.024798632807998981, -0.018185592427713004},
+        {-0.094818385608057443, -0.094831636229030528},
     }};
     rhodes::MarkIEngine engine;
     require(engine.prepare(96000.0), "prepare damper pulse reference");
@@ -454,22 +454,22 @@ void test_hammer_pulse_matches_direct_sine() {
     // and damper release at the supported rate endpoints.
     constexpr std::array sample_frames{13, 37, 79, 151, 257, 421, 701, 1023};
     constexpr std::array<rhodes::MarkIStereoFrame, 16> reference{{
-        {0.00808782508036614, 0.00815840264856653},
-        {0.04911979354576095, 0.05034884847949435},
-        {0.03393784119968921, 0.03577201590978533},
-        {0.03319791486877421, 0.03668063874782007},
-        {-0.07439325738211827, -0.08872140746445759},
-        {-0.02478512577637005, -0.02966495957857617},
-        {-0.08214281186932776, -0.11836883277462147},
-        {-0.12967626806187382, -0.14196733591707045},
-        {5.05061475872237e-6, 5.05793442208882e-6},
-        {0.00145072329063724, 0.00145671517183700},
-        {0.01195936529587912, 0.01206507109292201},
-        {0.01357270789223822, 0.01380287786294684},
-        {0.09779297138701749, 0.10063054364541389},
-        {0.11172348572286472, 0.11707425623318628},
-        {-0.06098924465073811, -0.06590708239486695},
-        {-0.06790632446156085, -0.07597606712949435},
+        {-0.11867718998200071, -0.11971281419327583},
+        {-0.11832808517482851, -0.12128884104095124},
+        {0.16222326554521838, 0.17099064144580953},
+        {0.12072126202719891, 0.13338587736923477},
+        {-0.22894641317459882, -0.26560809789539747},
+        {0.08979360132811201, 0.13774576711305361},
+        {0.013061474971102011, 0.020204874475684895},
+        {-0.12432104405865251, -0.16498696485151648},
+        {0.00026328099208073328, 0.00026366255518243037},
+        {0.037147691356992175, 0.037301121411429931},
+        {-0.11626108788880984, -0.11728869016169928},
+        {-0.12855277358535369, -0.13073280931334383},
+        {0.20837197167032348, 0.21441811709215658},
+        {0.22877666693567045, 0.23973346294833295},
+        {0.11038732793645174, 0.11928835582929087},
+        {-0.18224398117156371, -0.20390119855882957},
     }};
     std::size_t reference_index = 0;
     rhodes::MarkIEngine engine;
@@ -491,6 +491,47 @@ void test_hammer_pulse_matches_direct_sine() {
                 ++probe;
             }
         }
+    }
+}
+
+double dry_attack_peak(rhodes::MarkIEngine& eng, int midi, double velocity) {
+    rhodes::MarkIParams p;
+    p.cabinet = rhodes::CabinetMode::DirectDI;
+    p.vibrato_on = false;
+    p.vibrato_depth = p.damper_noise = p.drive = 0.0;
+    p.chorus_mix = p.phaser_mix = p.reverb_mix = 0.0;
+    p.bass = p.treble = 0.5;
+    eng.reset();
+    eng.set_params(p);
+    eng.note_on(midi, velocity);
+    double peak = 0.0;
+    for (int i = 0; i < 3840; ++i) { // first 80 ms at 48 kHz
+        const auto f = eng.process_sample();
+        peak = std::max(peak, std::abs(f.left));
+    }
+    return 20.0 * std::log10(std::max(peak, 1e-12));
+}
+
+void test_keyboard_level_balance() {
+    // The open-loop hammer pulse once outlasted a treble period and cancelled
+    // its own fundamental: C7 sat ~31 dB below the bass. The top octave may be
+    // quieter than the bass, but bounded, and no key may collapse.
+    rhodes::MarkIEngine eng;
+    require(eng.prepare(48000.0), "prepare balance test");
+    for (const double velocity : {0.3, 0.7, 1.0}) {
+        const double bass = dry_attack_peak(eng, 36, velocity);
+        double previous = bass;
+        for (int midi = 40; midi <= rhodes::kMarkIMaxMidi; midi += 4) {
+            const double level = dry_attack_peak(eng, midi, velocity);
+            require(level > bass - 12.0, "no register falls more than 12 dB below the bass");
+            require(level < previous + 3.0, "level never jumps up across the keyboard");
+            previous = level;
+        }
+    }
+    // Strike velocity spans a useful dynamic range in every register.
+    for (const int midi : {36, 60, 84, 100}) {
+        const double range = dry_attack_peak(eng, midi, 1.0) - dry_attack_peak(eng, midi, 0.1);
+        require(range > 14.0 && range < 30.0, "velocity range between 14 and 30 dB");
     }
 }
 
@@ -561,6 +602,7 @@ int main() {
         test_effect_delay_timing_across_rates();
         test_damper_pulse_matches_direct_sine();
         test_hammer_pulse_matches_direct_sine();
+        test_keyboard_level_balance();
         test_held_key_remains_active_until_released();
         test_sustain_retrigger_and_realtime_speed();
         std::cout << "All MarkIEngine tests passed.\n";

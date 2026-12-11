@@ -8,6 +8,9 @@ namespace rhodes {
 namespace {
 
 inline constexpr double kTwoPi = 2.0 * std::numbers::pi;
+// Synthetic voicing constant: upper bound of hammer contact, in fundamental
+// periods (about half a period of a tine loaded by a similar hammer mass).
+inline constexpr double kContactPeriods = 0.7;
 
 [[nodiscard]] inline double flush_denormal(double v) noexcept {
     return std::abs(v) < 1.0e-22 ? 0.0 : v;
@@ -199,8 +202,16 @@ void MarkIEngine::note_on(int midi_note, double velocity) noexcept {
     const double eff_hardness = std::clamp(
         0.55 * v.zone_hardness + 0.45 * params_.hardness, 0.05, 1.0);
 
-    // Finite-duration Hertzian contact time: 3.1ms (soft bass) down to 0.55ms (hard treble)
-    const double contact_ms = (2.9 - 1.75 * eff_hardness) * (1.25 - 0.65 * vel);
+    // Finite-duration contact. The tip material sets the time for a slow
+    // tine; a short treble tine swings away from the hammer after roughly
+    // half a period of the hammer-loaded tine. An open-loop pulse longer than
+    // that keeps pushing through the return swing and cancels its own
+    // fundamental (the old pulse sat near the Hann-pulse null at C7). Cap
+    // it smoothly at kContactPeriods fundamental periods.
+    const double material_ms = (2.9 - 1.75 * eff_hardness) * (1.25 - 0.65 * vel);
+    const double tine_limit_ms = 1000.0 * kContactPeriods / v.fundamental_hz;
+    const double ratio = material_ms / tine_limit_ms;
+    const double contact_ms = material_ms / std::sqrt(1.0 + ratio * ratio);
     const double contact_samples = std::max(8.0, contact_ms * 0.001 * internal_rate_hz_);
     v.strike_phase = 0.0;
     v.strike_inc = std::numbers::pi / contact_samples;
@@ -208,7 +219,9 @@ void MarkIEngine::note_on(int midi_note, double velocity) noexcept {
     v.strike_cosine = 1.0;
     v.strike_step_sine = std::sin(v.strike_inc);
     v.strike_step_cosine = std::cos(v.strike_inc);
-    v.strike_amp = (0.14 + 0.86 * vel) * (1.12 - 0.28 * reg);
+    // A small floor keeps the softest strike audible; ppp to fff spans ~24 dB
+    // in strike amplitude before the pickup nonlinearity adds bark.
+    v.strike_amp = (0.06 + 0.94 * vel) * (1.12 - 0.28 * reg);
 
     // Velocity- and hardness-dependent modal excitation weights:
     // Soft strikes favor the warm fundamental; hard strikes wake up bell & overtones!
