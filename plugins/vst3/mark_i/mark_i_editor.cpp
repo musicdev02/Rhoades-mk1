@@ -8,6 +8,7 @@
 #include "rhodes/mark_i_knob_drag.hpp"
 #include "rhodes/mark_i_presets.hpp"
 #include "rhodes/mark_i_preset_search.hpp"
+#include "rhodes/mark_i_settings.hpp"
 #include "rhodes/mark_i_favorites.hpp"
 #include "rhodes/mark_i_user_sound.hpp"
 
@@ -204,6 +205,7 @@ public:
         if (velocity_open_ && where.y < keyboard_rect_.top) {
             if (kCloseVelocity.pointInside(where) || !kVelocityPanel.pointInside(where)) {
                 close_velocity();
+            } else if (click_tuning(where)) {
             } else if (kVelocityGraph.pointInside(where)) {
                 const SharedPointer<MarkIPanelView> keep_alive{this};
                 const Steinberg::IPtr<MarkIController> owner{controller_};
@@ -575,6 +577,61 @@ private:
         {647, 151, 806, 181}, {647, 193, 806, 223}, {647, 235, 806, 265}
     }};
     static constexpr auto kVelocityParam = static_cast<Steinberg::Vst::ParamID>(MarkIParamId::VelocityCurve);
+    // Global tuning row under the graph: steppers around a value that resets on click.
+    static inline const CRect kTuneDown{318, 362, 344, 388};
+    static inline const CRect kTuneValue{348, 362, 464, 388};
+    static inline const CRect kTuneUp{468, 362, 494, 388};
+    static inline const CRect kBendDown{604, 362, 630, 388};
+    static inline const CRect kBendValue{634, 362, 712, 388};
+    static inline const CRect kBendUp{716, 362, 742, 388};
+
+    [[nodiscard]] double setting_value(Steinberg::Vst::ParamID id, double fallback) const {
+        return controller_ == nullptr ? fallback : controller_->getParamNormalized(id);
+    }
+
+    bool click_tuning(const CPoint& where) {
+        const double cents = mark_i_tune_cents(setting_value(kParamTune, 0.5));
+        const int bend = mark_i_bend_semitones(setting_value(kParamBendRange, kMarkIDefaultBendNormalized));
+        if (kTuneDown.pointInside(where)) {
+            set_param_id_via_controller(kParamTune, mark_i_tune_normalized(mark_i_ui::step_tune_cents(cents, -1)));
+        } else if (kTuneUp.pointInside(where)) {
+            set_param_id_via_controller(kParamTune, mark_i_tune_normalized(mark_i_ui::step_tune_cents(cents, 1)));
+        } else if (kTuneValue.pointInside(where)) {
+            set_param_id_via_controller(kParamTune, 0.5);
+        } else if (kBendDown.pointInside(where)) {
+            set_param_id_via_controller(kParamBendRange, mark_i_bend_normalized(bend - 1));
+        } else if (kBendUp.pointInside(where)) {
+            set_param_id_via_controller(kParamBendRange, mark_i_bend_normalized(bend + 1));
+        } else if (kBendValue.pointInside(where)) {
+            set_param_id_via_controller(kParamBendRange, kMarkIDefaultBendNormalized);
+        } else {
+            return false;
+        }
+        return true;
+    }
+
+    void draw_tuning(CDrawContext* ctx) const {
+        const CColor gold(205, 173, 115, 255), light(242, 228, 196, 255), amber(247, 185, 81, 255);
+        const double cents = mark_i_tune_cents(setting_value(kParamTune, 0.5));
+        const int bend = mark_i_bend_semitones(setting_value(kParamBendRange, kMarkIDefaultBendNormalized));
+        const auto value_box = [&](const CRect& r, const char* text, bool changed) {
+            ctx->setFillColor(CColor(16, 19, 25, 255));
+            ctx->drawRect(r, kDrawFilled);
+            draw_text(ctx, r, text, 11.5, changed ? amber : light, kCenterText, true);
+        };
+        char tune_text[32]{};
+        std::snprintf(tune_text, sizeof(tune_text), "A4 = %.1f Hz", mark_i_a4_hz(cents));
+        char bend_text[16]{};
+        std::snprintf(bend_text, sizeof(bend_text), "\u00B1%d st", bend);
+        draw_text(ctx, CRect(217, 362, 314, 388), "MASTER TUNE", 10.5, gold, kLeftText, true);
+        draw_button(ctx, kTuneDown, "-", false);
+        value_box(kTuneValue, tune_text, cents != 0.0);
+        draw_button(ctx, kTuneUp, "+", false);
+        draw_text(ctx, CRect(512, 362, 600, 388), "BEND RANGE", 10.5, gold, kLeftText, true);
+        draw_button(ctx, kBendDown, "-", false);
+        value_box(kBendValue, bend_text, bend != kMarkIDefaultBendSemitones);
+        draw_button(ctx, kBendUp, "+", false);
+    }
 
     void focus_knob(int index) {
         focused_knob_ = index;
@@ -633,7 +690,7 @@ private:
         ctx->drawRect(CRect(0, 68, kEditorWidth, 410), kDrawFilled);
         ctx->setFillColor(CColor(36, 38, 46, 255));
         ctx->drawRect(kVelocityPanel, kDrawFilled);
-        draw_text(ctx, CRect(217, 86, 640, 112), "VELOCITY RESPONSE", 14.0, light, kLeftText, true);
+        draw_text(ctx, CRect(217, 86, 640, 112), "VELOCITY & TUNING", 14.0, light, kLeftText, true);
         draw_button(ctx, kCloseVelocity, "CLOSE", false);
 
         const auto graph = kVelocityGraph;
@@ -674,9 +731,9 @@ private:
         char readout[64]{};
         std::snprintf(readout, sizeof(readout), "Midpoint: %.0f%%", midpoint * 100.0);
         draw_text(ctx, CRect(647, 277, 806, 304), readout, 12.0, light, kCenterText, true);
-        draw_text(ctx, CRect(217, 365, 823, 390),
-                  "Drag the curve midpoint  ·  Up/Down: adjust  ·  Home: natural  ·  Esc: close",
-                  11.0, muted, kLeftText, false);
+        draw_text(ctx, CRect(647, 306, 806, 324), "Drag the midpoint", 10.5, muted, kCenterText, false);
+        draw_text(ctx, CRect(647, 324, 806, 342), "Up/Down · Home · Esc", 10.5, muted, kCenterText, false);
+        draw_tuning(ctx);
     }
 
 #if defined(__linux__)
@@ -926,9 +983,12 @@ private:
     }
 
     void set_param_via_controller(MarkIParamId id, double target) {
+        set_param_id_via_controller(static_cast<Steinberg::Vst::ParamID>(id), target);
+    }
+
+    void set_param_id_via_controller(Steinberg::Vst::ParamID parameter, double target) {
         const SharedPointer<MarkIPanelView> keep_alive{this};
         const Steinberg::IPtr<MarkIController> owner{controller_};
-        const auto parameter = static_cast<Steinberg::Vst::ParamID>(id);
         const double previous = owner->getParamNormalized(parameter);
         if (previous == target || owner->beginEdit(parameter) != Steinberg::kResultOk) { return; }
         if (owner->setParamNormalized(parameter, target) == Steinberg::kResultOk &&

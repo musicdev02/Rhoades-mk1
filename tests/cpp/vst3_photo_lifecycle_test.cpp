@@ -203,7 +203,7 @@ public:
     sdk::uint32 reference_count() const { return references_; }
 private:
     bool accepts(vst::ParamID id) const {
-        return id == 0 || (accept_mark_i_preset && (id < 22 || id == mark_i_preset_id));
+        return id == 0 || (accept_mark_i_preset && (id < 22 || id == mark_i_preset_id || id == 205 || id == 206));
     }
     sdk::tresult callback(Stage stage) {
         order.push_back(stage);
@@ -823,6 +823,21 @@ void run(const char* bundle, std::string_view selector) {
         host.until([&] { return host.mark_i_velocity_edits == 5; }, "natural keyboard edit missing");
         require(host.last_mark_i_velocity == 0.5, "Home should restore the natural curve");
         require(host.begins == 4 && host.performs == 5 && host.ends == 4, "velocity edits not balanced");
+        // Global tuning steppers: +0.5 Hz on A4, +1 bend semitone, then click
+        // each value to reset. Each click is one balanced host edit.
+        auto& tuning = fixture.mark_i_controller();
+        constexpr vst::ParamID tune_id = 205, bend_id = 206;
+        click(481, 375);
+        const double cents = 1200.0 * std::log2(440.5 / 440.0);
+        require(std::abs(tuning.getParamNormalized(tune_id) - (0.5 + cents / 200.0)) < 1e-12,
+                "tune up did not raise A4 by 0.5 Hz");
+        click(729, 375);
+        require(tuning.getParamNormalized(bend_id) == 3.0 / 12.0, "bend up did not add a semitone");
+        click(406, 375);
+        require(tuning.getParamNormalized(tune_id) == 0.5, "clicking the tune value did not reset A440");
+        click(673, 375);
+        require(tuning.getParamNormalized(bend_id) == 2.0 / 12.0, "clicking the bend value did not reset it");
+        require(host.begins == 8 && host.performs == 9 && host.ends == 8, "tuning edits not balanced");
         auto& controller = fixture.mark_i_controller();
         host.reset_counts();
         host.reject_mark_i_perform = true;
