@@ -1,9 +1,31 @@
 #pragma once
 
+#include "rhodes/mark_i_params.hpp"
+
 #include <algorithm>
 #include <cmath>
+#include <numbers>
+#include <utility>
 
 namespace rhodes::mark_i_ui {
+
+// Knob sweep shared by both editors: 270 degrees, 0 at seven o'clock.
+// Returns screen radians (y down) for drawing with cos/sin.
+[[nodiscard]] inline double knob_angle(double normalized) noexcept {
+    return (-225.0 + 270.0 * std::clamp(normalized, 0.0, 1.0)) * (std::numbers::pi / 180.0);
+}
+
+// Cut/boost controls draw their value arc from the centre detent.
+[[nodiscard]] constexpr bool knob_bipolar(MarkIParamId id) noexcept {
+    return id == MarkIParamId::Bass || id == MarkIParamId::Treble;
+}
+
+// Arc endpoints for a value, as normalized knob positions.
+[[nodiscard]] inline std::pair<double, double> knob_value_arc(MarkIParamId id, double value) noexcept {
+    const double v = std::clamp(value, 0.0, 1.0);
+    if (!knob_bipolar(id)) { return {0.0, v}; }
+    return {std::min(0.5, v), std::max(0.5, v)};
+}
 
 [[nodiscard]] inline double knob_scroll(double current, double delta, bool fine) noexcept {
     if (!std::isfinite(delta)) { return current; }

@@ -724,15 +724,30 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
                 cairo_arc(cr, k.cx, k.cy, 23.0, 0, 2.0 * std::numbers::pi);
                 cairo_stroke(cr);
             }
+            // Value ring: dim full-range track, amber span from zero (or the
+            // centre detent for cut/boost controls) to the current value.
+            cairo_set_line_cap(cr, CAIRO_LINE_CAP_ROUND);
+            cairo_set_line_width(cr, 3.0);
+            cairo_set_source_rgb(cr, 0.17, 0.17, 0.19);
+            cairo_arc(cr, k.cx, k.cy, 19.5, mark_i_ui::knob_angle(0.0), mark_i_ui::knob_angle(1.0));
+            cairo_stroke(cr);
+            const auto [arc_from, arc_to] = mark_i_ui::knob_value_arc(k.param, v);
+            if (arc_to - arc_from > 1e-3) {
+                cairo_set_source_rgb(cr, 0.97, 0.73, 0.28);
+                cairo_arc(cr, k.cx, k.cy, 19.5, mark_i_ui::knob_angle(arc_from), mark_i_ui::knob_angle(arc_to));
+                cairo_stroke(cr);
+            }
+            cairo_set_line_cap(cr, CAIRO_LINE_CAP_BUTT);
+
             cairo_set_source_rgb(cr, 0.22, 0.23, 0.25);
-            cairo_arc(cr, k.cx, k.cy, 16.0, 0, 2.0 * std::numbers::pi);
+            cairo_arc(cr, k.cx, k.cy, 15.0, 0, 2.0 * std::numbers::pi);
             cairo_fill(cr);
 
-            const double ang = (-135.0 + 270.0 * v - 90.0) * (std::numbers::pi / 180.0);
+            const double ang = mark_i_ui::knob_angle(v);
             cairo_set_source_rgb(cr, 0.97, 0.73, 0.28);
-            cairo_set_line_width(cr, 2.6);
-            cairo_move_to(cr, k.cx + std::cos(ang) * 5.0, k.cy + std::sin(ang) * 5.0);
-            cairo_line_to(cr, k.cx + std::cos(ang) * 20.0, k.cy + std::sin(ang) * 20.0);
+            cairo_set_line_width(cr, 2.4);
+            cairo_move_to(cr, k.cx + std::cos(ang) * 4.0, k.cy + std::sin(ang) * 4.0);
+            cairo_line_to(cr, k.cx + std::cos(ang) * 13.0, k.cy + std::sin(ang) * 13.0);
             cairo_stroke(cr);
 
             char readout[24]{};

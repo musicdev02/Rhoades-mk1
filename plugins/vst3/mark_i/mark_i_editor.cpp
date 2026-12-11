@@ -1044,20 +1044,41 @@ private:
         ctx->setLineWidth(1.5);
         ctx->drawEllipse(circle, kDrawStroked);
 
+        // Value ring: dim full-range track, amber span from zero (or the
+        // centre detent for cut/boost controls) to the current value.
+        const auto stroke_arc = [&](double from, double to, CColor color) {
+            const SharedPointer<CGraphicsPath> path = owned(ctx->createGraphicsPath());
+            if (!path) { return; }
+            const int segments = std::max(2, static_cast<int>(std::ceil((to - from) * 36.0)));
+            for (int i = 0; i <= segments; ++i) {
+                const double angle = mark_i_ui::knob_angle(from + (to - from) * i / segments);
+                const CPoint point(k.center.x + std::cos(angle) * 19.5, k.center.y + std::sin(angle) * 19.5);
+                if (i == 0) { path->beginSubpath(point); } else { path->addLine(point); }
+            }
+            ctx->setFrameColor(color);
+            ctx->setLineWidth(3.0);
+            ctx->setLineStyle(CLineStyle(CLineStyle::kLineCapRound, CLineStyle::kLineJoinRound));
+            ctx->drawGraphicsPath(path, CDrawContext::kPathStroked);
+            ctx->setLineStyle(kLineSolid);
+        };
+        stroke_arc(0.0, 1.0, CColor(44, 44, 50, 255));
+        const auto [arc_from, arc_to] = mark_i_ui::knob_value_arc(k.param, v);
+        if (arc_to - arc_from > 1e-3) { stroke_arc(arc_from, arc_to, CColor(248, 186, 72, 255)); }
+
         // Silver cap
-        const CRect cap(k.center.x - 16.0, k.center.y - 16.0,
-                        k.center.x + 16.0, k.center.y + 16.0);
+        const CRect cap(k.center.x - 15.0, k.center.y - 15.0,
+                        k.center.x + 15.0, k.center.y + 15.0);
         ctx->setFillColor(CColor(56, 58, 64, 255));
         ctx->drawEllipse(cap, kDrawFilled);
 
-        // Pointer needle (-135 deg to +135 deg)
-        const double angle_rad = (-135.0 + 270.0 * v - 90.0) * (std::numbers::pi / 180.0);
-        const CPoint p0(k.center.x + std::cos(angle_rad) * 5.0,
-                        k.center.y + std::sin(angle_rad) * 5.0);
-        const CPoint p1(k.center.x + std::cos(angle_rad) * (radius - 3.0),
-                        k.center.y + std::sin(angle_rad) * (radius - 3.0));
+        // Pointer on the cap
+        const double angle_rad = mark_i_ui::knob_angle(v);
+        const CPoint p0(k.center.x + std::cos(angle_rad) * 4.0,
+                        k.center.y + std::sin(angle_rad) * 4.0);
+        const CPoint p1(k.center.x + std::cos(angle_rad) * 13.0,
+                        k.center.y + std::sin(angle_rad) * 13.0);
         ctx->setFrameColor(CColor(248, 186, 72, 255));
-        ctx->setLineWidth(2.6);
+        ctx->setLineWidth(2.4);
         ctx->drawLine(p0, p1);
 
         // Label & numeric readout
