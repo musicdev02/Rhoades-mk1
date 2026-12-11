@@ -34,6 +34,7 @@
 #if defined(__linux__) && defined(RHODES_STANDALONE_X11)
 #include "panel_view.hpp"
 #include "rhodes/mark_i_favorites.hpp"
+#include "rhodes/mark_i_settings.hpp"
 #include "rhodes/mark_i_user_sound.hpp"
 #include <X11/XKBlib.h>
 #include <X11/Xlib.h>
@@ -448,9 +449,40 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
     const Rect touch_btn{358, 18, 82, 32};
     const Rect touch_panel{203, 78, 634, 322};
     const Rect close_touch{749, 86, 76, 26};
-    const Rect touch_graph{235, 143, 570, 180};
-    const std::array<Rect, 3> touch_choices{{{235, 344, 180, 36}, {430, 344, 180, 36},
-                                              {625, 344, 180, 36}}};
+    const Rect touch_graph{235, 136, 570, 140};
+    const std::array<Rect, 3> touch_choices{{{235, 286, 180, 30}, {430, 286, 180, 30},
+                                              {625, 286, 180, 30}}};
+    // Global tuning row: steppers around a value box that resets on click.
+    const Rect tune_down{337, 334, 28, 26};
+    const Rect tune_value{369, 334, 128, 26};
+    const Rect tune_up{501, 334, 28, 26};
+    const Rect bend_down{651, 334, 28, 26};
+    const Rect bend_value{683, 334, 90, 26};
+    const Rect bend_up{777, 334, 28, 26};
+    const auto settings_file = mark_i_ui::settings_path();
+    auto settings = mark_i_ui::load_settings(settings_file);
+    bool settings_saved = true;
+    const auto apply_settings = [&](bool save) {
+        {
+            std::lock_guard<std::mutex> lock(host.mutex);
+            host.engine.set_master_tune(settings.tune_cents);
+            host.engine.set_pitch_bend_range(settings.bend_semitones);
+        }
+        if (save) { settings_saved = mark_i_ui::save_settings(settings_file, settings); }
+    };
+    apply_settings(false);
+    const auto click_settings = [&](double x, double y) {
+        if (tune_down.contains(x, y)) { settings.tune_cents = mark_i_ui::step_tune_cents(settings.tune_cents, -1); }
+        else if (tune_up.contains(x, y)) { settings.tune_cents = mark_i_ui::step_tune_cents(settings.tune_cents, 1); }
+        else if (tune_value.contains(x, y)) { settings.tune_cents = 0.0; }
+        else if (bend_down.contains(x, y)) { settings.bend_semitones = std::max(0, settings.bend_semitones - 1); }
+        else if (bend_up.contains(x, y)) {
+            settings.bend_semitones = std::min(kMarkIMaxBendSemitones, settings.bend_semitones + 1);
+        } else if (bend_value.contains(x, y)) { settings.bend_semitones = kMarkIDefaultBendSemitones; }
+        else { return false; }
+        apply_settings(true);
+        return true;
+    };
     bool touch_open = false;
     bool touch_drag = false;
     const auto set_touch = [&](double curve) {
@@ -802,7 +834,7 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
             cairo_set_source_rgba(cr, 0.01, 0.01, 0.018, 0.74);
             cairo_rectangle(cr, 0, 68, kW, 344);
             cairo_fill(cr);
-            draw_panel(touch_panel.x, touch_panel.y, touch_panel.w, touch_panel.h, "TOUCH RESPONSE");
+            draw_panel(touch_panel.x, touch_panel.y, touch_panel.w, touch_panel.h, "TOUCH & TUNING");
             draw_btn(close_touch, "CLOSE", false);
             draw_text(235, 126, "INPUT VELOCITY  /  STRIKE RESPONSE", 10.5, 0.73, 0.69, 0.61);
             cairo_set_source_rgb(cr, 0.055, 0.06, 0.07);
@@ -831,6 +863,33 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
             for (std::size_t n = 0; n < labels.size(); ++n) {
                 draw_btn(touch_choices[n], labels[n], std::abs(curve - static_cast<double>(n) * 0.5) < 0.005);
             }
+            const auto draw_value_box = [&](const Rect& r, const char* text, bool changed) {
+                cairo_set_source_rgb(cr, 0.055, 0.06, 0.07);
+                cairo_rectangle(cr, r.x, r.y, r.w, r.h);
+                cairo_fill(cr);
+                cairo_select_font_face(cr, "Sans", CAIRO_FONT_SLANT_NORMAL, CAIRO_FONT_WEIGHT_BOLD);
+                cairo_set_font_size(cr, 11.0);
+                cairo_text_extents_t extents{};
+                cairo_text_extents(cr, text, &extents);
+                draw_text(r.x + (r.w - extents.width) * 0.5 - extents.x_bearing, r.y + r.h * 0.66, text, 11.0,
+                          changed ? 0.97 : 0.88, changed ? 0.73 : 0.85, changed ? 0.32 : 0.80, true);
+            };
+            char tune_text[32]{};
+            std::snprintf(tune_text, sizeof(tune_text), "A4 = %.1f Hz", mark_i_a4_hz(settings.tune_cents));
+            char bend_text[16]{};
+            std::snprintf(bend_text, sizeof(bend_text), "\u00B1%d st", settings.bend_semitones);
+            draw_text(235, 351, "MASTER TUNE", 10.0, 0.80, 0.68, 0.45, true);
+            draw_btn(tune_down, "-", false);
+            draw_value_box(tune_value, tune_text, settings.tune_cents != 0.0);
+            draw_btn(tune_up, "+", false);
+            draw_text(552, 351, "BEND RANGE", 10.0, 0.80, 0.68, 0.45, true);
+            draw_btn(bend_down, "-", false);
+            draw_value_box(bend_value, bend_text, settings.bend_semitones != kMarkIDefaultBendSemitones);
+            draw_btn(bend_up, "+", false);
+            draw_text(235, 384, settings_saved
+                          ? "Click a value to reset. Tuning applies to every sound and is kept between sessions."
+                          : "Tuning applied, but it could not be saved for the next session.",
+                      9.5, 0.62, 0.60, 0.55);
         }
         if (browsing) {
             cairo_set_source_rgba(cr, 0.01, 0.01, 0.018, 0.75);
@@ -965,6 +1024,7 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
                     } else if (touch_graph.contains(px, py)) {
                         touch_drag = true;
                         set_touch_from_y(py);
+                    } else if (click_settings(px, py)) {
                     } else {
                         for (std::size_t i = 0; i < touch_choices.size(); ++i) {
                             if (touch_choices[i].contains(px, py)) { set_touch(static_cast<double>(i) * 0.5); }
