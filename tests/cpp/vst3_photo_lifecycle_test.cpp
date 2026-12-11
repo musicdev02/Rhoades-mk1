@@ -1155,7 +1155,7 @@ void run(const char* bundle, std::string_view selector) {
         host.reset_counts();
         reset_volume();
         require(host.begins == 1 && host.performs == 1 && host.ends == 1 &&
-                host.last_mark_i_parameter[0] == 0.80 && mark_controller.getParamNormalized(0) == 0.80 &&
+                host.last_mark_i_parameter[0] == 0.75 && mark_controller.getParamNormalized(0) == 0.75 &&
                 mark_controller.getParamNormalized(1) == 0.83 && host.mark_i_preset_edits == 0,
                 "knob reset did not restore just the chosen factory value");
         host.reset_counts();

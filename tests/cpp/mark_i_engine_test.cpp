@@ -599,6 +599,70 @@ void test_drive_keeps_quiet_level() {
     }
 }
 
+double measured_fundamental(rhodes::MarkIEngine& eng, int midi, double expected_hz) {
+    eng.note_on(midi, 0.5);
+    std::vector<double> mono(24000);
+    for (auto& sample : mono) { sample = eng.process_sample().left; }
+    eng.note_off(midi);
+    double best_hz = expected_hz;
+    double best = -1.0;
+    for (double hz = expected_hz * 0.985; hz <= expected_hz * 1.015; hz += 0.02) {
+        const double magnitude = dft_magnitude(mono, hz, 48000.0);
+        if (magnitude > best) { best = magnitude; best_hz = hz; }
+    }
+    return best_hz;
+}
+
+void test_master_tune_and_bend_range() {
+    rhodes::MarkIEngine eng;
+    require(eng.prepare(48000.0), "prepare tuning test");
+    rhodes::MarkIParams p;
+    p.vibrato_on = false;
+    p.vibrato_depth = p.chorus_mix = p.phaser_mix = p.reverb_mix = 0.0;
+    eng.set_params(p);
+    const auto cents = [](double ratio) { return 1200.0 * std::log2(ratio); };
+    const double a4 = measured_fundamental(eng, 69, 440.0);
+    require(std::abs(a4 - 440.0) < 1.0, "A4 sounds near 440 Hz by default");
+
+    eng.reset();
+    eng.set_master_tune(30.0);
+    require(std::abs(cents(measured_fundamental(eng, 69, 448.0) / a4) - 30.0) < 1.0,
+            "master tune shifts pitch by the requested cents");
+    eng.reset();
+    require(eng.master_tune_cents() == 30.0, "reset keeps the master tuning setting");
+    eng.set_master_tune(1000.0);
+    require(eng.master_tune_cents() == rhodes::kMarkITuneRangeCents, "tune clamps to range");
+    eng.set_master_tune(0.0);
+
+    eng.set_pitch_bend_range(7.0);
+    eng.set_pitch_bend(1.0);
+    require(std::abs(cents(measured_fundamental(eng, 69, 659.0) / a4) - 700.0) < 1.5,
+            "full bend reaches the configured range");
+    eng.set_pitch_bend_range(0.0);
+    require(std::abs(cents(measured_fundamental(eng, 69, 440.0) / a4)) < 1.0,
+            "zero bend range disables the wheel");
+    eng.set_pitch_bend_range(std::nan(""));
+    require(eng.pitch_bend_range() == rhodes::kMarkIDefaultBendSemitones,
+            "invalid bend range falls back to the default");
+
+    require(rhodes::mark_i_bend_semitones(rhodes::kMarkIDefaultBendNormalized) == 2 &&
+            rhodes::mark_i_bend_semitones(rhodes::mark_i_bend_normalized(12)) == 12 &&
+            std::abs(rhodes::mark_i_tune_cents(rhodes::mark_i_tune_normalized(-37.5)) + 37.5) < 1e-12 &&
+            std::abs(rhodes::mark_i_a4_hz(rhodes::mark_i_tune_cents(0.5)) - 440.0) < 1e-12,
+            "setting mappings round-trip");
+
+    // Extreme bend plus sharp tuning keeps every partial below Nyquist.
+    eng.reset();
+    eng.set_master_tune(100.0);
+    eng.set_pitch_bend_range(12.0);
+    eng.set_pitch_bend(1.0);
+    eng.note_on(rhodes::kMarkIMaxMidi, 1.0);
+    for (int i = 0; i < 4800; ++i) {
+        const auto f = eng.process_sample();
+        require(std::isfinite(f.left) && std::abs(f.left) < 1.0, "extreme bend stays finite and bounded");
+    }
+}
+
 void test_held_key_remains_active_until_released() {
     rhodes::MarkIEngine eng;
     require(eng.prepare(48000.0), "prepare held voice test");
@@ -669,6 +733,7 @@ int main() {
         test_keyboard_level_balance();
         test_preset_loudness_and_headroom();
         test_drive_keeps_quiet_level();
+        test_master_tune_and_bend_range();
         test_held_key_remains_active_until_released();
         test_sustain_retrigger_and_realtime_speed();
         std::cout << "All MarkIEngine tests passed.\n";

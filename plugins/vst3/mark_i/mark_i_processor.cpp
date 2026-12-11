@@ -122,6 +122,14 @@ void MarkIProcessor::apply_param(ParamID id, double value) noexcept {
         case kParamPitchBend:
             engine_.set_pitch_bend(v * 2.0 - 1.0);
             break;
+        case kParamTune:
+            tune_ = v;
+            engine_.set_master_tune(mark_i_tune_cents(v));
+            break;
+        case kParamBendRange:
+            bend_range_ = mark_i_bend_normalized(mark_i_bend_semitones(v));
+            engine_.set_pitch_bend_range(mark_i_bend_semitones(v));
+            break;
         case kParamAllNotesOff:
             // MIDI CC123 carries data byte zero. Each mapped point is a
             // command, not a switch transition.
@@ -239,7 +247,8 @@ tresult PLUGIN_API MarkIProcessor::notify(IMessage* message) {
 tresult PLUGIN_API MarkIProcessor::process(ProcessData& data) {
     // One bounded cursor per available parameter. VST3 queues are ordered by
     // sample offset, so a point can be scheduled without copying host data.
-    constexpr auto max_queues = static_cast<int32>(kMarkIParamCount + 6);
+    // Preset, five MIDI controls, tune and bend range follow the 22 sound params.
+    constexpr auto max_queues = static_cast<int32>(kMarkIParamCount + 8);
     constexpr int32 end_of_queue = std::numeric_limits<int32>::max();
     struct Cursor {
         IParamValueQueue* queue;
@@ -377,14 +386,19 @@ tresult PLUGIN_API MarkIProcessor::setState(IBStream* state) {
     current_preset_ = loaded->preset;
     params_ = loaded->params;
     engine_.set_params(params_);
+    tune_ = loaded->tune;
+    bend_range_ = loaded->bend_range;
+    engine_.set_master_tune(mark_i_tune_cents(tune_));
+    engine_.set_pitch_bend_range(mark_i_bend_semitones(bend_range_));
     return kResultOk;
 }
 
 tresult PLUGIN_API MarkIProcessor::getState(IBStream* state) {
     if (state == nullptr) { return kInvalidArgument; }
     IBStreamer streamer(state, kLittleEndian);
+    const bool legacy = mark_i_settings_are_default(tune_, bend_range_);
     if (!streamer.writeInt32u(kStateMagic) ||
-        !streamer.writeInt32u(kStateVersion) ||
+        !streamer.writeInt32u(legacy ? kStateVersion : kStateVersionSettings) ||
         !streamer.writeInt32u(current_preset_)) {
         return kResultFalse;
     }
@@ -392,6 +406,9 @@ tresult PLUGIN_API MarkIProcessor::getState(IBStream* state) {
         if (!streamer.writeDouble(params_.get_normalized(static_cast<MarkIParamId>(i)))) {
             return kResultFalse;
         }
+    }
+    if (!legacy && (!streamer.writeDouble(tune_) || !streamer.writeDouble(bend_range_))) {
+        return kResultFalse;
     }
     return kResultOk;
 }

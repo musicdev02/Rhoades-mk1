@@ -71,6 +71,9 @@ tresult PLUGIN_API MarkIController::initialize(FUnknown* context) {
     add_midi_param(kParamExpression, "Expression", 1.0, 0);
     add_midi_param(kParamPitchBend, "Pitch Bend", 0.5, 0);
     add_midi_param(kParamAllNotesOff, "All Notes Off", 0.0, 1);
+    add_midi_param(kParamTune, "Master Tune", 0.5, 0);
+    add_midi_param(kParamBendRange, "Pitch Bend Range", kMarkIDefaultBendNormalized,
+                   kMarkIMaxBendSemitones);
 
     return kResultOk;
 }
@@ -91,6 +94,8 @@ tresult PLUGIN_API MarkIController::setComponentState(IBStream* state) {
         setParamNormalized(static_cast<ParamID>(i),
                             loaded->params.get_normalized(static_cast<MarkIParamId>(i)));
     }
+    setParamNormalized(kParamTune, loaded->tune);
+    setParamNormalized(kParamBendRange, loaded->bend_range);
     return kResultOk;
 }
 
@@ -114,6 +119,17 @@ tresult PLUGIN_API MarkIController::getParamStringByValue(
         const auto idx = static_cast<std::size_t>(
             std::lround(v * static_cast<double>(kMarkIPresetCount - 1)));
         ascii_to_string128(kMarkIPresets[std::min(idx, kMarkIPresetCount - 1)].name, string);
+        return kResultOk;
+    }
+    if (id == kParamTune) {
+        const double cents = mark_i_tune_cents(v);
+        std::snprintf(buf, sizeof(buf), "%+.1f cents", cents == 0.0 ? 0.0 : cents);
+        ascii_to_string128(buf, string);
+        return kResultOk;
+    }
+    if (id == kParamBendRange) {
+        std::snprintf(buf, sizeof(buf), "%d st", mark_i_bend_semitones(v));
+        ascii_to_string128(buf, string);
         return kResultOk;
     }
     if (id < static_cast<ParamID>(kMarkIParamCount)) {
@@ -170,6 +186,27 @@ tresult PLUGIN_API MarkIController::getParamValueByString(
         if (sv == "Suitcase 4x12" || sv == "Suitcase") { valueNormalized = 0.5; return kResultOk; }
         if (sv == "Twin Tube Amp" || sv == "Twin") { valueNormalized = 1.0; return kResultOk; }
         return kResultFalse;
+    }
+    if (id == kParamTune || id == kParamBendRange) {
+        char* end = nullptr;
+        const double num = std::strtod(ascii, &end);
+        if (end == ascii || !std::isfinite(num) ||
+            std::string_view(ascii, static_cast<std::size_t>(end - ascii)).find_first_of("xXpP") !=
+                std::string_view::npos) {
+            return kResultFalse;
+        }
+        auto suffix = std::string_view(end);
+        const auto first = suffix.find_first_not_of(" \t");
+        suffix = first == std::string_view::npos ? std::string_view{} : suffix.substr(first);
+        if (id == kParamTune) {
+            if (!suffix.empty() && suffix != "cents" && suffix != "ct") { return kResultFalse; }
+            valueNormalized = mark_i_tune_normalized(num);
+        } else {
+            if (!suffix.empty() && suffix != "st") { return kResultFalse; }
+            valueNormalized = mark_i_bend_normalized(static_cast<int>(std::lround(
+                std::clamp(num, 0.0, static_cast<double>(kMarkIMaxBendSemitones)))));
+        }
+        return kResultOk;
     }
     if (id < static_cast<ParamID>(kMarkIParamCount)) {
         char* end = nullptr;

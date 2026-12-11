@@ -14,6 +14,7 @@
 #include <stdexcept>
 #include <string>
 #include <string_view>
+#include <vector>
 
 namespace {
 
@@ -57,6 +58,13 @@ Record component_state(vst::IComponent& component) {
     require(static_cast<std::size_t>(stream.getSize()) == result.size(), "unexpected RMK1 record size");
     std::memcpy(result.data(), stream.getData(), result.size());
     return result;
+}
+
+std::vector<std::uint8_t> component_bytes(vst::IComponent& component) {
+    sdk::MemoryStream stream;
+    require(component.getState(&stream) == sdk::kResultOk, "read component state");
+    const auto* data = reinterpret_cast<const std::uint8_t*>(stream.getData());
+    return {data, data + stream.getSize()};
 }
 
 DisplayState display_state(vst::IEditController& controller) {
@@ -157,6 +165,52 @@ void exercise(const char* path) {
     require(controller->getParamNormalized(preset_id) == 1.0 && controller->getParamNormalized(0) == 0.0 &&
             controller->getParamNormalized(10) == 0.5 && controller->getParamNormalized(11) == 1.0,
             "controller did not mirror processor normalization");
+
+    // Version 2 appends master tune and bend range to an unchanged v1 body.
+    constexpr vst::ParamID tune_id = 205, bend_id = 206;
+    std::vector<std::uint8_t> settings_record(valid.begin(), valid.end());
+    settings_record[4] = 2;
+    const auto append = [](std::vector<std::uint8_t>& bytes, double value) {
+        const auto raw = std::bit_cast<std::uint64_t>(value);
+        for (int i = 0; i < 8; ++i) { bytes.push_back(static_cast<std::uint8_t>(raw >> (8 * i))); }
+    };
+    auto load = [&](const std::vector<std::uint8_t>& bytes, std::size_t length) {
+        auto copy = bytes;
+        sdk::MemoryStream processor_input(copy.data(), static_cast<sdk::TSize>(length));
+        sdk::MemoryStream controller_input(copy.data(), static_cast<sdk::TSize>(length));
+        const bool processor = component->setState(&processor_input) == sdk::kResultOk;
+        const bool control = controller->setComponentState(&controller_input) == sdk::kResultOk;
+        require(processor == control, "processor and controller disagree on a state record");
+        return processor;
+    };
+    auto expected_v2 = settings_record;
+    append(settings_record, 0.75);
+    append(settings_record, 0.6); // Snaps to the 7-semitone step.
+    append(expected_v2, 0.75);
+    append(expected_v2, 7.0 / 12.0);
+    for (std::size_t length = valid.size(); length < settings_record.size(); ++length) {
+        require(!load(settings_record, length), "truncated v2 settings must be rejected");
+    }
+    require(load(settings_record, settings_record.size()), "valid v2 state must load");
+    require(component_bytes(*component) == expected_v2, "v2 settings did not round-trip canonically");
+    require(controller->getParamNormalized(tune_id) == 0.75 &&
+            controller->getParamNormalized(bend_id) == 7.0 / 12.0, "controller did not recall settings");
+    vst::String128 text{};
+    require(controller->getParamStringByValue(tune_id, 0.75, text) == sdk::kResultOk &&
+            std::u16string_view(reinterpret_cast<const char16_t*>(text)) == u"+50.0 cents",
+            "tune text");
+    try_value(tune_id, u"-25 cents", true, 0.375);
+    try_value(bend_id, u"12 st", true, 1.0);
+    try_value(bend_id, u"3 cents", false);
+    auto bad = expected_v2;
+    const double nan = std::numeric_limits<double>::quiet_NaN();
+    std::memcpy(bad.data() + valid.size(), &nan, sizeof(nan));
+    require(!load(bad, bad.size()), "nonfinite v2 tune must be rejected");
+    accepts(valid, valid); // Loading v1 restores default settings and the legacy record.
+    require(controller->getParamNormalized(tune_id) == 0.5 &&
+            std::abs(controller->getParamNormalized(bend_id) - 2.0 / 12.0) < 1e-15,
+            "v1 recall restores default settings");
+
     require(controller->terminate() == sdk::kResultOk && component->terminate() == sdk::kResultOk,
             "terminate Mark I components");
     factory.setHostContext(nullptr);

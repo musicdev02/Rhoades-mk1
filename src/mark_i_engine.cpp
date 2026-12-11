@@ -165,7 +165,7 @@ void MarkIEngine::configure_keys() noexcept {
 void MarkIEngine::reset() noexcept {
     sustain_amount_ = 0.0;
     pitch_bend_ = 0.0;
-    bend_ratio_ = 1.0;
+    update_pitch_bend_ratios();
     mod_wheel_ = 0.0;
     expression_ = 1.0;
     prev_pickup_substep_ = 0.0;
@@ -278,9 +278,23 @@ void MarkIEngine::set_pitch_bend(double bipolar_minus1_to_1) noexcept {
     update_pitch_bend_ratios();
 }
 
+void MarkIEngine::set_master_tune(double cents) noexcept {
+    tune_cents_ = std::isfinite(cents)
+        ? std::clamp(cents, -kMarkITuneRangeCents, kMarkITuneRangeCents) : 0.0;
+    update_pitch_bend_ratios();
+}
+
+void MarkIEngine::set_pitch_bend_range(double semitones) noexcept {
+    bend_range_semitones_ = std::isfinite(semitones)
+        ? std::clamp(semitones, 0.0, static_cast<double>(kMarkIMaxBendSemitones))
+        : static_cast<double>(kMarkIDefaultBendSemitones);
+    update_pitch_bend_ratios();
+}
+
 void MarkIEngine::update_pitch_bend_ratios() noexcept {
-    // Classic ±2 semitones pitch bend
-    bend_ratio_ = std::exp2((pitch_bend_ * 2.0) / 12.0);
+    // Master tuning and the wheel share one ratio, so voices update their
+    // rotation coefficients only when either actually changes.
+    bend_ratio_ = std::exp2((pitch_bend_ * bend_range_semitones_ + tune_cents_ / 100.0) / 12.0);
 }
 
 void MarkIEngine::set_mod_wheel(double amount_0_to_1) noexcept {
@@ -314,7 +328,10 @@ void MarkIEngine::refresh_voice_coefficients(KeyVoice& v, double free_blend) noe
     if (bend_ratio_ != v.rotation_bend_ratio) {
         for (std::size_t m = 0; m < kMarkIModesPerKey - 1; ++m) {
             if (!v.modes.enabled[m]) { continue; }
-            const double w = (v.modes.omega[m] * bend_ratio_) / internal_rate_hz_;
+            // A wide bend plus sharp tuning can lift the top crystalline
+            // partial past the internal Nyquist; hold it just below instead.
+            const double w = std::min((v.modes.omega[m] * bend_ratio_) / internal_rate_hz_,
+                                      0.9 * std::numbers::pi);
             v.modes.cos_w[m] = std::cos(w);
             v.modes.sin_w[m] = std::sin(w);
         }

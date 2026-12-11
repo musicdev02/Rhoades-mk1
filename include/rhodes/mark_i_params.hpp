@@ -118,6 +118,40 @@ struct MarkIControlScale {
     return std::clamp(0.5 + std::log2(-std::log2(bounded)) / 1.4, 0.0, 1.0);
 }
 
+// Global instrument settings. They live outside presets and user sounds, so
+// loading a sound never retunes the instrument or changes the bend range.
+inline constexpr double kMarkITuneRangeCents = 100.0;
+inline constexpr int kMarkIMaxBendSemitones = 12;
+inline constexpr int kMarkIDefaultBendSemitones = 2;
+inline constexpr double kMarkIDefaultBendNormalized =
+    static_cast<double>(kMarkIDefaultBendSemitones) / kMarkIMaxBendSemitones;
+
+[[nodiscard]] inline double mark_i_tune_cents(double normalized) noexcept {
+    const double n = std::isfinite(normalized) ? std::clamp(normalized, 0.0, 1.0) : 0.5;
+    return (2.0 * n - 1.0) * kMarkITuneRangeCents;
+}
+
+[[nodiscard]] inline double mark_i_tune_normalized(double cents) noexcept {
+    if (!std::isfinite(cents)) { return 0.5; }
+    return std::clamp(0.5 + cents / (2.0 * kMarkITuneRangeCents), 0.0, 1.0);
+}
+
+// Concert pitch of A4 for a master tuning offset.
+[[nodiscard]] inline double mark_i_a4_hz(double cents) noexcept {
+    return 440.0 * std::exp2(cents / 1200.0);
+}
+
+[[nodiscard]] inline int mark_i_bend_semitones(double normalized) noexcept {
+    const double n = std::isfinite(normalized) ? std::clamp(normalized, 0.0, 1.0)
+                                               : kMarkIDefaultBendNormalized;
+    return static_cast<int>(std::lround(n * kMarkIMaxBendSemitones));
+}
+
+[[nodiscard]] inline double mark_i_bend_normalized(int semitones) noexcept {
+    return static_cast<double>(std::clamp(semitones, 0, kMarkIMaxBendSemitones)) /
+           kMarkIMaxBendSemitones;
+}
+
 struct MarkIParams {
     double volume = 0.78;
     double bark = 0.55;

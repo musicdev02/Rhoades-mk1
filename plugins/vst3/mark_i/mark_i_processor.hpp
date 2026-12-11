@@ -51,6 +51,8 @@ private:
     std::array<bool, kMarkIKeyCount> audition_held_{};
     MarkIParams params_{kMarkIPresets[0].params};
     std::uint32_t current_preset_ = 0;
+    double tune_ = 0.5;
+    double bend_range_ = kMarkIDefaultBendNormalized;
     bool active_ = false;
     double host_sustain_ = 0.0;
     bool audition_sustain_ = false;

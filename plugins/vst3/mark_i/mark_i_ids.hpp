@@ -23,8 +23,16 @@ inline constexpr Steinberg::Vst::ParamID kParamModWheel = 201;
 inline constexpr Steinberg::Vst::ParamID kParamExpression = 202;
 inline constexpr Steinberg::Vst::ParamID kParamPitchBend = 203;
 inline constexpr Steinberg::Vst::ParamID kParamAllNotesOff = 204;
+// Global instrument settings, outside presets: master tune (+/-100 cents,
+// 0.5 = A440) and pitch-bend range (0..12 semitones in 12 steps).
+inline constexpr Steinberg::Vst::ParamID kParamTune = 205;
+inline constexpr Steinberg::Vst::ParamID kParamBendRange = 206;
 
 inline constexpr std::uint32_t kStateMagic = 0x524D4B31U; // "RMK1"
+// Version 1 holds the preset and 22 parameters. Version 2 appends the
+// normalized tune and bend range; it is written only when either differs
+// from its default, so default sessions still load in older builds.
 inline constexpr std::uint32_t kStateVersion = 1U;
+inline constexpr std::uint32_t kStateVersionSettings = 2U;
 
 } // namespace rhodes::mark_i_vst3

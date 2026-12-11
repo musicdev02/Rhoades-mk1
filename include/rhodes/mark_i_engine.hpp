@@ -42,6 +42,12 @@ public:
     void note_off(int midi_note) noexcept;
     void set_sustain(double amount_0_to_1) noexcept;
     void set_pitch_bend(double bipolar_minus1_to_1) noexcept;
+    // Global settings that survive reset(): master tuning offset in cents
+    // (A4 = 440 Hz at 0, clamped to +/-100) and pitch-bend range in semitones.
+    void set_master_tune(double cents) noexcept;
+    void set_pitch_bend_range(double semitones) noexcept;
+    [[nodiscard]] double master_tune_cents() const noexcept { return tune_cents_; }
+    [[nodiscard]] double pitch_bend_range() const noexcept { return bend_range_semitones_; }
     void set_mod_wheel(double amount_0_to_1) noexcept;
     void set_expression(double amount_0_to_1) noexcept;
     void all_notes_off() noexcept;
@@ -128,6 +134,8 @@ private:
     double sustain_amount_ = 0.0;
     double pitch_bend_ = 0.0;
     double bend_ratio_ = 1.0;
+    double tune_cents_ = 0.0;
+    double bend_range_semitones_ = static_cast<double>(kMarkIDefaultBendSemitones);
     double mod_wheel_ = 0.0;
     double expression_ = 1.0;
     double prev_pickup_substep_ = 0.0;
