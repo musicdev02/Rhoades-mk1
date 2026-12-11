@@ -1267,3 +1267,23 @@ to the new source; the harness reproduced the previous committed references
 from the previous source within 1e−13 before the new values were taken.
 These are synthetic voicing corrections, not a fit to a measured instrument
 or to Arturia renders.
+
+### Gain staging and preset loudness
+
+After the treble fix, a fixed phrase (single notes at C3, C4 and C5 then a
+four-note chord, velocity 0.7, 3.5 s at 48 kHz) measured 21.2–26.6 dB RMS
+across the 16 factory presets, and a fortissimo ten-note chord drove every
+preset into the output soft limiter for hundreds to thousands of samples.
+Most of the spread came from Drive: its preamp stage added up to about
+8 dB of small-signal gain on top of its saturation.
+
+Drive is now divided by its small-signal slope, so it adds saturation and
+peak compression without raising quiet passages (`mark_i.engine` checks a
+velocity-0.15 note stays within 1.5 dB at Drive 0, 0.5 and 1). The master
+scale went from 1.45 to 1.25 and each factory preset's Volume was set from
+the measured phrase level. All 16 presets now measure −26.0 ± 0.1 dB on that
+phrase, and the same chord peaks between −7.9 and −3.1 dBFS with no limiter
+engagement. The engine test keeps presets within 1.5 dB of each other and the
+chord below the 0.85 limiter knee. Golden hammer/damper samples were
+regenerated with the same validated direct-sine harness. User sound slots
+saved with the old scale play about 1.3 dB quieter, more if they used Drive.

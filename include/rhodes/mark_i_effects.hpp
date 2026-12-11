@@ -121,12 +121,13 @@ public:
         // 1. Preamp / Asymmetric JFET-Tube Saturation
         double x = mono_in;
         if (sm_drive_ > 1.0e-4) {
+            // Divide by the small-signal slope so Drive adds saturation and
+            // peak compression without raising the quiet-passage level.
             const double pre_gain = 1.0 + sm_drive_ * 5.5;
             const double bias = 0.14 * sm_drive_;
-            const double driven = x * pre_gain + bias;
-            const double shaped = std::tanh(driven) - std::tanh(bias);
-            const double comp = 1.0 / (1.0 + 0.55 * sm_drive_ * 2.2);
-            x = shaped * comp * 1.18;
+            const double bias_out = std::tanh(bias);
+            const double slope = pre_gain * (1.0 - bias_out * bias_out);
+            x = (std::tanh(x * pre_gain + bias) - bias_out) / slope;
         }
         // Gentle DC blocker
         const double dc_out = x - dc_x_ + dc_coeff_ * dc_y_;
@@ -263,7 +264,9 @@ public:
         }
 
         // 8. Master Volume + Transparent Soft Limiter
-        const double master = sm_vol_ * 1.45;
+        // Factory presets are loudness-matched to a common phrase level
+        // that leaves headroom for dense fortissimo chords.
+        const double master = sm_vol_ * 1.25;
         left = soft_limit(left * master);
         right = soft_limit(right * master);
         return {left, right};

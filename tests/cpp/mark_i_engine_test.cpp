@@ -2,6 +2,7 @@
 #include "rhodes/mark_i_engine.hpp"
 #include "rhodes/mark_i_presets.hpp"
 
+#include <algorithm>
 #include <chrono>
 #include <cmath>
 #include <iostream>
@@ -422,10 +423,10 @@ void test_effect_delay_timing_across_rates() {
 void test_damper_pulse_matches_direct_sine() {
     constexpr std::array sample_frames{767U, 1007U, 1149U, 2601U};
     constexpr std::array<rhodes::MarkIStereoFrame, 4> reference{{
-        {0.26702329264603042, 0.31289266420546952},
-        {-0.090837635167190539, -0.10698561761018199},
-        {-0.024798632807998981, -0.018185592427713004},
-        {-0.094818385608057443, -0.094831636229030528},
+        {0.10183733017485372, 0.11933098883707363},
+        {-0.034643652818179362, -0.040802169565551404},
+        {-0.0094577013567079607, -0.0069356203427331075},
+        {-0.036161831224962755, -0.03616688474610933},
     }};
     rhodes::MarkIEngine engine;
     require(engine.prepare(96000.0), "prepare damper pulse reference");
@@ -454,22 +455,22 @@ void test_hammer_pulse_matches_direct_sine() {
     // and damper release at the supported rate endpoints.
     constexpr std::array sample_frames{13, 37, 79, 151, 257, 421, 701, 1023};
     constexpr std::array<rhodes::MarkIStereoFrame, 16> reference{{
-        {-0.11867718998200071, -0.11971281419327583},
-        {-0.11832808517482851, -0.12128884104095124},
-        {0.16222326554521838, 0.17099064144580953},
-        {0.12072126202719891, 0.13338587736923477},
-        {-0.22894641317459882, -0.26560809789539747},
-        {0.08979360132811201, 0.13774576711305361},
-        {0.013061474971102011, 0.020204874475684895},
-        {-0.12432104405865251, -0.16498696485151648},
-        {0.00026328099208073328, 0.00026366255518243037},
-        {0.037147691356992175, 0.037301121411429931},
-        {-0.11626108788880984, -0.11728869016169928},
-        {-0.12855277358535369, -0.13073280931334383},
-        {0.20837197167032348, 0.21441811709215658},
-        {0.22877666693567045, 0.23973346294833295},
-        {0.11038732793645174, 0.11928835582929087},
-        {-0.18224398117156371, -0.20390119855882957},
+        {-0.045261100859983264, -0.045656067170583244},
+        {-0.045127959285848639, -0.046257132211991334},
+        {0.061868701009787322, 0.065212402398185834},
+        {0.04604066895572817, 0.050870699330020787},
+        {-0.087315571760669564, -0.10129760327065759},
+        {0.034245479244229743, 0.052533473865402573},
+        {0.0049813846800336589, 0.0077057340306414448},
+        {-0.047413553649282687, -0.062922720514874103},
+        {0.0001004100917698662, 0.00010055561228676568},
+        {0.014167384696919038, 0.014225899843510503},
+        {-0.044339647962888182, -0.044731554867022419},
+        {-0.049027450447378593, -0.049858872365759734},
+        {0.079468892274880409, 0.081774770917551726},
+        {0.08725083394846106, 0.091429536271179987},
+        {0.042099513682164524, 0.045494187260780687},
+        {-0.069504200547399683, -0.077763829046000751},
     }};
     std::size_t reference_index = 0;
     rhodes::MarkIEngine engine;
@@ -532,6 +533,69 @@ void test_keyboard_level_balance() {
     for (const int midi : {36, 60, 84, 100}) {
         const double range = dry_attack_peak(eng, midi, 1.0) - dry_attack_peak(eng, midi, 0.1);
         require(range > 14.0 && range < 30.0, "velocity range between 14 and 30 dB");
+    }
+}
+
+void test_preset_loudness_and_headroom() {
+    // Factory presets share one phrase loudness, so browsing does not jump in
+    // level, and a fortissimo ten-note chord stays below the soft limiter.
+    std::vector<double> loudness_db;
+    for (const auto& preset : rhodes::kMarkIPresets) {
+        rhodes::MarkIEngine eng;
+        require(eng.prepare(48000.0), "prepare loudness test");
+        eng.set_params(preset.params);
+        double power = 0.0;
+        constexpr int frames = 168000;
+        for (int i = 0; i < frames; ++i) {
+            if (i == 0) { eng.note_on(48, 0.7); }
+            if (i == 23900) { eng.note_off(48); }
+            if (i == 24000) { eng.note_on(60, 0.7); }
+            if (i == 47900) { eng.note_off(60); }
+            if (i == 48000) { eng.note_on(72, 0.7); }
+            if (i == 71900) { eng.note_off(72); }
+            if (i == 72000) { for (const int n : {55, 60, 64, 67}) { eng.note_on(n, 0.7); } }
+            const auto f = eng.process_sample();
+            power += f.left * f.left + f.right * f.right;
+        }
+        loudness_db.push_back(10.0 * std::log10(power / (2.0 * frames)));
+
+        rhodes::MarkIEngine chord;
+        require(chord.prepare(48000.0), "prepare headroom test");
+        chord.set_params(preset.params);
+        for (const int n : {36, 43, 48, 52, 55, 59, 62, 64, 67, 71}) { chord.note_on(n, 1.0); }
+        double peak = 0.0;
+        for (int i = 0; i < 48000; ++i) {
+            const auto f = chord.process_sample();
+            peak = std::max({peak, std::abs(f.left), std::abs(f.right)});
+        }
+        require(peak < 0.85, std::string("fortissimo chord stays below the limiter: ") + preset.name);
+    }
+    const auto [quiet, loud] = std::minmax_element(loudness_db.begin(), loudness_db.end());
+    require(*loud - *quiet < 1.5, "factory presets are loudness-matched within 1.5 dB");
+}
+
+void test_drive_keeps_quiet_level() {
+    // Drive saturates peaks; a soft note keeps its level within 1.5 dB.
+    auto soft_rms = [](double drive) {
+        rhodes::MarkIEngine eng;
+        require(eng.prepare(48000.0), "prepare drive test");
+        rhodes::MarkIParams p;
+        p.cabinet = rhodes::CabinetMode::DirectDI;
+        p.vibrato_on = false;
+        p.vibrato_depth = p.chorus_mix = p.phaser_mix = p.reverb_mix = 0.0;
+        p.drive = drive;
+        eng.set_params(p);
+        eng.note_on(60, 0.15);
+        double power = 0.0;
+        for (int i = 0; i < 24000; ++i) {
+            const auto f = eng.process_sample();
+            power += f.left * f.left;
+        }
+        return 10.0 * std::log10(power / 24000.0);
+    };
+    const double clean = soft_rms(0.0);
+    for (const double drive : {0.5, 1.0}) {
+        require(std::abs(soft_rms(drive) - clean) < 1.5, "drive is level-neutral for quiet playing");
     }
 }
 
@@ -603,6 +667,8 @@ int main() {
         test_damper_pulse_matches_direct_sine();
         test_hammer_pulse_matches_direct_sine();
         test_keyboard_level_balance();
+        test_preset_loudness_and_headroom();
+        test_drive_keeps_quiet_level();
         test_held_key_remains_active_until_released();
         test_sustain_retrigger_and_realtime_speed();
         std::cout << "All MarkIEngine tests passed.\n";
