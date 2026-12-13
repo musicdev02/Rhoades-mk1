@@ -9,11 +9,11 @@
 namespace rhodes {
 
 inline constexpr std::size_t kMarkIVoiceGainPointCount = 9;
-inline constexpr double kMarkIVoiceGainDb[kMarkIVoiceGainPointCount] = {-2.2863, -2.5596, -2.6441, -2.4898, -2.2488, -1.5002, 3.5637, 21.5136, 36.0000};
+inline constexpr double kMarkIVoiceGainDb[kMarkIVoiceGainPointCount] = {-1.9425, -2.5688, -2.4560, -2.3489, -1.9968, -1.5094, 0.0247, 5.9803, 18.5165};
 
 inline constexpr std::size_t kMarkIVoiceResidualCount = 73;
 inline constexpr double kMarkIVoiceResidualDb[kMarkIVoiceResidualCount] = {
-    -8.1002, -7.6120, -7.6764, -8.3160, -8.4947, -7.8580, -8.2329, -7.7365, -7.8472, -8.4267, -7.9116, -7.5776, -8.3769, -7.6033, -7.6515, -8.4615, -7.7189, -7.8021, -8.5023, -7.6381, -7.7272, -8.3629, -7.3908, -7.5784, -7.5347, -8.1170, -7.9972, -7.8647, -7.1305, -7.1763, -7.8588, -7.1248, -7.8611, -7.5389, -7.6755, -7.1795, -6.4264, -5.9959, -6.1501, -6.9946, -6.5978, -6.4050, -5.8421, -5.9019, -5.1395, -4.2679, -4.0521, -4.2893, -3.5098, -3.3169, -2.1824, -1.3742, -3.1917, -1.8031, -0.9876, -0.8210, -0.2778, 0.2754, 1.6951, 2.5113, 2.9708, 1.9419, 4.1570, 2.1688, 1.9356, 2.3069, 4.6880, 11.1419, 6.2922, -0.4030, -2.0507, 2.2766, 5.9837};
+    -2.2898, -1.8728, -1.8889, -2.3295, -2.4004, -2.0209, -2.0936, -1.7277, -1.8329, -2.1503, -1.8969, -1.7242, -2.0889, -1.7281, -1.8153, -2.2935, -1.9069, -2.0610, -2.4026, -1.9849, -1.9798, -2.3228, -1.7816, -1.7891, -1.8844, -2.3460, -2.2993, -2.0968, -1.6145, -1.6565, -2.1167, -1.8613, -2.3663, -2.5008, -2.5554, -2.3044, -1.7696, -1.4417, -1.6232, -2.2521, -2.2773, -2.2344, -2.1011, -2.3651, -1.9786, -1.4736, -1.4834, -1.9903, -1.8432, -2.0347, -1.8342, -1.9095, -2.2354, -1.8520, -2.1217, -2.3598, -2.3589, -2.4089, -2.4385, -2.4731, -2.6516, -2.6510, -1.5443, -2.2733, -2.8674, -3.0014, -2.7792, -2.7432, -2.6664, -2.1756, -1.3258, -0.0548, 1.0696};
 
 // Smooth per-key voicing gain across the 73-key compass (E1..E7).
 // Interpolates the calibrated control points; key 0 is MIDI 28.
@@ -33,9 +33,9 @@ inline constexpr double kMarkIVoiceResidualDb[kMarkIVoiceResidualCount] = {
 
 // Measured soft-velocity treble compensation. Fades to zero as the
 // effective strike velocity reaches the pivot.
-inline constexpr double kMarkIVelocityTrimLiftDb = 4.4244;
+inline constexpr double kMarkIVelocityTrimLiftDb = 4.3190;
 inline constexpr double kMarkIVelocityTrimRegisterStart = 0.9500;
-inline constexpr double kMarkIVelocityTrimVelocityPivot = 1.0000;
+inline constexpr double kMarkIVelocityTrimVelocityPivot = 0.9763;
 inline constexpr double kMarkIVelocityTrimVelocityPower = 0.5000;
 
 [[nodiscard]] inline double mark_i_velocity_trim_db(std::size_t key, double velocity) noexcept {

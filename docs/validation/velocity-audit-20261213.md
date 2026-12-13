@@ -223,17 +223,50 @@ roughly +20 dB), so it remains an open model-level item; a proper fix means
 moving toward the solved-contact model already used offline, not another
 weight trim.
 
+## Register-scaled contact time (root-cause fix)
+
+The hardness isolation showed that the prescribed contact pulse, not the
+pickup or the bell modes, produced the isolated nulls. Tine stiffness rises
+steeply with pitch, so a treble tine is in contact for far less time than a
+bass tine. Contact duration now scales as `0.45^reg` in addition to hardness,
+while remaining velocity-independent. This is a synthetic stiffness estimate,
+not measured tine data.
+
+The full calibration chain was then re-run from zero:
+
+| Stage | Result |
+|---|---|
+| raw compass (unvoiced) | **28.1 dB full / 9.3 dB E6** (was 47.3 / 18.3) |
+| base curve, 2000 iterations | 28.9 → 0.92; top control +18.5 dB (was +36) |
+| residual, 2000 iterations | 4.60 → 0.064; range −3.0…+1.1 dB |
+| velocity trim, 2000 iterations | 3.92 → 2.06; lift 4.32 dB, start 0.95 |
+
+Final measured state:
+
+| Check | Result |
+|---|---|
+| Static spread, velocity 100 | **3.6 dB full compass / 3.5 dB through E6** |
+| Velocity-scan E1–E6 spread | **3.5–4.9 dB** at all four velocities |
+| Key 100 attack brightness, v0.50 / v0.75 | 0.342 / 0.342 |
+| Key 100 hardness sweep 0 / 0.5 / 1 | 0.336 / 0.342 / 0.344 (null gone) |
+| Key 100 thump relative to fundamental, v0.50 / v0.75 | −33.5 / −32.3 dB |
+
+The hardness-dependent null is gone and the thump is now negligible at the
+top of the compass. The remaining uncertainty is the synthetic register
+stiffness factor itself; measured tine data would replace it.
+
+Evidence: `voice-scan-raw-cf3-20261213.json`, `voice-base-cf3-20261213.json`,
+`voice-residual-cf3-20261213.json`, `velocity-scan-cf3-20261213.json`,
+`velocity-trim-cf3-20261213.json` and `voice-scan-cf3-final-20261213.json`.
+
 ## Verification
 
-- Core CTests after the final velocity-response calibration: **219/219 passed**.
-- The exact direct-sine references in `mark_i_engine_test.cpp` were
-  re-recorded for each documented engine change.
-- Full `vst3.*` host suite after the velocity trim: **380/380 passed**. An
-  earlier run under parallel load timed out on `vst3.loaded_panel_audio`
-  (120 s limit); the isolated rerun passed in 82 s and the unloaded full rerun
-  passed 380/380.
-- Ardour 8.4.0 named-DAW create/recall passes at 44.1/48/96 kHz after the
-  trim; see [the Ardour record](ardour-named-daw-20261213.md).
+- Core CTests after the register-scaled contact time: **219/219 passed**.
+- Full `vst3.*` host suite: **380/380 passed**.
+- Ardour 8.4.0 named-DAW create/recall at 44.1/48/96 kHz: **6/6 PASS**; see
+  [the Ardour record](ardour-named-daw-20261213.md).
+- The exact direct-sine references in `mark_i_engine_test.cpp` were re-recorded
+  for each documented engine change.
 - A second named host was investigated: Carla and Qtractor are installable on
   this image, but neither offers a headless MIDI-in/audio-out session path
   comparable to Ardour's `luasession`. Verifying them requires a manual GUI

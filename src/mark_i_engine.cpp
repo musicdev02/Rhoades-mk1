@@ -211,8 +211,10 @@ void MarkIEngine::note_on(int midi_note, double velocity) noexcept {
 
     // Finite-duration contact time from hammer/tine compliance. Treated as
     // velocity-independent: the earlier near-linear velocity swing shifted the
-    // pulse spectrum enough to create velocity-dependent modal nulls.
-    const double contact_ms = (2.9 - 1.75 * eff_hardness);
+    // pulse spectrum enough to create velocity-dependent modal nulls. Stiffer
+    // treble tines shorten contact; the register factor is a synthetic
+    // development estimate pending measured tine stiffness.
+    const double contact_ms = (2.9 - 1.75 * eff_hardness) * std::pow(0.45, reg);
     const double contact_samples = std::max(8.0, contact_ms * 0.001 * internal_rate_hz_);
     v.strike_phase = 0.0;
     v.strike_inc = std::numbers::pi / contact_samples;

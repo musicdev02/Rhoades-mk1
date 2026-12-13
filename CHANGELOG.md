@@ -2,14 +2,16 @@
 
 ## 2026-12-13 — Voicing calibration, standalone affordances and VST3 portability
 
-- Register-scaled the mechanical keybed thump, made hammer contact time
+- Register-scaled the hammer contact time (stiffer treble tines), made it
   velocity-independent and weakened the thump's velocity growth, then re-ran
-  four more 2000-iteration campaigns. Static spread is 6.8 dB full compass and
-  3.8 dB through E6, and the E1–E6 spread is 3.8–5.5 dB at every velocity; the
-  worst-key attack brightness null is substantially reduced. Tradeoffs remain
-  (compressed top-octave dynamics, isolated full-compass rig outliers), all
-  documented in [the velocity audit](docs/validation/velocity-audit-20261213.md).
-  Synthetic proxies only, not physical fidelity.
+  the full calibration chain (six more 2000-iteration campaigns). The raw
+  compass spread falls from 47.3 dB to 28.1 dB and the final static spread is
+  3.6 dB full compass / 3.5 dB through E6, with 3.5–4.9 dB E1–E6 spread at every
+  velocity. The key-100 hardness sweep is now flat (0.336/0.342/0.344), so the
+  isolated top-octave null is gone. The register stiffness factor is a
+  synthetic estimate; see
+  [the velocity audit](docs/validation/velocity-audit-20261213.md). Synthetic
+  proxies only, not physical fidelity.
 
 - Added a reproducible listening-test pack generator and browser A/B harness:
   36 register/velocity/preset renders, 3 performance phrases, matching MIDI,

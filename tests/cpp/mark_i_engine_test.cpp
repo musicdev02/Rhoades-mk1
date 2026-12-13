@@ -422,10 +422,10 @@ void test_effect_delay_timing_across_rates() {
 void test_damper_pulse_matches_direct_sine() {
     constexpr std::array sample_frames{767U, 1007U, 1149U, 2601U};
     constexpr std::array<rhodes::MarkIStereoFrame, 4> reference{{
-        {-0.0075410702120047466, -0.0092778376711608671},
-        {0.019829172409038743, 0.021161477257023938},
-        {-0.046019759546947724, -0.053161579138416695},
-        {-0.048673187723486569, -0.059447921095409417},
+        {0.07293570639494297, 0.084791312581970327},
+        {-0.040431175003914813, -0.049595181095592605},
+        {-0.027869501890137763, -0.028906059116222071},
+        {-0.059240262511808653, -0.06019881760938612},
     }};
     rhodes::MarkIEngine engine;
     require(engine.prepare(96000.0), "prepare damper pulse reference");
@@ -454,22 +454,22 @@ void test_hammer_pulse_matches_direct_sine() {
     // and damper release at the supported rate endpoints.
     constexpr std::array sample_frames{13, 37, 79, 151, 257, 421, 701, 1023};
     constexpr std::array<rhodes::MarkIStereoFrame, 16> reference{{
-        {-0.027810453459079097, -0.028053138501867275},
-        {-0.48981656142500524, -0.50207254659894296},
-        {0.10175140586268358, 0.10725057283243676},
-        {0.16707519492481102, 0.18460270450669117},
-        {-0.093392374816023555, -0.11370933424027409},
-        {-0.056570729636605109, -0.085027152544694964},
-        {-0.0060926101461560023, -0.0054117674014321918},
-        {-0.030468507859780652, -0.013053867675030497},
-        {0.0063168914130012485, 0.0063260462428337376},
-        {0.15036710975972398, 0.15098816676201174},
-        {0.10043159847714725, 0.10131928790736949},
-        {-0.0040225328679385957, -0.0040907481629069171},
-        {-0.073567870564481233, -0.075702524473266974},
-        {-0.016160063590630495, -0.016934017170275838},
-        {-0.099356250924884162, -0.10736779334866163},
-        {0.0698124776571733, 0.078108740695576245},
+        {0.029563198678210334, 0.029821178870684851},
+        {0.076231901122079282, 0.078139343874147907},
+        {0.00022494047447882773, 0.00023709740948062931},
+        {0.064716891869358167, 0.071506205763980035},
+        {0.079664053885036695, 0.086455323509320559},
+        {-0.11370751650651639, -0.15750620201703244},
+        {-0.098586394775944858, -0.13509459406316512},
+        {-0.053184461596201618, -0.033095306017935533},
+        {0.0011355797493079879, 0.0011372255017337361},
+        {0.042635176566788065, 0.042811271425516724},
+        {0.093902967336567597, 0.09473295185175129},
+        {0.063993728931105096, 0.065078953399984388},
+        {0.034566617790362367, 0.035569606801917703},
+        {-0.063474109155200839, -0.066514073306328927},
+        {-0.086980308060183309, -0.093993922418319928},
+        {-0.018425482509803016, -0.020615100392461158},
     }};
     std::size_t reference_index = 0;
     rhodes::MarkIEngine engine;
@@ -560,12 +560,11 @@ void test_keyboard_voicing_balance() {
         const auto [low, high] = std::minmax_element(levels.begin() + first, levels.begin() + last);
         return *high - *low;
     };
-    // The velocity-independent contact model trades some static evenness for a
-    // much more consistent velocity response; the velocity audit below covers
-    // that side. These bounds still reject the original ~47 dB compass.
-    require(spread(0, 61) < 6.0, "bass through G5 stays level within 6 dB");
-    require(spread(0, levels.size()) < 9.0, "full compass stays level within 9 dB");
-    require(rhodes::mark_i_voice_gain_db(0) < 0.0 && rhodes::mark_i_voice_gain_db(72) > 25.0,
+    // The register-scaled contact time keeps the compass even; these bounds
+    // leave a small margin for platform floating-point differences.
+    require(spread(0, 61) < 5.0, "bass through G5 stays level within 5 dB");
+    require(spread(0, levels.size()) < 7.0, "full compass stays level within 7 dB");
+    require(rhodes::mark_i_voice_gain_db(0) < 0.0 && rhodes::mark_i_voice_gain_db(72) > 10.0,
             "voicing curve trims the bass and lifts the treble");
     require(rhodes::kMarkIVoiceResidualCount == 73, "per-key residual covers the 73-key compass");
 }
@@ -663,9 +662,9 @@ void test_voicing_generalizes_across_velocity_and_presets() {
         const double voiced_full = spread(levels, levels.size());
         const double voiced_e6 = spread(levels, 61);
         const double raw_full = spread(unvoiced, unvoiced.size());
-        require(voiced_full < 30.0, "held-out full compass stays within 30 dB");
-        require(voiced_e6 < 20.0, "held-out E1-E6 stays within 20 dB");
-        require(raw_full - voiced_full > 15.0, "voicing improves every held-out condition");
+        require(voiced_full < 16.0, "held-out full compass stays within 16 dB");
+        require(voiced_e6 < 9.0, "held-out E1-E6 stays within 9 dB");
+        require(raw_full - voiced_full > 3.0, "voicing improves every held-out condition");
         (void)condition.name;
     }
 }

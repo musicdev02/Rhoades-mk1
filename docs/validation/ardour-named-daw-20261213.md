@@ -42,12 +42,12 @@ done
 ## Observed output
 
 ```text
-PASS create at 44100 Hz, 3 controls, stereo peaks -31.14 -27.42 dBFS, pedal down/up -30.94 -75.97 dBFS
-PASS recall at 44100 Hz, 3 controls, stereo peaks -31.59 -27.07 dBFS, pedal down/up -29.61 -75.19 dBFS
-PASS create at 48000 Hz, 3 controls, stereo peaks -31.05 -27.46 dBFS, pedal down/up -30.79 -74.27 dBFS
-PASS recall at 48000 Hz, 3 controls, stereo peaks -30.24 -27.68 dBFS, pedal down/up -29.88 -72.64 dBFS
-PASS create at 96000 Hz, 3 controls, stereo peaks -30.38 -27.84 dBFS, pedal down/up -29.50 -71.05 dBFS
-PASS recall at 96000 Hz, 3 controls, stereo peaks -27.20 -31.16 dBFS, pedal down/up -30.14 -71.01 dBFS
+PASS create at 44100 Hz, 3 controls, stereo peaks -23.88 -20.21 dBFS, pedal down/up -24.27 -69.25 dBFS
+PASS recall at 44100 Hz, 3 controls, stereo peaks -23.27 -20.38 dBFS, pedal down/up -24.38 -68.66 dBFS
+PASS create at 48000 Hz, 3 controls, stereo peaks -23.79 -20.24 dBFS, pedal down/up -24.74 -69.27 dBFS
+PASS recall at 48000 Hz, 3 controls, stereo peaks -24.36 -19.82 dBFS, pedal down/up -24.61 -68.90 dBFS
+PASS create at 96000 Hz, 3 controls, stereo peaks -23.10 -20.61 dBFS, pedal down/up -24.71 -70.00 dBFS
+PASS recall at 96000 Hz, 3 controls, stereo peaks -21.97 -21.57 dBFS, pedal down/up -23.66 -65.06 dBFS
 ```
 
 Each create step checks silence before MIDI, then note-on audio on both
