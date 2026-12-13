@@ -102,5 +102,26 @@ int main() {
         std::printf("key 100 vel 0.75 bell %.2f -> brightness %.3f\n", bell,
                     capture(engine, 100, 0.75).brightness);
     }
+    for (const double hardness : {0.0, 0.5, 1.0}) {
+        auto params = dry_params();
+        params.hardness = hardness;
+        engine.set_params(params);
+        std::printf("key 100 vel 0.75 hardness %.2f -> brightness %.3f\n", hardness,
+                    capture(engine, 100, 0.75).brightness);
+    }
+    for (const double bark : {0.0, 0.55, 1.0}) {
+        auto params = dry_params();
+        params.bark = bark;
+        engine.set_params(params);
+        std::printf("key 100 vel 0.75 bark %.2f -> brightness %.3f\n", bark,
+                    capture(engine, 100, 0.75).brightness);
+    }
+    for (const double decay : {0.0, 0.55, 1.0}) {
+        auto params = dry_params();
+        params.decay = decay;
+        engine.set_params(params);
+        std::printf("key 100 vel 0.75 decay %.2f -> brightness %.3f\n", decay,
+                    capture(engine, 100, 0.75).brightness);
+    }
     return 0;
 }

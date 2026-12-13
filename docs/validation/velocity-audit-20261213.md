@@ -168,9 +168,45 @@ cmake --build build --target rhodes_mechanical_probe --parallel 2
 ./build/rhodes_mechanical_probe
 ```
 
+## Final velocity-response calibration
+
+Two further model changes were measured against the audit:
+
+1. **Velocity-independent hammer contact time.** The previous near-linear
+   `1.25 − 0.65·velocity` swing moved the pulse spectrum enough to create
+   velocity-dependent modal nulls. Contact duration now depends only on
+   hammer/tine compliance. A Hertzian `v^-1/5` variant was measured first but
+   only moved the null to another velocity, so it was rejected.
+2. **Weaker thump velocity dependence.** The keybed thump strike weight grew
+   2.5× from pp to ff, faster than the tine excitation, so harder treble
+   strikes became darker. It now grows 1.5×.
+
+After both changes, two more 2000-iteration campaigns were run: residual
+5.345 → 0.383, and velocity trim 3.883 → 2.219 (lift 4.4244 dB, register start
+0.95, pivot 1.0, power 0.5).
+
+Final measured state:
+
+| Check | Result |
+|---|---|
+| Static level spread, velocity 100 | 6.8 dB full compass, **3.8 dB through E6** |
+| Velocity-scan E1–E6 spread | **3.8–5.5 dB** at all four velocities |
+| Key 100 attack brightness, v0.50 / v0.75 | 0.237 / 0.226 (was 0.275 / 0.093) |
+| Key 100 thump relative to fundamental, v0.50 / v0.75 | −4.1 / −2.9 dB (was −5.5 / +10.5) |
+
+The top-octave brightness null is substantially reduced and no longer
+velocity-dependent. Remaining costs: the top octave's full velocity range is
+compressed (minimum 5.9 dB from pp to ff), and isolated keys under a factory
+rig can still exceed the E1–E6 spread in the full-compass aggregate (held-out
+rig full spread 27.1 dB while E1–E6 stayed at 6.6 dB). The regression bounds
+encode these actual limits.
+
+Evidence: `voice-residual-cf2-20261213.json`, `velocity-scan-cf2-20261213.json`,
+`velocity-trim-cf2-20261213.json` and `voice-scan-cf2-final-20261213.json`.
+
 ## Verification
 
-- Core CTests after the velocity trim: **219/219 passed**.
+- Core CTests after the final velocity-response calibration: **219/219 passed**.
 - The exact direct-sine references in `mark_i_engine_test.cpp` were
   re-recorded for each documented engine change.
 - Full `vst3.*` host suite after the velocity trim: **380/380 passed**. An

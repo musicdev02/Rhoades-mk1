@@ -209,8 +209,10 @@ void MarkIEngine::note_on(int midi_note, double velocity) noexcept {
     const double eff_hardness = std::clamp(
         0.55 * v.zone_hardness + 0.45 * params_.hardness, 0.05, 1.0);
 
-    // Finite-duration Hertzian contact time: 3.1ms (soft bass) down to 0.55ms (hard treble)
-    const double contact_ms = (2.9 - 1.75 * eff_hardness) * (1.25 - 0.65 * vel);
+    // Finite-duration contact time from hammer/tine compliance. Treated as
+    // velocity-independent: the earlier near-linear velocity swing shifted the
+    // pulse spectrum enough to create velocity-dependent modal nulls.
+    const double contact_ms = (2.9 - 1.75 * eff_hardness);
     const double contact_samples = std::max(8.0, contact_ms * 0.001 * internal_rate_hz_);
     v.strike_phase = 0.0;
     v.strike_inc = std::numbers::pi / contact_samples;
@@ -229,7 +231,7 @@ void MarkIEngine::note_on(int midi_note, double velocity) noexcept {
     v.strike_weights[2] = (0.10 + 0.88 * bright) * bell_scale;          // Tine Bell!
     v.strike_weights[3] = 0.08 + 0.52 * bright;                         // Flexural overtone
     v.strike_weights[4] = (0.04 + 0.65 * vel * vel * eff_hardness) * bell_scale; // Crystalline ping
-    v.strike_weights[5] = (0.12 + 0.48 * vel) * (0.25 + 1.15 * params_.damper_noise); // Keybed thump
+    v.strike_weights[5] = (0.12 + 0.10 * vel) * (0.25 + 1.15 * params_.damper_noise); // Keybed thump
 }
 
 void MarkIEngine::note_off(int midi_note) noexcept {
