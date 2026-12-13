@@ -259,6 +259,16 @@ Evidence: `voice-scan-raw-cf3-20261213.json`, `voice-base-cf3-20261213.json`,
 `voice-residual-cf3-20261213.json`, `velocity-scan-cf3-20261213.json`,
 `velocity-trim-cf3-20261213.json` and `voice-scan-cf3-final-20261213.json`.
 
+## Runtime and aliasing after the change
+
+- CPU, 73 voices / 64-frame blocks / 48 kHz: median **~670 µs** per block,
+  thread-CPU p99 ~700 µs, **0 thread-CPU deadline overruns** against the
+  1333 µs deadline. Wall-clock p99 spikes (2.7–6.7 ms) are scheduler noise, not
+  DSP overruns.
+- Non-harmonic (image/aliasing) energy share in an 8192-frame attack spectrum:
+  0.09% at C6, 0.09% at F#6, 0.49% at C7 and 0.54% at E7 (−23 to −31 dB). The
+  stronger treble excitation did not increase aliasing.
+
 ## Verification
 
 - Core CTests after the register-scaled contact time: **219/219 passed**.
