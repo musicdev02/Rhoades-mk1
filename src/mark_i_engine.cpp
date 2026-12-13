@@ -88,6 +88,10 @@ void MarkIEngine::configure_keys() noexcept {
         v.release_step_cosine = std::cos(release_step);
         v.zone_hardness = hammer_zone_hardness(k);
         v.pickup_offset_bias = 0.08 * key_hash(k, 2U);
+        // Per-key voicing: the raw tine/pickup response falls ~40 dB across the
+        // compass. The calibrated curve is a synthetic development fit, not a
+        // measurement of a physical instrument.
+        v.output_gain = std::pow(10.0, mark_i_voice_gain_db(k) / 20.0);
 
         // Mode frequency ratios:
         //   0: Fundamental (1.0)
@@ -401,7 +405,7 @@ double MarkIEngine::evaluate_pickup_substep(KeyVoice& v, double bark_drive, doub
         v.modes.im.fill(0.0);
     }
 
-    return pickup_v + thump_v;
+    return v.output_gain * (pickup_v + thump_v);
 }
 
 MarkIStereoFrame MarkIEngine::process_sample() noexcept {

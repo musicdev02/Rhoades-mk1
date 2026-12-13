@@ -2,6 +2,7 @@
 
 #include "rhodes/mark_i_effects.hpp"
 #include "rhodes/mark_i_params.hpp"
+#include "rhodes/mark_i_voicing.hpp"
 
 #include <array>
 #include <cstddef>
@@ -86,6 +87,7 @@ private:
         double cached_bark = -1.0;
         double pickup_center = 0.0;
         double pickup_normalization = 0.0;
+        double output_gain = 1.0;
         double zone_hardness = 0.5;
         double strike_phase = 0.0;
         double strike_inc = 0.0;

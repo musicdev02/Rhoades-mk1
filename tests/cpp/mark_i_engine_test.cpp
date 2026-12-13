@@ -422,10 +422,10 @@ void test_effect_delay_timing_across_rates() {
 void test_damper_pulse_matches_direct_sine() {
     constexpr std::array sample_frames{767U, 1007U, 1149U, 2601U};
     constexpr std::array<rhodes::MarkIStereoFrame, 4> reference{{
-        {0.18551800374903199, 0.21769961132845045},
-        {-0.01310738476693606, -0.02218750287569048},
-        {-0.15879718718703997, -0.18207024690154136},
-        {-0.14766974405418043, -0.16348952055829422},
+        {0.13969696398115813, 0.16389853580967248},
+        {-0.0035053305035217157, -0.010044329189564752},
+        {-0.11324800024470863, -0.12951218021077743},
+        {-0.10948395967550367, -0.11907907462316092},
     }};
     rhodes::MarkIEngine engine;
     require(engine.prepare(96000.0), "prepare damper pulse reference");
@@ -454,22 +454,22 @@ void test_hammer_pulse_matches_direct_sine() {
     // and damper release at the supported rate endpoints.
     constexpr std::array sample_frames{13, 37, 79, 151, 257, 421, 701, 1023};
     constexpr std::array<rhodes::MarkIStereoFrame, 16> reference{{
-        {0.00808782508036614, 0.00815840264856653},
-        {0.04911979354576095, 0.05034884847949435},
-        {0.03393784119968921, 0.03577201590978533},
-        {0.03319791486877421, 0.03668063874782007},
-        {-0.07439325738211827, -0.08872140746445759},
-        {-0.02478512577637005, -0.02966495957857617},
-        {-0.08214281186932776, -0.11836883277462147},
-        {-0.12967626806187382, -0.14196733591707045},
-        {5.05061475872237e-6, 5.05793442208882e-6},
-        {0.00145072329063724, 0.00145671517183700},
-        {0.01195936529587912, 0.01206507109292201},
-        {0.01357270789223822, 0.01380287786294684},
-        {0.09779297138701749, 0.10063054364541389},
-        {0.11172348572286472, 0.11707425623318628},
-        {-0.06098924465073811, -0.06590708239486695},
-        {-0.06790632446156085, -0.07597606712949435},
+        {0.39098045236621171, 0.39439230280408583},
+        {0.67922039182863214, 0.69621556044414346},
+        {-0.83373826835174936, -0.87839835051367798},
+        {0.21031608395282936, 0.23237990484716187},
+        {-0.42185368151650521, -0.54437407641212376},
+        {-0.48171683888439271, -0.73575158387187278},
+        {0.21784369875546056, 0.31857439006517796},
+        {-0.036015743088303763, 0.00048650234549231627},
+        {0.00031328644612756341, 0.00031374048022687071},
+        {0.088389146935979865, 0.088754218118890435},
+        {0.56707487420822233, 0.57208710521531692},
+        {0.39605305153648068, 0.40276943562099649},
+        {0.1745741775565714, 0.17963964224427859},
+        {-0.57105865162424974, -0.59840835140317183},
+        {-0.80169056506353098, -0.8662607701722721},
+        {0.90195686314112233, 0.9648331971419456},
     }};
     std::size_t reference_index = 0;
     rhodes::MarkIEngine engine;
@@ -532,6 +532,37 @@ void test_sustain_retrigger_and_realtime_speed() {
     require(eng.active_voice_count() == 0, "voices auto-sleep after damping");
 }
 
+void test_keyboard_voicing_balance() {
+    rhodes::MarkIEngine engine;
+    require(engine.prepare(48000.0), "prepare voicing balance");
+    rhodes::MarkIParams params{};
+    params.cabinet = rhodes::CabinetMode::DirectDI;
+    params.vibrato_on = false;
+    params.chorus_mix = params.phaser_mix = params.reverb_mix = 0.0;
+    engine.set_params(params);
+    std::vector<double> levels;
+    for (int note = rhodes::kMarkIMinMidi; note <= rhodes::kMarkIMaxMidi; ++note) {
+        engine.reset();
+        engine.note_on(note, 0.8);
+        constexpr int frames = 7200; // 150 ms
+        double sum = 0.0;
+        for (int i = 0; i < frames; ++i) {
+            const auto frame = engine.process_sample();
+            const double mono = 0.5 * (frame.left + frame.right);
+            sum += mono * mono;
+        }
+        levels.push_back(10.0 * std::log10(sum / frames + 1e-30));
+    }
+    const auto spread = [&](std::size_t first, std::size_t last) {
+        const auto [low, high] = std::minmax_element(levels.begin() + first, levels.begin() + last);
+        return *high - *low;
+    };
+    require(spread(0, 61) < 6.0, "bass through G5 stays level within 6 dB");
+    require(spread(0, levels.size()) < 20.0, "full compass stays level within 20 dB");
+    require(rhodes::mark_i_voice_gain_db(0) < 0.0 && rhodes::mark_i_voice_gain_db(72) > 25.0,
+            "voicing curve trims the bass and lifts the treble");
+}
+
 } // namespace
 
 int main() {
@@ -552,6 +583,7 @@ int main() {
         test_prepare_and_rates();
         test_velocity_bark_and_harmonics();
         test_all_73_keys_and_presets();
+        test_keyboard_voicing_balance();
         test_velocity_graph_matches_strike_response();
         test_pitch_bend_after_reset_and_reprepare();
         test_half_pedal_decay_is_continuous();

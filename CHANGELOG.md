@@ -1,5 +1,19 @@
 # Change log
 
+## 2026-12-13 — Voicing calibration, standalone affordances and VST3 portability
+
+- Added a smooth per-key voicing curve after a deterministic 2000-iteration
+  calibration campaign. The dry compass level spread falls from 47.3 dB to
+  16.9 dB overall and from 18.3 dB to 3.9 dB through E6. This is a synthetic
+  proxy improvement, not measured instrument fidelity; see
+  [the calibration report](docs/validation/voice-calibration-20261213.md).
+- Added an F1 help overlay, knob hover names/values and peak-hold/clip meters to
+  the standalone panel, verified by the headless self-test and the Xvfb GUI
+  smoke test.
+- Fixed GCC `-Wshadow` errors in three VST3 host fixtures so the pinned-SDK
+  check aggregate builds with warnings as errors. The complete `vst3.*` suite
+  passes locally: 380/380 on Linux.
+
 ## 2026-12-01 — Usable Windows/Linux development pre-alpha
 
 - Added a musician first-play guide with installation, MIDI routing, headroom,
