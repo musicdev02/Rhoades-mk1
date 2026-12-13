@@ -1,0 +1,45 @@
+"""Tests for the per-key voicing calibration tool."""
+
+import math
+import unittest
+
+from tools import voice_calibration as calibration
+
+
+class VoiceCalibrationTests(unittest.TestCase):
+    def test_gain_curve_hits_control_points(self):
+        parameters = [float(i) for i in range(calibration.CONTROL_POINTS)]
+        self.assertAlmostEqual(calibration.gain_curve_db(parameters, calibration.MIN_MIDI), 0.0)
+        self.assertAlmostEqual(calibration.gain_curve_db(parameters, calibration.MAX_MIDI), 8.0)
+        midpoint = (calibration.MIN_MIDI + calibration.MAX_MIDI) // 2
+        self.assertGreater(calibration.gain_curve_db(parameters, midpoint), 0.0)
+        self.assertLess(calibration.gain_curve_db(parameters, midpoint), 8.0)
+
+    def test_measure_pcm_recovers_level_and_centroid(self):
+        rate = 8192
+        frequency = 512.0
+        samples = [0.25 * math.sin(math.tau * frequency * i / rate) for i in range(rate)]
+        measured = calibration.measure_pcm(samples, rate)
+        self.assertAlmostEqual(measured["centroid_hz"], frequency, delta=8.0)
+        self.assertAlmostEqual(measured["level_db"], 20 * math.log10(0.25 / math.sqrt(2)), delta=0.5)
+        self.assertLessEqual(measured["peak"], 0.26)
+
+    def test_optimizer_improves_and_is_deterministic(self):
+        # Synthetic 30 dB treble rolloff with a gentle curve.
+        levels = [-0.5 * i - 0.01 * i * i for i in range(73)]
+        first = calibration.optimize(levels, iterations=400, seed=7)
+        second = calibration.optimize(levels, iterations=400, seed=7)
+        self.assertLess(first["best_score"], first["initial_score"])
+        self.assertEqual(first["best_parameters_db"], second["best_parameters_db"])
+        self.assertEqual(len(first["history"]), 400)
+        for value in first["best_parameters_db"]:
+            self.assertGreaterEqual(value, calibration.GAIN_MIN_DB)
+            self.assertLessEqual(value, calibration.GAIN_MAX_DB)
+
+    def test_optimizer_rejects_empty_input(self):
+        with self.assertRaises(ValueError):
+            calibration.optimize([], iterations=10)
+
+
+if __name__ == "__main__":
+    unittest.main()
