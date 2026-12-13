@@ -140,6 +140,27 @@ Evidence: `voice-residual-thump-20261213.json`,
 `velocity-scan-thump-20261213.json`, `velocity-trim-thump-20261213.json` and
 `voice-scan-final-20261213.json`.
 
+### Remaining null at key 100 / velocity 0.75
+
+The probe now also attributes the attack to individual partials with a Goertzel
+transform over 4096 frames (dry, factory preset, levels relative to the
+fundamental):
+
+| Key / velocity | Level | Brightness | h2 | Thump |
+|---|---|---|---|---|
+| 100 / 0.50 | −16.8 dB | 0.275 | −46.7 dB | −5.5 dB |
+| 100 / 0.75 | −16.7 dB | 0.093 | −27.7 dB | **+10.5 dB** |
+| 96 / 0.50 | −32.8 dB | 0.149 | −31.7 dB | +1.0 dB |
+| 96 / 0.75 | −21.2 dB | 0.254 | −52.1 dB | −11.4 dB |
+
+At the null the thump is 10.5 dB *above* the fundamental. A bell sweep has no
+effect on it (brightness 0.093, 0.093 and 0.092 at bell 0, 0.5 and 1.0), so the
+tine bell modes are not the cause. Further reducing the thump strike weight
+(`1 − 0.9·reg`, tested) raised that one key only to about 0.159 and left four
+keys with non-monotonic level, so it was reverted. The remaining null is not a
+simple thump or bell weighting problem; it likely needs per-mode pickup
+geometry/phase work.
+
 Reproduce the probe with:
 
 ```sh
