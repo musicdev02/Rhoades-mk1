@@ -210,9 +210,18 @@ The held-out preset 7 full-compass aggregate is dominated by key 97
 (−40.8 dB) against key 100 (−13.8 dB). Removing effects one at a time does
 not recover it: dry −39.0 dB, no chorus −40.8, no phaser −40.8, no reverb
 −40.3, no vibrato −39.8, direct DI −40.5. It is therefore a tine-mode null at
-that key and velocity, not an effect notch. The bounded residual table cannot
-absorb it (it would need roughly +20 dB), so it remains an open model-level
-item alongside the other narrow top-octave nulls.
+that key and velocity, not an effect notch.
+
+Substituting preset 0's parameter values one at a time isolates the cause:
+hardness alone recovers the key (−39.0 → −26.6 dB), while bark, bell,
+mechanical, decay, velocity curve, bass, treble and drive change nothing.
+Preset 7 uses hardness 0.70 instead of 0.50, so the shorter contact time moves
+the pulse spectrum into another null. This matches the earlier hardness sweep
+at key 100 and points at the prescribed-pulse approximation rather than the
+pickup network. The bounded residual table cannot absorb it (it would need
+roughly +20 dB), so it remains an open model-level item; a proper fix means
+moving toward the solved-contact model already used offline, not another
+weight trim.
 
 ## Verification
 
