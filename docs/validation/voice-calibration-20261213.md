@@ -58,6 +58,15 @@ python3 tools/voice_calibration.py emit \
     --calibration /tmp/voice-calibration.json > include/rhodes/mark_i_voicing.hpp
 ```
 
+## Verification
+
+- Core CTests after the change: **219/219 passed**.
+- Full `vst3.*` host suite after the change (Linux, GCC 13, pinned SDK):
+  **380/380 passed**.
+- Python tooling suite: **1097/1099 passed**, 1 skipped. The two failures are
+  pre-existing `test_metadata_boundaries` cases tied to running as root on this
+  overlay filesystem; the same two fail at the pre-change commit `a59ddee`.
+
 ## Limits
 
 - The target curve is an engineering/perceptual heuristic, not measured
