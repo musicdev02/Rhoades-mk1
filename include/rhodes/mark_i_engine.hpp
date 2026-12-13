@@ -88,6 +88,7 @@ private:
         double pickup_center = 0.0;
         double pickup_normalization = 0.0;
         double output_gain = 1.0;
+        double velocity_gain = 1.0;
         double zone_hardness = 0.5;
         double strike_phase = 0.0;
         double strike_inc = 0.0;

@@ -23,6 +23,13 @@
   soft-velocity top octave remains 8–15 dB below target. Synthetic proxy
   measurements only; see
   [the velocity audit](docs/validation/velocity-audit-20261213.md).
+- Added a bounded velocity-dependent register trim after a third 2000-iteration
+  campaign. Soft/mid E1–E6 spread improves on fitted and held-out scans (for
+  example 22.7 → 15.2 dB at velocity 32, and 16.5 → 9.0 dB on the held-out rig),
+  at the cost of up to ~1.3 dB local velocity inversion on four top keys and
+  some worse full-compass cases. The audit now allows ≤2 dB local inversion but
+  requires ≥8 dB overall dynamics. Synthetic proxies only; see
+  [the velocity audit](docs/validation/velocity-audit-20261213.md).
 - Verified the built Mark I VST3 in Ardour 8.4.0 at 44.1, 48 and 96 kHz with
   the headless `luasession` runner: create and recall both pass, including
   stereo MIDI audio, pedal damping and restored Volume/Cabinet/Phaser state.

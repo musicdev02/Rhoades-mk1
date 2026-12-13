@@ -60,6 +60,36 @@ class VoiceCalibrationTests(unittest.TestCase):
         self.assertIn("return base + kMarkIVoiceResidualDb", header)
         self.assertNotIn("kMarkIVoiceResidualDb", calibration._emit_header(base))
 
+    def test_velocity_trim_shape(self):
+        parameters = [8.0, 0.6, 0.75, 1.0]
+        self.assertAlmostEqual(calibration.velocity_trim_db(parameters, 100, 1.0), 0.0)
+        self.assertLess(calibration.velocity_trim_db(parameters, 28, 0.3), 0.0)
+        self.assertGreater(calibration.velocity_trim_db(parameters, 100, 0.3), 0.0)
+        self.assertGreater(calibration.velocity_trim_db(parameters, 100, 0.3),
+                           calibration.velocity_trim_db(parameters, 100, 0.7))
+
+    def test_velocity_trim_optimizer_improves_synthetic_scan(self):
+        velocities = [32, 64, 96, 127]
+        rows = []
+        for key in range(73):
+            levels = {}
+            for velocity in velocities:
+                treble = max(0, key - 40) * 0.35
+                soft = (127 - velocity) / 127.0
+                levels[str(velocity)] = -30.0 - treble * soft
+            rows.append({"midi": 28 + key, "levels_db": levels})
+        result = calibration.optimize_velocity_trim(rows, velocities, iterations=600, seed=5)
+        self.assertLess(result["best_score"], result["initial_score"])
+        self.assertGreater(result["parameters"]["lift_db"], 0.0)
+        self.assertLessEqual(result["parameters"]["lift_db"], calibration.VELOCITY_TRIM_BOUNDS[0][1])
+
+    def test_emitted_header_contains_velocity_trim(self):
+        trim = {"lift_db": 8.0, "register_start": 0.6, "velocity_pivot": 0.8, "velocity_power": 1.0}
+        header = calibration._emit_header([0.0] * calibration.CONTROL_POINTS,
+                                          [0.0] * calibration.RESIDUAL_POINTS, trim)
+        self.assertIn("mark_i_velocity_trim_db", header)
+        self.assertIn("kMarkIVelocityTrimLiftDb", header)
+
     def test_optimizer_rejects_empty_input(self):
         with self.assertRaises(ValueError):
             calibration.optimize([], iterations=10)

@@ -57,16 +57,54 @@ are 8–15 dB below the target at velocity 50, even though the voicing still
 removes more than 30 dB of the raw spread. The regression therefore encodes
 the current validated bounds (full spread < 24 dB, E1–E6 < 20 dB, and > 15 dB
 full-spread improvement per condition) rather than pretending the soft case is
-already even. A velocity-dependent voicing trim is the next candidate fix.
+already even. The velocity-dependent campaign below addresses that case.
+
+## Velocity-dependent voicing campaign
+
+The soft-velocity top octave stayed 8–15 dB low after the static calibration. A
+third deterministic 2000-iteration campaign fit a bounded register tilt that
+fades out as strike velocity rises:
+
+| Parameter | Value | Bound |
+|---|---|---|
+| lift | 7.8729 dB | 0…12 dB |
+| register start | 0.5774 | 0.30…0.95 |
+| velocity pivot | 1.0000 | 0.20…1.0 |
+| velocity power | 0.5000 | 0.5…3.0 |
+
+The lift is capped at 12 dB to limit dynamic compression, and the objective
+penalizes any key where a harder strike would become quieter. The campaign was
+fitted on preset 0 dry at MIDI velocities 32/64/95/127 and evaluated on the
+held-out preset 7 rig scan.
+
+| Condition | E1–E6 spread before | after |
+|---|---|---|
+| fitted, velocity 32 | 22.7 dB | 15.2 dB |
+| fitted, velocity 64 | 14.2 dB | 8.1 dB |
+| fitted, velocity 95 | 4.5 dB | 3.1 dB |
+| held-out rig, velocity 32 | 16.5 dB | 9.0 dB |
+| held-out rig, velocity 64 | 6.7 dB | 3.4 dB |
+| held-out rig, velocity 95 | 4.6 dB | 7.1 dB |
+
+The trim substantially improves the targeted soft/mid E1–E6 balance on both
+fitted and held-out data, but it is not a free win: full-compass spread can
+rise on some held-out conditions (for example 8.1 → 12.5 dB at velocity 64 on
+the rig), and up to ~1.3 dB of local velocity inversion remains on four top
+keys whose base level is flat between steps. The audit therefore allows at
+most 2 dB of local inversion while requiring at least 8 dB of overall
+soft-to-hard dynamics. Further work needs a model-level fix, not more trim.
 
 ## Verification
 
-- Core CTests: **219/219 passed**.
+- Core CTests after the velocity trim: **219/219 passed**.
 - The exact direct-sine references in `mark_i_engine_test.cpp` were
-  re-recorded for this documented envelope change.
-- VST3 host suite: **380/380 passed** for the same plugin source.
-- Ardour 8.4.0 named-DAW create/recall passes at 44.1/48/96 kHz; see
-  [the Ardour record](ardour-named-daw-20261213.md).
+  re-recorded for each documented engine change.
+- Full `vst3.*` host suite after the velocity trim: **380/380 passed**. An
+  earlier run under parallel load timed out on `vst3.loaded_panel_audio`
+  (120 s limit); the isolated rerun passed in 82 s and the unloaded full rerun
+  passed 380/380.
+- Ardour 8.4.0 named-DAW create/recall passes at 44.1/48/96 kHz after the
+  trim; see [the Ardour record](ardour-named-daw-20261213.md).
 - A second named host was investigated: Carla and Qtractor are installable on
   this image, but neither offers a headless MIDI-in/audio-out session path
   comparable to Ardour's `luasession`. Verifying them requires a manual GUI

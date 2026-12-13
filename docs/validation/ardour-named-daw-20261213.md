@@ -16,8 +16,10 @@ editor embedding, or any other DAW.
 | Source script | `tools/ardour_mark_i_smoke.lua` |
 | Rates | 44.1, 48 and 96 kHz |
 
-The bundle was linked into `~/.vst3/` and scanned once with
+The bundle was linked into `~/.vst3/` and scanned with
 `ardour-vst3-scanner -f`; the scanner reported `Found Plugin: Rhodes Mark I`.
+The scan must be repeated after every rebuild, otherwise Ardour's cache makes
+the Lua script report `Mark I VST3 not found`.
 The Ardour command-line tools require its private libraries and paths:
 
 ```sh
@@ -40,12 +42,12 @@ done
 ## Observed output
 
 ```text
-PASS create at 44100 Hz, 3 controls, stereo peaks -22.94 -19.25 dBFS, pedal down/up -22.84 -68.68 dBFS
-PASS recall at 44100 Hz, 3 controls, stereo peaks -23.33 -18.94 dBFS, pedal down/up -23.76 -69.43 dBFS
-PASS create at 48000 Hz, 3 controls, stereo peaks -22.99 -19.33 dBFS, pedal down/up -23.25 -66.09 dBFS
-PASS recall at 48000 Hz, 3 controls, stereo peaks -18.37 -23.32 dBFS, pedal down/up -22.94 -64.27 dBFS
-PASS create at 96000 Hz, 3 controls, stereo peaks -22.16 -19.66 dBFS, pedal down/up -22.98 -62.87 dBFS
-PASS recall at 96000 Hz, 3 controls, stereo peaks -18.28 -23.01 dBFS, pedal down/up -22.96 -63.09 dBFS
+PASS create at 44100 Hz, 3 controls, stereo peaks -24.13 -20.45 dBFS, pedal down/up -25.12 -67.20 dBFS
+PASS recall at 44100 Hz, 3 controls, stereo peaks -24.07 -20.41 dBFS, pedal down/up -25.32 -70.30 dBFS
+PASS create at 48000 Hz, 3 controls, stereo peaks -24.04 -20.48 dBFS, pedal down/up -25.18 -67.63 dBFS
+PASS recall at 48000 Hz, 3 controls, stereo peaks -21.33 -21.15 dBFS, pedal down/up -24.52 -66.11 dBFS
+PASS create at 96000 Hz, 3 controls, stereo peaks -23.36 -20.86 dBFS, pedal down/up -24.83 -68.40 dBFS
+PASS recall at 96000 Hz, 3 controls, stereo peaks -20.02 -24.44 dBFS, pedal down/up -24.78 -62.80 dBFS
 ```
 
 Each create step checks silence before MIDI, then note-on audio on both

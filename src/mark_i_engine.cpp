@@ -178,6 +178,7 @@ void MarkIEngine::reset() noexcept {
         v.strike_phase = 0.0;
         v.strike_inc = 0.0;
         v.strike_amp = 0.0;
+        v.velocity_gain = 1.0;
         v.release_thump_env = 0.0;
         v.modes.re.fill(0.0);
         v.modes.im.fill(0.0);
@@ -198,6 +199,8 @@ void MarkIEngine::note_on(int midi_note, double velocity) noexcept {
     auto& v = keys_[k];
     v.held = true;
     v.active = true;
+    // Soft-velocity register compensation, calibrated across all 73 keys.
+    v.velocity_gain = std::pow(10.0, mark_i_velocity_trim_db(k, vel) / 20.0);
 
     const double reg = static_cast<double>(k) / static_cast<double>(kMarkIKeyCount - 1);
     const double eff_hardness = std::clamp(
@@ -409,7 +412,7 @@ double MarkIEngine::evaluate_pickup_substep(KeyVoice& v, double bark_drive, doub
         v.modes.im.fill(0.0);
     }
 
-    return v.output_gain * (pickup_v + thump_v);
+    return v.output_gain * v.velocity_gain * (pickup_v + thump_v);
 }
 
 MarkIStereoFrame MarkIEngine::process_sample() noexcept {

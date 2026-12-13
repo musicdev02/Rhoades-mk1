@@ -2,6 +2,8 @@
 // calibration of the current model; not a physical measurement.
 #pragma once
 
+#include <algorithm>
+#include <cmath>
 #include <cstddef>
 
 namespace rhodes {
@@ -27,6 +29,25 @@ inline constexpr double kMarkIVoiceResidualDb[kMarkIVoiceResidualCount] = {
         fraction * (kMarkIVoiceGainDb[index + 1] - kMarkIVoiceGainDb[index]);
     const std::size_t clamped = key < kMarkIVoiceResidualCount ? key : kMarkIVoiceResidualCount - 1;
     return base + kMarkIVoiceResidualDb[clamped];
+}
+
+// Measured soft-velocity treble compensation. Fades to zero as the
+// effective strike velocity reaches the pivot.
+inline constexpr double kMarkIVelocityTrimLiftDb = 7.8729;
+inline constexpr double kMarkIVelocityTrimRegisterStart = 0.5774;
+inline constexpr double kMarkIVelocityTrimVelocityPivot = 1.0000;
+inline constexpr double kMarkIVelocityTrimVelocityPower = 0.5000;
+
+[[nodiscard]] inline double mark_i_velocity_trim_db(std::size_t key, double velocity) noexcept {
+    const double reg = static_cast<double>(key) / 72.0;
+    const double register_shape = std::clamp(
+        (reg - kMarkIVelocityTrimRegisterStart) / (1.0 - kMarkIVelocityTrimRegisterStart),
+        -0.5, 1.0);
+    const double velocity_shape = velocity >= kMarkIVelocityTrimVelocityPivot ? 0.0 :
+        (kMarkIVelocityTrimVelocityPivot - velocity) / kMarkIVelocityTrimVelocityPivot;
+    const double clamped = velocity_shape <= 0.0 ? 0.0 : (velocity_shape >= 1.0 ? 1.0 : velocity_shape);
+    return kMarkIVelocityTrimLiftDb * register_shape *
+           std::pow(clamped, kMarkIVelocityTrimVelocityPower);
 }
 
 } // namespace rhodes

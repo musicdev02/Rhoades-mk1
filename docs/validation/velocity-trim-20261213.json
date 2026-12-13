@@ -1,0 +1,10125 @@
+{
+ "kind": "mark-i-velocity-trim",
+ "seed": 20261213,
+ "iterations": 2000,
+ "velocities": [
+  32,
+  64,
+  95,
+  127
+ ],
+ "bounds": [
+  [
+   0.0,
+   12.0
+  ],
+  [
+   0.3,
+   0.95
+  ],
+  [
+   0.2,
+   1.0
+  ],
+  [
+   0.5,
+   3.0
+  ]
+ ],
+ "initial_score": 19.526019078,
+ "best_score": 14.284982459,
+ "parameters": {
+  "lift_db": 7.8729,
+  "register_start": 0.5774,
+  "velocity_pivot": 1.0,
+  "velocity_power": 0.5
+ },
+ "history": [
+  {
+   "iteration": 1,
+   "score": 19.526019078,
+   "best_score": 19.526019078
+  },
+  {
+   "iteration": 2,
+   "score": 19.526019078,
+   "best_score": 19.526019078
+  },
+  {
+   "iteration": 3,
+   "score": 19.475830661,
+   "best_score": 19.475830661
+  },
+  {
+   "iteration": 4,
+   "score": 17.948248027,
+   "best_score": 17.948248027
+  },
+  {
+   "iteration": 5,
+   "score": 17.947131938,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 6,
+   "score": 18.015537001,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 7,
+   "score": 18.015537001,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 8,
+   "score": 18.155545855,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 9,
+   "score": 18.361031488,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 10,
+   "score": 18.361031488,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 11,
+   "score": 18.31717746,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 12,
+   "score": 18.247992103,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 13,
+   "score": 18.247992103,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 14,
+   "score": 18.247992103,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 15,
+   "score": 18.247992103,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 16,
+   "score": 18.248328479,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 17,
+   "score": 18.248328479,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 18,
+   "score": 19.121041099,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 19,
+   "score": 19.225368595,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 20,
+   "score": 19.225368595,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 21,
+   "score": 19.127877443,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 22,
+   "score": 19.127877443,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 23,
+   "score": 19.127877443,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 24,
+   "score": 20.946960409,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 25,
+   "score": 20.946960409,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 26,
+   "score": 20.946960409,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 27,
+   "score": 20.946960409,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 28,
+   "score": 20.946960409,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 29,
+   "score": 20.946960409,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 30,
+   "score": 20.946960409,
+   "best_score": 17.947131938
+  },
+  {
+   "iteration": 31,
+   "score": 17.104933745,
+   "best_score": 17.104933745
+  },
+  {
+   "iteration": 32,
+   "score": 17.13987295,
+   "best_score": 17.104933745
+  },
+  {
+   "iteration": 33,
+   "score": 17.124789757,
+   "best_score": 17.104933745
+  },
+  {
+   "iteration": 34,
+   "score": 17.104262916,
+   "best_score": 17.104262916
+  },
+  {
+   "iteration": 35,
+   "score": 17.109562371,
+   "best_score": 17.104262916
+  },
+  {
+   "iteration": 36,
+   "score": 17.109562371,
+   "best_score": 17.104262916
+  },
+  {
+   "iteration": 37,
+   "score": 17.138518811,
+   "best_score": 17.104262916
+  },
+  {
+   "iteration": 38,
+   "score": 17.138518811,
+   "best_score": 17.104262916
+  },
+  {
+   "iteration": 39,
+   "score": 17.136034632,
+   "best_score": 17.104262916
+  },
+  {
+   "iteration": 40,
+   "score": 16.636087066,
+   "best_score": 16.636087066
+  },
+  {
+   "iteration": 41,
+   "score": 16.15398779,
+   "best_score": 16.15398779
+  },
+  {
+   "iteration": 42,
+   "score": 14.943534813,
+   "best_score": 14.943534813
+  },
+  {
+   "iteration": 43,
+   "score": 14.943534813,
+   "best_score": 14.943534813
+  },
+  {
+   "iteration": 44,
+   "score": 14.990030497,
+   "best_score": 14.943534813
+  },
+  {
+   "iteration": 45,
+   "score": 14.730445773,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 46,
+   "score": 15.17074938,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 47,
+   "score": 15.17074938,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 48,
+   "score": 15.587457736,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 49,
+   "score": 15.587457736,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 50,
+   "score": 15.587457736,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 51,
+   "score": 15.587457736,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 52,
+   "score": 15.587457736,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 53,
+   "score": 15.217882642,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 54,
+   "score": 15.226097064,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 55,
+   "score": 15.226097064,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 56,
+   "score": 15.249428762,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 57,
+   "score": 14.964593206,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 58,
+   "score": 14.964593206,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 59,
+   "score": 14.964593206,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 60,
+   "score": 14.775301102,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 61,
+   "score": 14.775301102,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 62,
+   "score": 14.775301102,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 63,
+   "score": 15.031101943,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 64,
+   "score": 15.0326495,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 65,
+   "score": 15.0326495,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 66,
+   "score": 15.0326495,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 67,
+   "score": 15.121066862,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 68,
+   "score": 15.066354677,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 69,
+   "score": 15.066354677,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 70,
+   "score": 14.855243145,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 71,
+   "score": 15.029232438,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 72,
+   "score": 15.029232438,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 73,
+   "score": 14.85840981,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 74,
+   "score": 14.962959631,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 75,
+   "score": 15.210610053,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 76,
+   "score": 15.210610053,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 77,
+   "score": 15.21346714,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 78,
+   "score": 15.21346714,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 79,
+   "score": 15.087119726,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 80,
+   "score": 15.087119726,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 81,
+   "score": 15.087119726,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 82,
+   "score": 15.961669469,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 83,
+   "score": 15.961669469,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 84,
+   "score": 15.814154483,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 85,
+   "score": 15.814154483,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 86,
+   "score": 15.814154483,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 87,
+   "score": 15.720712733,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 88,
+   "score": 15.526233235,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 89,
+   "score": 15.628019246,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 90,
+   "score": 15.628019246,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 91,
+   "score": 15.628019246,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 92,
+   "score": 15.477156056,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 93,
+   "score": 15.477156056,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 94,
+   "score": 15.477156056,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 95,
+   "score": 15.477156056,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 96,
+   "score": 15.477156056,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 97,
+   "score": 15.190596682,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 98,
+   "score": 15.190596682,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 99,
+   "score": 15.414893064,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 100,
+   "score": 15.414893064,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 101,
+   "score": 15.608460085,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 102,
+   "score": 15.978800728,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 103,
+   "score": 15.978800728,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 104,
+   "score": 15.850352018,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 105,
+   "score": 15.850352018,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 106,
+   "score": 15.850352018,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 107,
+   "score": 16.208942299,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 108,
+   "score": 16.821405646,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 109,
+   "score": 15.646059818,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 110,
+   "score": 16.283595802,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 111,
+   "score": 15.646059818,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 112,
+   "score": 15.646059818,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 113,
+   "score": 15.646059818,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 114,
+   "score": 15.646059818,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 115,
+   "score": 15.646059818,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 116,
+   "score": 15.646059818,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 117,
+   "score": 15.860297049,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 118,
+   "score": 15.860297049,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 119,
+   "score": 15.860297049,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 120,
+   "score": 15.860297049,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 121,
+   "score": 15.860297049,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 122,
+   "score": 15.684199084,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 123,
+   "score": 15.684199084,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 124,
+   "score": 15.684199084,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 125,
+   "score": 15.346087642,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 126,
+   "score": 15.346087642,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 127,
+   "score": 15.346087642,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 128,
+   "score": 15.807418935,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 129,
+   "score": 15.807418935,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 130,
+   "score": 15.807418935,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 131,
+   "score": 15.926302288,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 132,
+   "score": 15.886094692,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 133,
+   "score": 15.943155315,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 134,
+   "score": 15.788266369,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 135,
+   "score": 15.788266369,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 136,
+   "score": 15.840733089,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 137,
+   "score": 17.61094177,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 138,
+   "score": 17.584387669,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 139,
+   "score": 17.584387669,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 140,
+   "score": 17.713046179,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 141,
+   "score": 17.713046179,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 142,
+   "score": 17.713046179,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 143,
+   "score": 17.624562861,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 144,
+   "score": 18.092166515,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 145,
+   "score": 18.047413405,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 146,
+   "score": 17.492010688,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 147,
+   "score": 18.302432201,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 148,
+   "score": 17.492010688,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 149,
+   "score": 17.492010688,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 150,
+   "score": 17.44098859,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 151,
+   "score": 17.697458861,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 152,
+   "score": 18.398900484,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 153,
+   "score": 18.510563682,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 154,
+   "score": 18.325652128,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 155,
+   "score": 18.334810678,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 156,
+   "score": 18.328528996,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 157,
+   "score": 18.705268525,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 158,
+   "score": 18.698741972,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 159,
+   "score": 18.686217892,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 160,
+   "score": 18.436521412,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 161,
+   "score": 18.435505123,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 162,
+   "score": 18.435505123,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 163,
+   "score": 17.812559146,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 164,
+   "score": 17.812559146,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 165,
+   "score": 17.829755175,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 166,
+   "score": 17.66840544,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 167,
+   "score": 17.66840544,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 168,
+   "score": 16.941993057,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 169,
+   "score": 16.937954256,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 170,
+   "score": 16.937954256,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 171,
+   "score": 16.937954256,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 172,
+   "score": 16.937954256,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 173,
+   "score": 16.937954256,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 174,
+   "score": 16.937954256,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 175,
+   "score": 16.697910882,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 176,
+   "score": 16.697910882,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 177,
+   "score": 16.697910882,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 178,
+   "score": 16.697910882,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 179,
+   "score": 16.697910882,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 180,
+   "score": 16.518253784,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 181,
+   "score": 17.491247787,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 182,
+   "score": 17.491247787,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 183,
+   "score": 17.493207477,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 184,
+   "score": 17.493207477,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 185,
+   "score": 17.493207477,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 186,
+   "score": 17.658419898,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 187,
+   "score": 17.603031537,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 188,
+   "score": 17.603031537,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 189,
+   "score": 17.493529442,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 190,
+   "score": 17.491569764,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 191,
+   "score": 17.584651572,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 192,
+   "score": 15.691899497,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 193,
+   "score": 15.691899497,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 194,
+   "score": 15.691899497,
+   "best_score": 14.730445773
+  },
+  {
+   "iteration": 195,
+   "score": 14.529770143,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 196,
+   "score": 14.529770143,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 197,
+   "score": 14.800985704,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 198,
+   "score": 14.800985704,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 199,
+   "score": 14.800985704,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 200,
+   "score": 14.640268972,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 201,
+   "score": 14.676181914,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 202,
+   "score": 14.676181914,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 203,
+   "score": 15.407604117,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 204,
+   "score": 14.676181914,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 205,
+   "score": 14.641117782,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 206,
+   "score": 14.641117782,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 207,
+   "score": 14.639588169,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 208,
+   "score": 15.480438499,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 209,
+   "score": 15.480438499,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 210,
+   "score": 15.243843282,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 211,
+   "score": 15.243843282,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 212,
+   "score": 15.243843282,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 213,
+   "score": 15.243843282,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 214,
+   "score": 15.243843282,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 215,
+   "score": 15.243843282,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 216,
+   "score": 15.248101308,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 217,
+   "score": 15.581054679,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 218,
+   "score": 15.197377813,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 219,
+   "score": 15.197377813,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 220,
+   "score": 15.197377813,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 221,
+   "score": 15.197377813,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 222,
+   "score": 15.197377813,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 223,
+   "score": 15.211860747,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 224,
+   "score": 15.211860747,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 225,
+   "score": 15.211860747,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 226,
+   "score": 15.197377813,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 227,
+   "score": 15.197377813,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 228,
+   "score": 15.197377813,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 229,
+   "score": 15.197377813,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 230,
+   "score": 15.183407343,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 231,
+   "score": 15.177945748,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 232,
+   "score": 15.177945748,
+   "best_score": 14.529770143
+  },
+  {
+   "iteration": 233,
+   "score": 14.352318822,
+   "best_score": 14.352318822
+  },
+  {
+   "iteration": 234,
+   "score": 14.314213035,
+   "best_score": 14.314213035
+  },
+  {
+   "iteration": 235,
+   "score": 14.333009687,
+   "best_score": 14.314213035
+  },
+  {
+   "iteration": 236,
+   "score": 14.328391653,
+   "best_score": 14.314213035
+  },
+  {
+   "iteration": 237,
+   "score": 14.328391653,
+   "best_score": 14.314213035
+  },
+  {
+   "iteration": 238,
+   "score": 14.328391653,
+   "best_score": 14.314213035
+  },
+  {
+   "iteration": 239,
+   "score": 14.303272435,
+   "best_score": 14.303272435
+  },
+  {
+   "iteration": 240,
+   "score": 14.303272435,
+   "best_score": 14.303272435
+  },
+  {
+   "iteration": 241,
+   "score": 14.303272435,
+   "best_score": 14.303272435
+  },
+  {
+   "iteration": 242,
+   "score": 14.303272435,
+   "best_score": 14.303272435
+  },
+  {
+   "iteration": 243,
+   "score": 14.303272435,
+   "best_score": 14.303272435
+  },
+  {
+   "iteration": 244,
+   "score": 14.303272435,
+   "best_score": 14.303272435
+  },
+  {
+   "iteration": 245,
+   "score": 14.295768684,
+   "best_score": 14.295768684
+  },
+  {
+   "iteration": 246,
+   "score": 14.295768684,
+   "best_score": 14.295768684
+  },
+  {
+   "iteration": 247,
+   "score": 14.293305865,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 248,
+   "score": 14.293305865,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 249,
+   "score": 14.5485318,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 250,
+   "score": 14.5485318,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 251,
+   "score": 15.48422867,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 252,
+   "score": 15.450574168,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 253,
+   "score": 15.450574168,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 254,
+   "score": 15.18542529,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 255,
+   "score": 15.18542529,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 256,
+   "score": 15.18542529,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 257,
+   "score": 15.154835244,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 258,
+   "score": 15.154835244,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 259,
+   "score": 15.154835244,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 260,
+   "score": 15.153275073,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 261,
+   "score": 15.153275073,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 262,
+   "score": 15.335795074,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 263,
+   "score": 15.335795074,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 264,
+   "score": 15.340635966,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 265,
+   "score": 15.340635966,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 266,
+   "score": 15.333479545,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 267,
+   "score": 15.333479545,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 268,
+   "score": 15.265754992,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 269,
+   "score": 15.265754992,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 270,
+   "score": 15.290196124,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 271,
+   "score": 15.277071887,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 272,
+   "score": 15.277071887,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 273,
+   "score": 15.277071887,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 274,
+   "score": 15.277071887,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 275,
+   "score": 15.277071887,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 276,
+   "score": 15.277071887,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 277,
+   "score": 15.277071887,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 278,
+   "score": 15.288272109,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 279,
+   "score": 15.288272109,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 280,
+   "score": 15.288272109,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 281,
+   "score": 14.770291294,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 282,
+   "score": 14.765705178,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 283,
+   "score": 14.765705178,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 284,
+   "score": 14.882657011,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 285,
+   "score": 14.882657011,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 286,
+   "score": 14.717060594,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 287,
+   "score": 14.742516526,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 288,
+   "score": 14.742516526,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 289,
+   "score": 14.644939577,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 290,
+   "score": 14.644939577,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 291,
+   "score": 14.678903133,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 292,
+   "score": 14.63808028,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 293,
+   "score": 14.684063308,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 294,
+   "score": 14.684063308,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 295,
+   "score": 14.631976508,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 296,
+   "score": 14.631976508,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 297,
+   "score": 14.631976508,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 298,
+   "score": 14.631976508,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 299,
+   "score": 14.631976508,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 300,
+   "score": 14.631976508,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 301,
+   "score": 14.439923405,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 302,
+   "score": 14.414983099,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 303,
+   "score": 14.414983099,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 304,
+   "score": 14.414983099,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 305,
+   "score": 14.414983099,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 306,
+   "score": 14.336139679,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 307,
+   "score": 14.336139679,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 308,
+   "score": 14.295347107,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 309,
+   "score": 14.295347107,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 310,
+   "score": 14.295347107,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 311,
+   "score": 14.343793104,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 312,
+   "score": 14.343793104,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 313,
+   "score": 14.298245238,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 314,
+   "score": 14.298245238,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 315,
+   "score": 14.305071525,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 316,
+   "score": 14.305071525,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 317,
+   "score": 14.305071525,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 318,
+   "score": 14.305071525,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 319,
+   "score": 14.304823354,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 320,
+   "score": 14.29444947,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 321,
+   "score": 14.29444947,
+   "best_score": 14.293305865
+  },
+  {
+   "iteration": 322,
+   "score": 14.292950738,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 323,
+   "score": 14.292950738,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 324,
+   "score": 14.292950738,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 325,
+   "score": 14.394825592,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 326,
+   "score": 14.304763047,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 327,
+   "score": 14.329222473,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 328,
+   "score": 14.344210267,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 329,
+   "score": 14.955015371,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 330,
+   "score": 14.950299852,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 331,
+   "score": 14.950299852,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 332,
+   "score": 15.074821088,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 333,
+   "score": 15.090083001,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 334,
+   "score": 15.090083001,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 335,
+   "score": 15.090083001,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 336,
+   "score": 15.51711653,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 337,
+   "score": 15.515950379,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 338,
+   "score": 15.546292416,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 339,
+   "score": 15.521978783,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 340,
+   "score": 15.521978783,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 341,
+   "score": 15.521978783,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 342,
+   "score": 15.521978783,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 343,
+   "score": 15.521978783,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 344,
+   "score": 16.383732832,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 345,
+   "score": 16.383732832,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 346,
+   "score": 16.383732832,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 347,
+   "score": 16.383732832,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 348,
+   "score": 16.396365736,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 349,
+   "score": 16.163009786,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 350,
+   "score": 16.163009786,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 351,
+   "score": 16.163009786,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 352,
+   "score": 16.146964314,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 353,
+   "score": 16.146964314,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 354,
+   "score": 16.146964314,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 355,
+   "score": 16.121936909,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 356,
+   "score": 16.121936909,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 357,
+   "score": 16.121936909,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 358,
+   "score": 16.142983756,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 359,
+   "score": 16.142983756,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 360,
+   "score": 16.167829523,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 361,
+   "score": 16.167829523,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 362,
+   "score": 16.167829523,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 363,
+   "score": 16.167829523,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 364,
+   "score": 16.167829523,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 365,
+   "score": 16.673626731,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 366,
+   "score": 16.098117739,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 367,
+   "score": 16.042590005,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 368,
+   "score": 16.034533969,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 369,
+   "score": 16.034533969,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 370,
+   "score": 16.034533969,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 371,
+   "score": 16.034533969,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 372,
+   "score": 16.034533969,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 373,
+   "score": 16.035616682,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 374,
+   "score": 16.035616682,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 375,
+   "score": 16.005759141,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 376,
+   "score": 16.005759141,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 377,
+   "score": 16.005759141,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 378,
+   "score": 16.005759141,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 379,
+   "score": 16.005759141,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 380,
+   "score": 16.273268135,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 381,
+   "score": 16.273268135,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 382,
+   "score": 16.273268135,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 383,
+   "score": 16.273242413,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 384,
+   "score": 16.331525123,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 385,
+   "score": 16.057965554,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 386,
+   "score": 16.057965554,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 387,
+   "score": 16.058370488,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 388,
+   "score": 16.058480634,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 389,
+   "score": 16.058480634,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 390,
+   "score": 16.064208198,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 391,
+   "score": 16.064208198,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 392,
+   "score": 14.673362282,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 393,
+   "score": 14.673362282,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 394,
+   "score": 14.420567255,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 395,
+   "score": 14.420567255,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 396,
+   "score": 14.455856409,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 397,
+   "score": 14.464864402,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 398,
+   "score": 14.464864402,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 399,
+   "score": 14.464864402,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 400,
+   "score": 14.464864402,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 401,
+   "score": 14.464864402,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 402,
+   "score": 14.464864402,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 403,
+   "score": 14.464864402,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 404,
+   "score": 14.528591105,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 405,
+   "score": 14.528591105,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 406,
+   "score": 14.528591105,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 407,
+   "score": 14.435771287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 408,
+   "score": 14.435771287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 409,
+   "score": 14.435771287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 410,
+   "score": 14.616472045,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 411,
+   "score": 15.003278338,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 412,
+   "score": 15.029908861,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 413,
+   "score": 15.172386671,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 414,
+   "score": 15.183893132,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 415,
+   "score": 15.183893132,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 416,
+   "score": 15.005029471,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 417,
+   "score": 15.005029471,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 418,
+   "score": 14.53925479,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 419,
+   "score": 14.53925479,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 420,
+   "score": 14.535247997,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 421,
+   "score": 14.535247997,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 422,
+   "score": 14.430431384,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 423,
+   "score": 14.430431384,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 424,
+   "score": 14.430431384,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 425,
+   "score": 14.430431384,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 426,
+   "score": 14.49111357,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 427,
+   "score": 14.49111357,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 428,
+   "score": 14.447837614,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 429,
+   "score": 14.447837614,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 430,
+   "score": 14.447837614,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 431,
+   "score": 14.447837614,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 432,
+   "score": 14.447837614,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 433,
+   "score": 14.443267889,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 434,
+   "score": 14.443267889,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 435,
+   "score": 14.418826557,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 436,
+   "score": 14.418826557,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 437,
+   "score": 14.418826557,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 438,
+   "score": 14.418826557,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 439,
+   "score": 14.418826557,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 440,
+   "score": 14.30947206,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 441,
+   "score": 14.340167015,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 442,
+   "score": 14.340167015,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 443,
+   "score": 14.340167015,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 444,
+   "score": 14.30932445,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 445,
+   "score": 14.30932445,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 446,
+   "score": 14.30932445,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 447,
+   "score": 14.322461568,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 448,
+   "score": 14.322461568,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 449,
+   "score": 14.322461568,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 450,
+   "score": 14.534895191,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 451,
+   "score": 14.772679458,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 452,
+   "score": 14.958198633,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 453,
+   "score": 14.958198633,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 454,
+   "score": 14.958198633,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 455,
+   "score": 15.069469714,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 456,
+   "score": 15.069469714,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 457,
+   "score": 15.175501777,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 458,
+   "score": 14.922586858,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 459,
+   "score": 14.922586858,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 460,
+   "score": 14.992774805,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 461,
+   "score": 14.57537899,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 462,
+   "score": 14.57537899,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 463,
+   "score": 14.483507103,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 464,
+   "score": 14.593909787,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 465,
+   "score": 14.593909787,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 466,
+   "score": 14.593909787,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 467,
+   "score": 14.485363349,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 468,
+   "score": 14.459017628,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 469,
+   "score": 14.459017628,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 470,
+   "score": 14.459017628,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 471,
+   "score": 14.589839235,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 472,
+   "score": 14.506911045,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 473,
+   "score": 14.387252712,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 474,
+   "score": 14.387252712,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 475,
+   "score": 14.384269932,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 476,
+   "score": 14.384269932,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 477,
+   "score": 14.386195635,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 478,
+   "score": 14.384269932,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 479,
+   "score": 14.352715961,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 480,
+   "score": 14.352715961,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 481,
+   "score": 14.352715961,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 482,
+   "score": 14.690843657,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 483,
+   "score": 14.678089336,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 484,
+   "score": 14.78440901,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 485,
+   "score": 14.78440901,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 486,
+   "score": 14.78440901,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 487,
+   "score": 14.678089336,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 488,
+   "score": 14.73891179,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 489,
+   "score": 14.73891179,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 490,
+   "score": 14.73891179,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 491,
+   "score": 14.415244262,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 492,
+   "score": 14.476435341,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 493,
+   "score": 14.420597032,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 494,
+   "score": 14.420597032,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 495,
+   "score": 14.415244262,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 496,
+   "score": 14.415244262,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 497,
+   "score": 14.415244262,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 498,
+   "score": 14.415244262,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 499,
+   "score": 14.415244262,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 500,
+   "score": 14.415244262,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 501,
+   "score": 14.305714693,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 502,
+   "score": 14.317135563,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 503,
+   "score": 14.317135563,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 504,
+   "score": 14.317135563,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 505,
+   "score": 14.317135563,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 506,
+   "score": 14.317135563,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 507,
+   "score": 14.317135563,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 508,
+   "score": 14.317135563,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 509,
+   "score": 14.358004466,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 510,
+   "score": 14.358004466,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 511,
+   "score": 14.393862768,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 512,
+   "score": 14.393862768,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 513,
+   "score": 14.478338515,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 514,
+   "score": 14.478338515,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 515,
+   "score": 14.478338515,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 516,
+   "score": 14.620101462,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 517,
+   "score": 14.612218215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 518,
+   "score": 14.612218215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 519,
+   "score": 14.612218215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 520,
+   "score": 14.612218215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 521,
+   "score": 14.612218215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 522,
+   "score": 14.612218215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 523,
+   "score": 14.612218215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 524,
+   "score": 14.612218215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 525,
+   "score": 14.612218215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 526,
+   "score": 14.612218215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 527,
+   "score": 14.745838349,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 528,
+   "score": 14.745838349,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 529,
+   "score": 14.745838349,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 530,
+   "score": 14.745838349,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 531,
+   "score": 14.745838349,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 532,
+   "score": 14.744975383,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 533,
+   "score": 14.744975383,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 534,
+   "score": 14.744975383,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 535,
+   "score": 14.744975383,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 536,
+   "score": 14.744975383,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 537,
+   "score": 14.744975383,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 538,
+   "score": 14.793354342,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 539,
+   "score": 14.793354342,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 540,
+   "score": 14.793354342,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 541,
+   "score": 14.793354342,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 542,
+   "score": 14.793354342,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 543,
+   "score": 14.793354342,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 544,
+   "score": 14.793354342,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 545,
+   "score": 14.739739826,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 546,
+   "score": 14.794319917,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 547,
+   "score": 14.608196123,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 548,
+   "score": 14.608196123,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 549,
+   "score": 14.684217517,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 550,
+   "score": 14.684217517,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 551,
+   "score": 14.684217517,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 552,
+   "score": 14.986344003,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 553,
+   "score": 15.269221501,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 554,
+   "score": 15.149237272,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 555,
+   "score": 15.149237272,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 556,
+   "score": 15.149237272,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 557,
+   "score": 15.071804295,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 558,
+   "score": 15.071804295,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 559,
+   "score": 15.071804295,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 560,
+   "score": 15.005418078,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 561,
+   "score": 15.005418078,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 562,
+   "score": 15.005418078,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 563,
+   "score": 15.005418078,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 564,
+   "score": 15.005418078,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 565,
+   "score": 14.986104751,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 566,
+   "score": 14.986944958,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 567,
+   "score": 14.986944958,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 568,
+   "score": 14.986944958,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 569,
+   "score": 14.986944958,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 570,
+   "score": 15.011992485,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 571,
+   "score": 15.011992485,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 572,
+   "score": 14.985083216,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 573,
+   "score": 14.985083216,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 574,
+   "score": 14.799940667,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 575,
+   "score": 14.789008269,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 576,
+   "score": 14.789008269,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 577,
+   "score": 14.789008269,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 578,
+   "score": 14.799940667,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 579,
+   "score": 14.799940667,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 580,
+   "score": 14.799940667,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 581,
+   "score": 14.799940667,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 582,
+   "score": 14.859954351,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 583,
+   "score": 14.859954351,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 584,
+   "score": 14.859954351,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 585,
+   "score": 14.934625154,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 586,
+   "score": 14.934625154,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 587,
+   "score": 14.934625154,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 588,
+   "score": 14.934625154,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 589,
+   "score": 14.934625154,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 590,
+   "score": 14.99856088,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 591,
+   "score": 14.934625154,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 592,
+   "score": 14.934625154,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 593,
+   "score": 14.934625154,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 594,
+   "score": 14.960316614,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 595,
+   "score": 14.956015775,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 596,
+   "score": 15.214141436,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 597,
+   "score": 15.214141436,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 598,
+   "score": 15.214141436,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 599,
+   "score": 15.404674391,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 600,
+   "score": 15.60039461,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 601,
+   "score": 15.535008676,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 602,
+   "score": 15.434310266,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 603,
+   "score": 15.434310266,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 604,
+   "score": 15.434310266,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 605,
+   "score": 15.037004968,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 606,
+   "score": 15.037004968,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 607,
+   "score": 15.037004968,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 608,
+   "score": 15.26698173,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 609,
+   "score": 15.688679575,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 610,
+   "score": 15.688679575,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 611,
+   "score": 15.476464106,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 612,
+   "score": 15.476464106,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 613,
+   "score": 15.476464106,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 614,
+   "score": 15.55777495,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 615,
+   "score": 15.587549617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 616,
+   "score": 15.587549617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 617,
+   "score": 15.587549617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 618,
+   "score": 15.587549617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 619,
+   "score": 15.587549617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 620,
+   "score": 15.587549617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 621,
+   "score": 15.391237448,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 622,
+   "score": 15.571242382,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 623,
+   "score": 15.571242382,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 624,
+   "score": 15.756741916,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 625,
+   "score": 15.756741916,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 626,
+   "score": 15.756741916,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 627,
+   "score": 15.436733287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 628,
+   "score": 15.436733287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 629,
+   "score": 15.436733287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 630,
+   "score": 15.436733287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 631,
+   "score": 15.443264056,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 632,
+   "score": 15.443264056,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 633,
+   "score": 15.452574894,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 634,
+   "score": 15.457759858,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 635,
+   "score": 16.050423133,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 636,
+   "score": 16.050423133,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 637,
+   "score": 16.050423133,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 638,
+   "score": 16.057456666,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 639,
+   "score": 16.057456666,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 640,
+   "score": 16.087521599,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 641,
+   "score": 16.087521599,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 642,
+   "score": 15.91389633,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 643,
+   "score": 15.91389633,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 644,
+   "score": 15.904508919,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 645,
+   "score": 15.673277553,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 646,
+   "score": 15.673277553,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 647,
+   "score": 15.673277553,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 648,
+   "score": 15.621490532,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 649,
+   "score": 15.639089845,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 650,
+   "score": 15.639089845,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 651,
+   "score": 15.639089845,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 652,
+   "score": 15.658334797,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 653,
+   "score": 15.61847413,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 654,
+   "score": 15.61847413,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 655,
+   "score": 15.61847413,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 656,
+   "score": 15.61847413,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 657,
+   "score": 15.61847413,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 658,
+   "score": 15.61847413,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 659,
+   "score": 15.61847413,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 660,
+   "score": 15.197953346,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 661,
+   "score": 15.197953346,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 662,
+   "score": 15.197953346,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 663,
+   "score": 15.189091418,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 664,
+   "score": 15.189091418,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 665,
+   "score": 15.228859004,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 666,
+   "score": 15.228859004,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 667,
+   "score": 15.341543962,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 668,
+   "score": 15.24579048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 669,
+   "score": 15.24579048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 670,
+   "score": 15.312487015,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 671,
+   "score": 15.269016895,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 672,
+   "score": 15.269016895,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 673,
+   "score": 15.201332318,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 674,
+   "score": 15.319412624,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 675,
+   "score": 15.250994109,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 676,
+   "score": 15.250994109,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 677,
+   "score": 15.250994109,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 678,
+   "score": 15.199497613,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 679,
+   "score": 15.199497613,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 680,
+   "score": 15.199497613,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 681,
+   "score": 15.199497613,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 682,
+   "score": 15.292187929,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 683,
+   "score": 15.292187929,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 684,
+   "score": 15.292187929,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 685,
+   "score": 15.288635122,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 686,
+   "score": 15.482055002,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 687,
+   "score": 15.482055002,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 688,
+   "score": 15.482055002,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 689,
+   "score": 15.482055002,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 690,
+   "score": 15.635558041,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 691,
+   "score": 16.042195017,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 692,
+   "score": 16.042195017,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 693,
+   "score": 16.042195017,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 694,
+   "score": 16.113363147,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 695,
+   "score": 15.754325611,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 696,
+   "score": 15.754325611,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 697,
+   "score": 15.754325611,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 698,
+   "score": 15.594319054,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 699,
+   "score": 15.439254888,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 700,
+   "score": 15.439254888,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 701,
+   "score": 15.39013325,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 702,
+   "score": 15.580935596,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 703,
+   "score": 15.580935596,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 704,
+   "score": 15.722271456,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 705,
+   "score": 15.473245617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 706,
+   "score": 15.473245617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 707,
+   "score": 15.473245617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 708,
+   "score": 15.467430004,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 709,
+   "score": 15.467430004,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 710,
+   "score": 15.397286102,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 711,
+   "score": 15.485561955,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 712,
+   "score": 15.501107501,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 713,
+   "score": 14.824945446,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 714,
+   "score": 14.824945446,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 715,
+   "score": 14.824945446,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 716,
+   "score": 14.824945446,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 717,
+   "score": 14.552119834,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 718,
+   "score": 14.552119834,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 719,
+   "score": 14.552119834,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 720,
+   "score": 14.552119834,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 721,
+   "score": 14.552119834,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 722,
+   "score": 14.581289158,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 723,
+   "score": 14.581289158,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 724,
+   "score": 14.580441561,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 725,
+   "score": 14.535644223,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 726,
+   "score": 14.524862453,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 727,
+   "score": 14.524862453,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 728,
+   "score": 14.533699137,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 729,
+   "score": 14.346041568,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 730,
+   "score": 14.389923719,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 731,
+   "score": 14.389923719,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 732,
+   "score": 14.334649839,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 733,
+   "score": 14.476208066,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 734,
+   "score": 14.645205662,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 735,
+   "score": 14.737922559,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 736,
+   "score": 15.360296245,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 737,
+   "score": 15.718409276,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 738,
+   "score": 15.709470322,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 739,
+   "score": 15.355391517,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 740,
+   "score": 15.355391517,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 741,
+   "score": 15.323224475,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 742,
+   "score": 15.323224475,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 743,
+   "score": 15.323224475,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 744,
+   "score": 14.787764032,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 745,
+   "score": 14.787764032,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 746,
+   "score": 14.787764032,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 747,
+   "score": 14.73519559,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 748,
+   "score": 14.784711301,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 749,
+   "score": 14.784711301,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 750,
+   "score": 14.735868803,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 751,
+   "score": 14.735868803,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 752,
+   "score": 14.735868803,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 753,
+   "score": 14.748523654,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 754,
+   "score": 15.093936638,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 755,
+   "score": 15.044251306,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 756,
+   "score": 15.093936638,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 757,
+   "score": 15.118407964,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 758,
+   "score": 15.118407964,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 759,
+   "score": 15.118407964,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 760,
+   "score": 15.118407964,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 761,
+   "score": 15.118407964,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 762,
+   "score": 15.118407964,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 763,
+   "score": 15.184986172,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 764,
+   "score": 15.047566596,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 765,
+   "score": 15.047566596,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 766,
+   "score": 15.047804375,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 767,
+   "score": 15.053740182,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 768,
+   "score": 15.053740182,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 769,
+   "score": 14.980003631,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 770,
+   "score": 14.424426982,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 771,
+   "score": 14.474717242,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 772,
+   "score": 14.474717242,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 773,
+   "score": 14.474717242,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 774,
+   "score": 14.474717242,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 775,
+   "score": 14.456947863,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 776,
+   "score": 14.528983891,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 777,
+   "score": 14.671905514,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 778,
+   "score": 14.694689499,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 779,
+   "score": 14.694689499,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 780,
+   "score": 14.694689499,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 781,
+   "score": 14.694689499,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 782,
+   "score": 14.671905514,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 783,
+   "score": 14.662813033,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 784,
+   "score": 14.81255232,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 785,
+   "score": 14.81255232,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 786,
+   "score": 14.8090913,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 787,
+   "score": 14.844849994,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 788,
+   "score": 14.844849994,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 789,
+   "score": 14.637175959,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 790,
+   "score": 14.870014391,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 791,
+   "score": 14.870014391,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 792,
+   "score": 14.967868017,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 793,
+   "score": 14.589681619,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 794,
+   "score": 14.555356822,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 795,
+   "score": 14.600369791,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 796,
+   "score": 14.600369791,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 797,
+   "score": 14.600369791,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 798,
+   "score": 14.600369791,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 799,
+   "score": 14.562530406,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 800,
+   "score": 14.590303143,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 801,
+   "score": 14.590303143,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 802,
+   "score": 14.476098007,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 803,
+   "score": 14.476098007,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 804,
+   "score": 14.476098007,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 805,
+   "score": 14.467361835,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 806,
+   "score": 14.467361835,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 807,
+   "score": 14.467361835,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 808,
+   "score": 14.467361835,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 809,
+   "score": 14.467361835,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 810,
+   "score": 14.467361835,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 811,
+   "score": 14.550928009,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 812,
+   "score": 14.550928009,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 813,
+   "score": 14.550928009,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 814,
+   "score": 14.550928009,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 815,
+   "score": 14.550928009,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 816,
+   "score": 14.550928009,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 817,
+   "score": 14.550928009,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 818,
+   "score": 15.142244609,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 819,
+   "score": 15.142244609,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 820,
+   "score": 15.142244609,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 821,
+   "score": 15.154520878,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 822,
+   "score": 15.186104845,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 823,
+   "score": 15.186104845,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 824,
+   "score": 15.206644778,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 825,
+   "score": 15.300941701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 826,
+   "score": 15.300941701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 827,
+   "score": 15.300941701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 828,
+   "score": 15.291112095,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 829,
+   "score": 15.291112095,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 830,
+   "score": 15.291112095,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 831,
+   "score": 15.318993038,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 832,
+   "score": 14.913296362,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 833,
+   "score": 14.913296362,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 834,
+   "score": 14.937877737,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 835,
+   "score": 15.030979905,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 836,
+   "score": 15.125417661,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 837,
+   "score": 15.03748588,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 838,
+   "score": 15.03748588,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 839,
+   "score": 15.03748588,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 840,
+   "score": 15.014712829,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 841,
+   "score": 14.917588959,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 842,
+   "score": 14.813075374,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 843,
+   "score": 14.813075374,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 844,
+   "score": 15.060360209,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 845,
+   "score": 15.096244343,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 846,
+   "score": 15.096244343,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 847,
+   "score": 15.096244343,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 848,
+   "score": 15.096244343,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 849,
+   "score": 15.15177537,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 850,
+   "score": 15.174182281,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 851,
+   "score": 15.174182281,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 852,
+   "score": 15.294210172,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 853,
+   "score": 15.294210172,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 854,
+   "score": 15.294210172,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 855,
+   "score": 15.294210172,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 856,
+   "score": 15.262830767,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 857,
+   "score": 15.4222177,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 858,
+   "score": 15.4222177,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 859,
+   "score": 15.4222177,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 860,
+   "score": 15.4222177,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 861,
+   "score": 15.4222177,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 862,
+   "score": 15.4222177,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 863,
+   "score": 15.370308962,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 864,
+   "score": 15.438025016,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 865,
+   "score": 15.329438295,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 866,
+   "score": 15.329438295,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 867,
+   "score": 15.329438295,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 868,
+   "score": 15.329438295,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 869,
+   "score": 15.329438295,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 870,
+   "score": 15.314599751,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 871,
+   "score": 15.314599751,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 872,
+   "score": 14.930485169,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 873,
+   "score": 14.930485169,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 874,
+   "score": 14.930485169,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 875,
+   "score": 14.930485169,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 876,
+   "score": 14.930485169,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 877,
+   "score": 15.025731668,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 878,
+   "score": 14.761572186,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 879,
+   "score": 14.761572186,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 880,
+   "score": 14.761572186,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 881,
+   "score": 14.761572186,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 882,
+   "score": 14.761572186,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 883,
+   "score": 14.546088221,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 884,
+   "score": 14.57523222,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 885,
+   "score": 14.638169436,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 886,
+   "score": 14.638169436,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 887,
+   "score": 14.61564737,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 888,
+   "score": 14.61564737,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 889,
+   "score": 14.61564737,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 890,
+   "score": 14.61564737,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 891,
+   "score": 14.596007249,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 892,
+   "score": 14.596007249,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 893,
+   "score": 14.596007249,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 894,
+   "score": 14.545466477,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 895,
+   "score": 14.545466477,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 896,
+   "score": 14.545466477,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 897,
+   "score": 14.545466477,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 898,
+   "score": 14.545466477,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 899,
+   "score": 15.248975173,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 900,
+   "score": 15.305126428,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 901,
+   "score": 15.305126428,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 902,
+   "score": 14.741556098,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 903,
+   "score": 14.741556098,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 904,
+   "score": 14.771897813,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 905,
+   "score": 14.771897813,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 906,
+   "score": 14.771897813,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 907,
+   "score": 14.759844576,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 908,
+   "score": 14.749993383,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 909,
+   "score": 14.694868815,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 910,
+   "score": 14.694868815,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 911,
+   "score": 14.694868815,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 912,
+   "score": 14.694868815,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 913,
+   "score": 14.682055508,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 914,
+   "score": 14.68969287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 915,
+   "score": 14.68969287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 916,
+   "score": 14.68969287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 917,
+   "score": 14.68969287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 918,
+   "score": 14.68969287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 919,
+   "score": 14.68969287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 920,
+   "score": 14.68969287,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 921,
+   "score": 14.696767642,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 922,
+   "score": 14.823530693,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 923,
+   "score": 14.823530693,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 924,
+   "score": 14.823530693,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 925,
+   "score": 14.825101392,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 926,
+   "score": 14.903128659,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 927,
+   "score": 14.903128659,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 928,
+   "score": 14.866000893,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 929,
+   "score": 14.866000893,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 930,
+   "score": 15.024894859,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 931,
+   "score": 15.024894859,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 932,
+   "score": 15.024894859,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 933,
+   "score": 15.024894859,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 934,
+   "score": 15.024894859,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 935,
+   "score": 15.024894859,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 936,
+   "score": 15.006193688,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 937,
+   "score": 15.006193688,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 938,
+   "score": 14.825916501,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 939,
+   "score": 14.825916501,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 940,
+   "score": 14.812033197,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 941,
+   "score": 14.817624998,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 942,
+   "score": 14.94148827,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 943,
+   "score": 14.938735204,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 944,
+   "score": 14.938735204,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 945,
+   "score": 14.938735204,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 946,
+   "score": 14.938735204,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 947,
+   "score": 14.923756187,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 948,
+   "score": 14.840239059,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 949,
+   "score": 14.840239059,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 950,
+   "score": 14.840239059,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 951,
+   "score": 14.85339202,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 952,
+   "score": 14.85339202,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 953,
+   "score": 14.755382719,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 954,
+   "score": 14.719342563,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 955,
+   "score": 14.755382719,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 956,
+   "score": 14.755382719,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 957,
+   "score": 14.727468137,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 958,
+   "score": 14.727468137,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 959,
+   "score": 14.727468137,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 960,
+   "score": 14.695778268,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 961,
+   "score": 14.695778268,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 962,
+   "score": 14.939807502,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 963,
+   "score": 14.772562909,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 964,
+   "score": 14.772562909,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 965,
+   "score": 14.814816762,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 966,
+   "score": 14.772562909,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 967,
+   "score": 14.772562909,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 968,
+   "score": 14.772562909,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 969,
+   "score": 14.724926797,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 970,
+   "score": 14.724926797,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 971,
+   "score": 14.732545151,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 972,
+   "score": 14.732545151,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 973,
+   "score": 14.732545151,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 974,
+   "score": 14.732545151,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 975,
+   "score": 14.809264188,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 976,
+   "score": 14.809264188,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 977,
+   "score": 14.809264188,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 978,
+   "score": 14.707951854,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 979,
+   "score": 14.615682726,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 980,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 981,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 982,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 983,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 984,
+   "score": 14.643276288,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 985,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 986,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 987,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 988,
+   "score": 14.659016296,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 989,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 990,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 991,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 992,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 993,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 994,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 995,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 996,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 997,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 998,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 999,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1000,
+   "score": 14.602457707,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1001,
+   "score": 14.529011318,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1002,
+   "score": 14.529011318,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1003,
+   "score": 14.529011318,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1004,
+   "score": 14.689090067,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1005,
+   "score": 14.689090067,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1006,
+   "score": 14.689090067,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1007,
+   "score": 14.689090067,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1008,
+   "score": 14.689090067,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1009,
+   "score": 14.689090067,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1010,
+   "score": 14.689090067,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1011,
+   "score": 14.689090067,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1012,
+   "score": 14.689090067,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1013,
+   "score": 14.685302472,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1014,
+   "score": 14.685302472,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1015,
+   "score": 14.675232817,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1016,
+   "score": 14.675232817,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1017,
+   "score": 14.678782454,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1018,
+   "score": 14.678782454,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1019,
+   "score": 14.678782454,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1020,
+   "score": 14.619817221,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1021,
+   "score": 14.619817221,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1022,
+   "score": 14.619817221,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1023,
+   "score": 14.619817221,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1024,
+   "score": 14.646920048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1025,
+   "score": 14.646920048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1026,
+   "score": 14.646920048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1027,
+   "score": 14.646920048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1028,
+   "score": 14.646920048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1029,
+   "score": 14.646920048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1030,
+   "score": 14.60931572,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1031,
+   "score": 14.60931572,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1032,
+   "score": 14.60931572,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1033,
+   "score": 14.60931572,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1034,
+   "score": 14.646920048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1035,
+   "score": 14.695189907,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1036,
+   "score": 14.749640942,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1037,
+   "score": 14.749640942,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1038,
+   "score": 14.749640942,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1039,
+   "score": 14.749640942,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1040,
+   "score": 14.506505082,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1041,
+   "score": 14.506505082,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1042,
+   "score": 14.611466659,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1043,
+   "score": 14.506505082,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1044,
+   "score": 14.506505082,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1045,
+   "score": 14.48862186,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1046,
+   "score": 14.543139417,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1047,
+   "score": 14.543139417,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1048,
+   "score": 14.499886351,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1049,
+   "score": 14.499886351,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1050,
+   "score": 14.499886351,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1051,
+   "score": 14.485745598,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1052,
+   "score": 14.485745598,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1053,
+   "score": 14.485745598,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1054,
+   "score": 14.486579107,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1055,
+   "score": 14.496988241,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1056,
+   "score": 14.496988241,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1057,
+   "score": 14.455301338,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1058,
+   "score": 14.455301338,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1059,
+   "score": 14.510045266,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1060,
+   "score": 14.46432171,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1061,
+   "score": 14.46432171,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1062,
+   "score": 14.440353113,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1063,
+   "score": 14.473650844,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1064,
+   "score": 14.473650844,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1065,
+   "score": 14.473650844,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1066,
+   "score": 14.473650844,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1067,
+   "score": 14.473650844,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1068,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1069,
+   "score": 14.638234907,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1070,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1071,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1072,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1073,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1074,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1075,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1076,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1077,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1078,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1079,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1080,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1081,
+   "score": 14.447296701,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1082,
+   "score": 14.454544764,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1083,
+   "score": 14.454544764,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1084,
+   "score": 14.456423773,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1085,
+   "score": 14.522287102,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1086,
+   "score": 14.52919787,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1087,
+   "score": 14.615452536,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1088,
+   "score": 14.615452536,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1089,
+   "score": 14.615452536,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1090,
+   "score": 14.615452536,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1091,
+   "score": 14.469399027,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1092,
+   "score": 14.448575495,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1093,
+   "score": 14.475770183,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1094,
+   "score": 14.475770183,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1095,
+   "score": 14.475770183,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1096,
+   "score": 14.434330654,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1097,
+   "score": 14.434330654,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1098,
+   "score": 14.434330654,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1099,
+   "score": 14.434330654,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1100,
+   "score": 14.434330654,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1101,
+   "score": 14.434330654,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1102,
+   "score": 14.425818604,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1103,
+   "score": 14.425818604,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1104,
+   "score": 14.425818604,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1105,
+   "score": 14.425818604,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1106,
+   "score": 14.425818604,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1107,
+   "score": 14.436419489,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1108,
+   "score": 14.436419489,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1109,
+   "score": 14.436419489,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1110,
+   "score": 14.437399979,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1111,
+   "score": 14.437399979,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1112,
+   "score": 14.437399979,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1113,
+   "score": 14.437399979,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1114,
+   "score": 14.437399979,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1115,
+   "score": 14.445933316,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1116,
+   "score": 14.445933316,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1117,
+   "score": 14.445933316,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1118,
+   "score": 14.432988659,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1119,
+   "score": 14.432988659,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1120,
+   "score": 14.747724173,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1121,
+   "score": 14.747724173,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1122,
+   "score": 14.747724173,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1123,
+   "score": 14.445393167,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1124,
+   "score": 14.445393167,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1125,
+   "score": 14.466213184,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1126,
+   "score": 14.51273918,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1127,
+   "score": 14.51273918,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1128,
+   "score": 14.466213184,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1129,
+   "score": 14.466213184,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1130,
+   "score": 14.466213184,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1131,
+   "score": 14.432988659,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1132,
+   "score": 14.432988659,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1133,
+   "score": 14.432988659,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1134,
+   "score": 14.451552358,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1135,
+   "score": 14.451552358,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1136,
+   "score": 14.466854418,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1137,
+   "score": 14.451370842,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1138,
+   "score": 14.451370842,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1139,
+   "score": 14.451876133,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1140,
+   "score": 14.509482204,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1141,
+   "score": 14.509482204,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1142,
+   "score": 14.509482204,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1143,
+   "score": 14.477390859,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1144,
+   "score": 14.453631617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1145,
+   "score": 14.453631617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1146,
+   "score": 14.453631617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1147,
+   "score": 14.453631617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1148,
+   "score": 14.453631617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1149,
+   "score": 14.453631617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1150,
+   "score": 14.453631617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1151,
+   "score": 14.453631617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1152,
+   "score": 14.453631617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1153,
+   "score": 14.453631617,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1154,
+   "score": 14.486779965,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1155,
+   "score": 14.486779965,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1156,
+   "score": 14.486779965,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1157,
+   "score": 14.455595762,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1158,
+   "score": 14.455595762,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1159,
+   "score": 14.540710548,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1160,
+   "score": 14.456368773,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1161,
+   "score": 14.550613993,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1162,
+   "score": 14.550613993,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1163,
+   "score": 14.550613993,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1164,
+   "score": 14.550613993,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1165,
+   "score": 14.550613993,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1166,
+   "score": 14.550613993,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1167,
+   "score": 14.774946426,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1168,
+   "score": 14.551139652,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1169,
+   "score": 14.587263444,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1170,
+   "score": 14.58365828,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1171,
+   "score": 14.58365828,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1172,
+   "score": 14.58365828,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1173,
+   "score": 14.564110497,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1174,
+   "score": 14.526584605,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1175,
+   "score": 14.526584605,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1176,
+   "score": 14.525580902,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1177,
+   "score": 14.616952628,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1178,
+   "score": 14.616952628,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1179,
+   "score": 14.616952628,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1180,
+   "score": 14.616952628,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1181,
+   "score": 14.624911585,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1182,
+   "score": 14.537697985,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1183,
+   "score": 14.857300433,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1184,
+   "score": 14.720195913,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1185,
+   "score": 14.713943951,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1186,
+   "score": 14.713943951,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1187,
+   "score": 14.667126723,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1188,
+   "score": 14.676107099,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1189,
+   "score": 14.676107099,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1190,
+   "score": 14.676107099,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1191,
+   "score": 14.676107099,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1192,
+   "score": 14.676107099,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1193,
+   "score": 14.664313005,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1194,
+   "score": 14.664313005,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1195,
+   "score": 14.664313005,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1196,
+   "score": 14.293986196,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1197,
+   "score": 14.294025173,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1198,
+   "score": 14.294025173,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1199,
+   "score": 14.727299243,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1200,
+   "score": 14.793835615,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1201,
+   "score": 14.787470837,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1202,
+   "score": 14.787470837,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1203,
+   "score": 14.719568437,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1204,
+   "score": 14.711796079,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1205,
+   "score": 14.711796079,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1206,
+   "score": 14.711796079,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1207,
+   "score": 14.711796079,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1208,
+   "score": 14.970813436,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1209,
+   "score": 14.970813436,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1210,
+   "score": 14.970813436,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1211,
+   "score": 14.970813436,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1212,
+   "score": 14.970813436,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1213,
+   "score": 14.977161403,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1214,
+   "score": 14.719136635,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1215,
+   "score": 14.719136635,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1216,
+   "score": 14.719136635,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1217,
+   "score": 14.719136635,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1218,
+   "score": 14.719136635,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1219,
+   "score": 14.719136635,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1220,
+   "score": 14.706696823,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1221,
+   "score": 14.690179589,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1222,
+   "score": 14.690179589,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1223,
+   "score": 14.690179589,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1224,
+   "score": 14.690179589,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1225,
+   "score": 14.485282674,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1226,
+   "score": 14.485282674,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1227,
+   "score": 14.467317732,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1228,
+   "score": 14.560848386,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1229,
+   "score": 14.351386872,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1230,
+   "score": 14.351386872,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1231,
+   "score": 14.351386872,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1232,
+   "score": 14.351386872,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1233,
+   "score": 14.351386872,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1234,
+   "score": 14.351386872,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1235,
+   "score": 14.337149074,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1236,
+   "score": 14.483027504,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1237,
+   "score": 14.483027504,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1238,
+   "score": 14.483027504,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1239,
+   "score": 14.337149074,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1240,
+   "score": 14.323539697,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1241,
+   "score": 14.316287218,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1242,
+   "score": 14.317963672,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1243,
+   "score": 14.317963672,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1244,
+   "score": 14.621212641,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1245,
+   "score": 14.626069505,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1246,
+   "score": 14.339084525,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1247,
+   "score": 14.313037422,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1248,
+   "score": 14.313037422,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1249,
+   "score": 14.296233931,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1250,
+   "score": 14.311075395,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1251,
+   "score": 14.310348807,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1252,
+   "score": 14.310348807,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1253,
+   "score": 14.310348807,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1254,
+   "score": 14.425700289,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1255,
+   "score": 14.490035113,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1256,
+   "score": 14.490035113,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1257,
+   "score": 14.425700289,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1258,
+   "score": 14.425700289,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1259,
+   "score": 14.425700289,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1260,
+   "score": 14.425700289,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1261,
+   "score": 14.503077012,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1262,
+   "score": 14.478393369,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1263,
+   "score": 14.525146048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1264,
+   "score": 14.525146048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1265,
+   "score": 14.525146048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1266,
+   "score": 14.525146048,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1267,
+   "score": 14.478393369,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1268,
+   "score": 14.51699306,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1269,
+   "score": 14.550035,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1270,
+   "score": 14.516696181,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1271,
+   "score": 14.523426605,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1272,
+   "score": 14.523426605,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1273,
+   "score": 14.523426605,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1274,
+   "score": 14.523426605,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1275,
+   "score": 14.507200578,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1276,
+   "score": 14.507200578,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1277,
+   "score": 14.499675598,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1278,
+   "score": 14.499675598,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1279,
+   "score": 14.499675598,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1280,
+   "score": 14.476743992,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1281,
+   "score": 14.492731069,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1282,
+   "score": 14.446665339,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1283,
+   "score": 14.433677135,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1284,
+   "score": 14.433677135,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1285,
+   "score": 14.427291344,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1286,
+   "score": 14.427291344,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1287,
+   "score": 14.427291344,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1288,
+   "score": 14.479297982,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1289,
+   "score": 14.359760432,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1290,
+   "score": 14.359760432,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1291,
+   "score": 14.372661021,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1292,
+   "score": 14.372661021,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1293,
+   "score": 14.372661021,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1294,
+   "score": 14.375971101,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1295,
+   "score": 14.375971101,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1296,
+   "score": 14.304655781,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1297,
+   "score": 14.304655781,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1298,
+   "score": 14.304655781,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1299,
+   "score": 14.304655781,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1300,
+   "score": 14.304655781,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1301,
+   "score": 14.304655781,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1302,
+   "score": 14.304655781,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1303,
+   "score": 14.304655781,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1304,
+   "score": 14.304655781,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1305,
+   "score": 14.304655781,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1306,
+   "score": 14.304655781,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1307,
+   "score": 14.300924379,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1308,
+   "score": 14.2948653,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1309,
+   "score": 14.2948653,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1310,
+   "score": 14.2948653,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1311,
+   "score": 14.2948653,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1312,
+   "score": 14.2948653,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1313,
+   "score": 14.314348679,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1314,
+   "score": 14.314348679,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1315,
+   "score": 14.314348679,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1316,
+   "score": 14.314348679,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1317,
+   "score": 14.311429755,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1318,
+   "score": 14.311429755,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1319,
+   "score": 14.311429755,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1320,
+   "score": 14.311429755,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1321,
+   "score": 14.311709199,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1322,
+   "score": 14.311709199,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1323,
+   "score": 14.307330957,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1324,
+   "score": 14.319374191,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1325,
+   "score": 14.319374191,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1326,
+   "score": 14.319374191,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1327,
+   "score": 14.319374191,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1328,
+   "score": 14.3536508,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1329,
+   "score": 14.332406115,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1330,
+   "score": 14.332406115,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1331,
+   "score": 14.332406115,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1332,
+   "score": 14.332406115,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1333,
+   "score": 14.332406115,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1334,
+   "score": 14.332406115,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1335,
+   "score": 14.332406115,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1336,
+   "score": 14.332406115,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1337,
+   "score": 14.346521106,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1338,
+   "score": 14.346521106,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1339,
+   "score": 14.330741866,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1340,
+   "score": 14.330741866,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1341,
+   "score": 14.330741866,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1342,
+   "score": 14.330741866,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1343,
+   "score": 14.330741866,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1344,
+   "score": 14.330741866,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1345,
+   "score": 14.324942477,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1346,
+   "score": 14.324942477,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1347,
+   "score": 14.324942477,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1348,
+   "score": 14.324942477,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1349,
+   "score": 14.311239739,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1350,
+   "score": 14.311239739,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1351,
+   "score": 14.311239739,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1352,
+   "score": 14.2954782,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1353,
+   "score": 14.2954782,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1354,
+   "score": 14.310878247,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1355,
+   "score": 14.447592759,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1356,
+   "score": 14.447592759,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1357,
+   "score": 14.447592759,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1358,
+   "score": 14.347661297,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1359,
+   "score": 14.344787987,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1360,
+   "score": 14.339373973,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1361,
+   "score": 14.386629147,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1362,
+   "score": 14.432382995,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1363,
+   "score": 14.451342912,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1364,
+   "score": 14.451342912,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1365,
+   "score": 14.451342912,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1366,
+   "score": 14.399960867,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1367,
+   "score": 14.341720708,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1368,
+   "score": 14.381180306,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1369,
+   "score": 14.381180306,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1370,
+   "score": 14.341720708,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1371,
+   "score": 14.341720708,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1372,
+   "score": 14.341720708,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1373,
+   "score": 14.341720708,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1374,
+   "score": 14.341720708,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1375,
+   "score": 14.341720708,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1376,
+   "score": 14.356071983,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1377,
+   "score": 14.356071983,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1378,
+   "score": 14.356071983,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1379,
+   "score": 14.353890968,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1380,
+   "score": 14.353890968,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1381,
+   "score": 14.353890968,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1382,
+   "score": 14.353890968,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1383,
+   "score": 14.353890968,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1384,
+   "score": 14.353890968,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1385,
+   "score": 14.353890968,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1386,
+   "score": 14.353890968,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1387,
+   "score": 14.354987021,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1388,
+   "score": 14.354987021,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1389,
+   "score": 14.354987021,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1390,
+   "score": 14.360002302,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1391,
+   "score": 14.360002302,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1392,
+   "score": 14.360002302,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1393,
+   "score": 14.360002302,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1394,
+   "score": 14.376446644,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1395,
+   "score": 14.376446644,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1396,
+   "score": 14.376446644,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1397,
+   "score": 14.443468911,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1398,
+   "score": 14.442109759,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1399,
+   "score": 14.398777183,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1400,
+   "score": 14.37192248,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1401,
+   "score": 14.37192248,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1402,
+   "score": 14.37192248,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1403,
+   "score": 14.37192248,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1404,
+   "score": 14.37192248,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1405,
+   "score": 14.37192248,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1406,
+   "score": 14.404964942,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1407,
+   "score": 14.404964942,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1408,
+   "score": 14.359170222,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1409,
+   "score": 14.359170222,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1410,
+   "score": 14.359170222,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1411,
+   "score": 14.359170222,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1412,
+   "score": 14.359170222,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1413,
+   "score": 14.359170222,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1414,
+   "score": 14.359170222,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1415,
+   "score": 14.359170222,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1416,
+   "score": 14.359170222,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1417,
+   "score": 14.359170222,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1418,
+   "score": 14.359170222,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1419,
+   "score": 14.326108353,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1420,
+   "score": 14.314045786,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1421,
+   "score": 14.326365356,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1422,
+   "score": 14.326365356,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1423,
+   "score": 14.325263393,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1424,
+   "score": 14.315225354,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1425,
+   "score": 14.315225354,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1426,
+   "score": 14.313032041,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1427,
+   "score": 14.313032041,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1428,
+   "score": 14.308702215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1429,
+   "score": 14.308702215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1430,
+   "score": 14.318401422,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1431,
+   "score": 14.308702215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1432,
+   "score": 14.308702215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1433,
+   "score": 14.308702215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1434,
+   "score": 14.308702215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1435,
+   "score": 14.308702215,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1436,
+   "score": 14.314955813,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1437,
+   "score": 14.374497801,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1438,
+   "score": 14.374497801,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1439,
+   "score": 14.3744573,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1440,
+   "score": 14.3744573,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1441,
+   "score": 14.3744573,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1442,
+   "score": 14.409184497,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1443,
+   "score": 14.409184497,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1444,
+   "score": 14.410099577,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1445,
+   "score": 14.37300396,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1446,
+   "score": 14.382860732,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1447,
+   "score": 14.373095715,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1448,
+   "score": 14.373095715,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1449,
+   "score": 14.373095715,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1450,
+   "score": 14.479196681,
+   "best_score": 14.292950738
+  },
+  {
+   "iteration": 1451,
+   "score": 14.285164661,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1452,
+   "score": 14.285164661,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1453,
+   "score": 14.285164661,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1454,
+   "score": 14.292203123,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1455,
+   "score": 14.292203123,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1456,
+   "score": 14.292203123,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1457,
+   "score": 14.292203123,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1458,
+   "score": 14.292203123,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1459,
+   "score": 14.293485544,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1460,
+   "score": 14.292112756,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1461,
+   "score": 14.292112756,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1462,
+   "score": 14.294644273,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1463,
+   "score": 14.344236387,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1464,
+   "score": 14.344236387,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1465,
+   "score": 14.344246994,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1466,
+   "score": 14.295555924,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1467,
+   "score": 14.292322697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1468,
+   "score": 14.292322697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1469,
+   "score": 14.28572731,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1470,
+   "score": 14.28572731,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1471,
+   "score": 14.290342555,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1472,
+   "score": 14.290342555,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1473,
+   "score": 14.290342555,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1474,
+   "score": 14.300728252,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1475,
+   "score": 14.300728252,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1476,
+   "score": 14.300728252,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1477,
+   "score": 14.328400184,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1478,
+   "score": 14.321154237,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1479,
+   "score": 14.321154237,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1480,
+   "score": 14.321154237,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1481,
+   "score": 14.321154237,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1482,
+   "score": 14.3014737,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1483,
+   "score": 14.286823621,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1484,
+   "score": 14.286823621,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1485,
+   "score": 14.286823621,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1486,
+   "score": 14.286823621,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1487,
+   "score": 14.286823621,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1488,
+   "score": 14.286823621,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1489,
+   "score": 14.286823621,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1490,
+   "score": 14.286823621,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1491,
+   "score": 14.286626458,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1492,
+   "score": 14.291200987,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1493,
+   "score": 14.291200987,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1494,
+   "score": 14.291200987,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1495,
+   "score": 14.286626458,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1496,
+   "score": 14.286626458,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1497,
+   "score": 14.286626458,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1498,
+   "score": 14.286626458,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1499,
+   "score": 14.286626458,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1500,
+   "score": 14.286626458,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1501,
+   "score": 14.286626458,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1502,
+   "score": 14.302290881,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1503,
+   "score": 14.302290881,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1504,
+   "score": 14.302290881,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1505,
+   "score": 14.302290881,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1506,
+   "score": 14.306209582,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1507,
+   "score": 14.306209582,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1508,
+   "score": 14.306209582,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1509,
+   "score": 14.306209582,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1510,
+   "score": 14.306209582,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1511,
+   "score": 14.306209582,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1512,
+   "score": 14.306209582,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1513,
+   "score": 14.306209582,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1514,
+   "score": 14.306209582,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1515,
+   "score": 14.310100845,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1516,
+   "score": 14.310100845,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1517,
+   "score": 14.310100845,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1518,
+   "score": 14.310100845,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1519,
+   "score": 14.310100845,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1520,
+   "score": 14.316208586,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1521,
+   "score": 14.316208586,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1522,
+   "score": 14.339160951,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1523,
+   "score": 14.339160951,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1524,
+   "score": 14.339160951,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1525,
+   "score": 14.339160951,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1526,
+   "score": 14.339160951,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1527,
+   "score": 14.341935836,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1528,
+   "score": 14.399857291,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1529,
+   "score": 14.399857291,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1530,
+   "score": 14.399857291,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1531,
+   "score": 14.399857291,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1532,
+   "score": 14.399857291,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1533,
+   "score": 14.399857291,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1534,
+   "score": 14.399857291,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1535,
+   "score": 14.399100852,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1536,
+   "score": 14.399100852,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1537,
+   "score": 14.405776824,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1538,
+   "score": 14.405776824,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1539,
+   "score": 14.405776824,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1540,
+   "score": 14.405780848,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1541,
+   "score": 14.405780848,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1542,
+   "score": 14.405670798,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1543,
+   "score": 14.407069991,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1544,
+   "score": 14.407069991,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1545,
+   "score": 14.407069991,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1546,
+   "score": 14.407069991,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1547,
+   "score": 14.375145336,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1548,
+   "score": 14.375145336,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1549,
+   "score": 14.333846304,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1550,
+   "score": 14.327490404,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1551,
+   "score": 14.326927897,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1552,
+   "score": 14.326927897,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1553,
+   "score": 14.326927897,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1554,
+   "score": 14.326927897,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1555,
+   "score": 14.326927897,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1556,
+   "score": 14.392506627,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1557,
+   "score": 14.384236079,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1558,
+   "score": 14.384236079,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1559,
+   "score": 14.382485033,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1560,
+   "score": 14.382485033,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1561,
+   "score": 14.382485033,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1562,
+   "score": 14.382485033,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1563,
+   "score": 14.383320886,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1564,
+   "score": 14.383108356,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1565,
+   "score": 14.383108356,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1566,
+   "score": 14.383108356,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1567,
+   "score": 14.383108356,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1568,
+   "score": 14.383108356,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1569,
+   "score": 14.383026902,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1570,
+   "score": 14.383026902,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1571,
+   "score": 14.383026902,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1572,
+   "score": 14.383026902,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1573,
+   "score": 14.383358271,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1574,
+   "score": 14.354102647,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1575,
+   "score": 14.354102647,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1576,
+   "score": 14.354102647,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1577,
+   "score": 14.354000347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1578,
+   "score": 14.354000347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1579,
+   "score": 14.354000347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1580,
+   "score": 14.354000347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1581,
+   "score": 14.354000347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1582,
+   "score": 14.354000347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1583,
+   "score": 14.354000347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1584,
+   "score": 14.354000347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1585,
+   "score": 14.354000347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1586,
+   "score": 14.353996617,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1587,
+   "score": 14.354267299,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1588,
+   "score": 14.354267299,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1589,
+   "score": 14.356792696,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1590,
+   "score": 14.360174514,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1591,
+   "score": 14.353681046,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1592,
+   "score": 14.353681046,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1593,
+   "score": 14.341137214,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1594,
+   "score": 14.304701053,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1595,
+   "score": 14.305761243,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1596,
+   "score": 14.305761243,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1597,
+   "score": 14.305761243,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1598,
+   "score": 14.305761243,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1599,
+   "score": 14.310293992,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1600,
+   "score": 14.310293992,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1601,
+   "score": 14.310847539,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1602,
+   "score": 14.310847539,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1603,
+   "score": 14.310847539,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1604,
+   "score": 14.314280624,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1605,
+   "score": 14.314280624,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1606,
+   "score": 14.362694333,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1607,
+   "score": 14.362694333,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1608,
+   "score": 14.314921923,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1609,
+   "score": 14.314280624,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1610,
+   "score": 14.305727669,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1611,
+   "score": 14.321511313,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1612,
+   "score": 14.321511313,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1613,
+   "score": 14.325587914,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1614,
+   "score": 14.325587914,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1615,
+   "score": 14.338128697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1616,
+   "score": 14.338128697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1617,
+   "score": 14.338128697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1618,
+   "score": 14.338128697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1619,
+   "score": 14.338128697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1620,
+   "score": 14.338128697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1621,
+   "score": 14.338128697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1622,
+   "score": 14.338128697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1623,
+   "score": 14.338128697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1624,
+   "score": 14.338128697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1625,
+   "score": 14.338128697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1626,
+   "score": 14.337555255,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1627,
+   "score": 14.337555255,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1628,
+   "score": 14.337555255,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1629,
+   "score": 14.336596878,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1630,
+   "score": 14.331317648,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1631,
+   "score": 14.331317648,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1632,
+   "score": 14.331317648,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1633,
+   "score": 14.321466844,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1634,
+   "score": 14.321466844,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1635,
+   "score": 14.321466844,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1636,
+   "score": 14.317969353,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1637,
+   "score": 14.317969353,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1638,
+   "score": 14.317969353,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1639,
+   "score": 14.317969353,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1640,
+   "score": 14.323053932,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1641,
+   "score": 14.317906646,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1642,
+   "score": 14.317906646,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1643,
+   "score": 14.317906646,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1644,
+   "score": 14.317906646,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1645,
+   "score": 14.317906646,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1646,
+   "score": 14.317906646,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1647,
+   "score": 14.322996362,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1648,
+   "score": 14.322996362,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1649,
+   "score": 14.322996362,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1650,
+   "score": 14.322996362,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1651,
+   "score": 14.322996362,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1652,
+   "score": 14.322996362,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1653,
+   "score": 14.298867889,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1654,
+   "score": 14.298867889,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1655,
+   "score": 14.298867889,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1656,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1657,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1658,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1659,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1660,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1661,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1662,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1663,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1664,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1665,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1666,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1667,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1668,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1669,
+   "score": 14.300121395,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1670,
+   "score": 14.29562588,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1671,
+   "score": 14.29562588,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1672,
+   "score": 14.29562588,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1673,
+   "score": 14.29562588,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1674,
+   "score": 14.29562588,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1675,
+   "score": 14.29562588,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1676,
+   "score": 14.29562588,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1677,
+   "score": 14.297515271,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1678,
+   "score": 14.298745992,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1679,
+   "score": 14.298745992,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1680,
+   "score": 14.296466276,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1681,
+   "score": 14.298925958,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1682,
+   "score": 14.298925958,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1683,
+   "score": 14.291251466,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1684,
+   "score": 14.290477878,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1685,
+   "score": 14.289058724,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1686,
+   "score": 14.289058724,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1687,
+   "score": 14.298135545,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1688,
+   "score": 14.298135545,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1689,
+   "score": 14.298135545,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1690,
+   "score": 14.330427074,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1691,
+   "score": 14.330427074,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1692,
+   "score": 14.330427074,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1693,
+   "score": 14.330427074,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1694,
+   "score": 14.298135545,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1695,
+   "score": 14.293946397,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1696,
+   "score": 14.295682077,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1697,
+   "score": 14.308660846,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1698,
+   "score": 14.308660846,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1699,
+   "score": 14.308660846,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1700,
+   "score": 14.308660846,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1701,
+   "score": 14.308660846,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1702,
+   "score": 14.308211335,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1703,
+   "score": 14.307068278,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1704,
+   "score": 14.307044614,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1705,
+   "score": 14.307044614,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1706,
+   "score": 14.307044614,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1707,
+   "score": 14.307044614,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1708,
+   "score": 14.308325634,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1709,
+   "score": 14.308325634,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1710,
+   "score": 14.308325634,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1711,
+   "score": 14.308325634,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1712,
+   "score": 14.309360436,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1713,
+   "score": 14.307051284,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1714,
+   "score": 14.307432121,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1715,
+   "score": 14.307213511,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1716,
+   "score": 14.307213511,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1717,
+   "score": 14.309041231,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1718,
+   "score": 14.309041231,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1719,
+   "score": 14.309041231,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1720,
+   "score": 14.309041231,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1721,
+   "score": 14.308114704,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1722,
+   "score": 14.308114704,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1723,
+   "score": 14.307068144,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1724,
+   "score": 14.307068144,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1725,
+   "score": 14.307068144,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1726,
+   "score": 14.307068144,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1727,
+   "score": 14.307068144,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1728,
+   "score": 14.307068144,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1729,
+   "score": 14.307068144,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1730,
+   "score": 14.307068144,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1731,
+   "score": 14.307068144,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1732,
+   "score": 14.320353318,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1733,
+   "score": 14.320353318,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1734,
+   "score": 14.320086892,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1735,
+   "score": 14.320086892,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1736,
+   "score": 14.320086892,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1737,
+   "score": 14.320086892,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1738,
+   "score": 14.320086892,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1739,
+   "score": 14.321129541,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1740,
+   "score": 14.312208726,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1741,
+   "score": 14.312208726,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1742,
+   "score": 14.295457559,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1743,
+   "score": 14.295457559,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1744,
+   "score": 14.323540501,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1745,
+   "score": 14.323540501,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1746,
+   "score": 14.322818839,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1747,
+   "score": 14.322818839,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1748,
+   "score": 14.324117697,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1749,
+   "score": 14.323291347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1750,
+   "score": 14.323291347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1751,
+   "score": 14.323291347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1752,
+   "score": 14.323291347,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1753,
+   "score": 14.311618971,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1754,
+   "score": 14.307421111,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1755,
+   "score": 14.307421111,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1756,
+   "score": 14.307624171,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1757,
+   "score": 14.29273122,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1758,
+   "score": 14.29273122,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1759,
+   "score": 14.29273122,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1760,
+   "score": 14.292308216,
+   "best_score": 14.285164661
+  },
+  {
+   "iteration": 1761,
+   "score": 14.285119325,
+   "best_score": 14.285119325
+  },
+  {
+   "iteration": 1762,
+   "score": 14.285365547,
+   "best_score": 14.285119325
+  },
+  {
+   "iteration": 1763,
+   "score": 14.285365547,
+   "best_score": 14.285119325
+  },
+  {
+   "iteration": 1764,
+   "score": 14.285443217,
+   "best_score": 14.285119325
+  },
+  {
+   "iteration": 1765,
+   "score": 14.285443217,
+   "best_score": 14.285119325
+  },
+  {
+   "iteration": 1766,
+   "score": 14.285443217,
+   "best_score": 14.285119325
+  },
+  {
+   "iteration": 1767,
+   "score": 14.285339423,
+   "best_score": 14.285119325
+  },
+  {
+   "iteration": 1768,
+   "score": 14.285034212,
+   "best_score": 14.285034212
+  },
+  {
+   "iteration": 1769,
+   "score": 14.285034212,
+   "best_score": 14.285034212
+  },
+  {
+   "iteration": 1770,
+   "score": 14.285034212,
+   "best_score": 14.285034212
+  },
+  {
+   "iteration": 1771,
+   "score": 14.285034212,
+   "best_score": 14.285034212
+  },
+  {
+   "iteration": 1772,
+   "score": 14.285034212,
+   "best_score": 14.285034212
+  },
+  {
+   "iteration": 1773,
+   "score": 14.285034212,
+   "best_score": 14.285034212
+  },
+  {
+   "iteration": 1774,
+   "score": 14.285034212,
+   "best_score": 14.285034212
+  },
+  {
+   "iteration": 1775,
+   "score": 14.285034212,
+   "best_score": 14.285034212
+  },
+  {
+   "iteration": 1776,
+   "score": 14.285034212,
+   "best_score": 14.285034212
+  },
+  {
+   "iteration": 1777,
+   "score": 14.285034212,
+   "best_score": 14.285034212
+  },
+  {
+   "iteration": 1778,
+   "score": 14.285034212,
+   "best_score": 14.285034212
+  },
+  {
+   "iteration": 1779,
+   "score": 14.285034212,
+   "best_score": 14.285034212
+  },
+  {
+   "iteration": 1780,
+   "score": 14.284982459,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1781,
+   "score": 14.285037339,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1782,
+   "score": 14.285130617,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1783,
+   "score": 14.285518063,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1784,
+   "score": 14.285518063,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1785,
+   "score": 14.285518063,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1786,
+   "score": 14.285518063,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1787,
+   "score": 14.285518063,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1788,
+   "score": 14.285265696,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1789,
+   "score": 14.287542543,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1790,
+   "score": 14.287139189,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1791,
+   "score": 14.287139189,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1792,
+   "score": 14.287993813,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1793,
+   "score": 14.287526663,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1794,
+   "score": 14.286679231,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1795,
+   "score": 14.286679231,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1796,
+   "score": 14.286679231,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1797,
+   "score": 14.286679231,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1798,
+   "score": 14.286679231,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1799,
+   "score": 14.285709224,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1800,
+   "score": 14.292948961,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1801,
+   "score": 14.293845267,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1802,
+   "score": 14.295019245,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1803,
+   "score": 14.295019245,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1804,
+   "score": 14.295019245,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1805,
+   "score": 14.295019245,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1806,
+   "score": 14.295019245,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1807,
+   "score": 14.295019245,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1808,
+   "score": 14.295019245,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1809,
+   "score": 14.295019245,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1810,
+   "score": 14.295019245,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1811,
+   "score": 14.295019245,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1812,
+   "score": 14.295019245,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1813,
+   "score": 14.315033421,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1814,
+   "score": 14.315033421,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1815,
+   "score": 14.288990112,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1816,
+   "score": 14.288990112,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1817,
+   "score": 14.289435907,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1818,
+   "score": 14.288990112,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1819,
+   "score": 14.288990112,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1820,
+   "score": 14.288990112,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1821,
+   "score": 14.288990112,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1822,
+   "score": 14.288990112,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1823,
+   "score": 14.291222205,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1824,
+   "score": 14.291222205,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1825,
+   "score": 14.291222205,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1826,
+   "score": 14.291222205,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1827,
+   "score": 14.291222205,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1828,
+   "score": 14.291497882,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1829,
+   "score": 14.292122585,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1830,
+   "score": 14.292122585,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1831,
+   "score": 14.292122585,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1832,
+   "score": 14.292122585,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1833,
+   "score": 14.291497882,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1834,
+   "score": 14.294343673,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1835,
+   "score": 14.291911744,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1836,
+   "score": 14.291911744,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1837,
+   "score": 14.291911744,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1838,
+   "score": 14.291911744,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1839,
+   "score": 14.291911744,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1840,
+   "score": 14.291911744,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1841,
+   "score": 14.293357699,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1842,
+   "score": 14.293357699,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1843,
+   "score": 14.296365221,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1844,
+   "score": 14.296365221,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1845,
+   "score": 14.296286217,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1846,
+   "score": 14.296286217,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1847,
+   "score": 14.296286217,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1848,
+   "score": 14.296286217,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1849,
+   "score": 14.296286217,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1850,
+   "score": 14.294531693,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1851,
+   "score": 14.294531693,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1852,
+   "score": 14.294531693,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1853,
+   "score": 14.294531693,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1854,
+   "score": 14.294531693,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1855,
+   "score": 14.294531693,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1856,
+   "score": 14.294531693,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1857,
+   "score": 14.294531693,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1858,
+   "score": 14.294531693,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1859,
+   "score": 14.294531693,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1860,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1861,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1862,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1863,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1864,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1865,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1866,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1867,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1868,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1869,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1870,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1871,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1872,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1873,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1874,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1875,
+   "score": 14.295829799,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1876,
+   "score": 14.295922928,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1877,
+   "score": 14.295922928,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1878,
+   "score": 14.295922928,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1879,
+   "score": 14.295922928,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1880,
+   "score": 14.295922928,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1881,
+   "score": 14.295922928,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1882,
+   "score": 14.293503489,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1883,
+   "score": 14.293503489,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1884,
+   "score": 14.293503489,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1885,
+   "score": 14.293503489,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1886,
+   "score": 14.293339534,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1887,
+   "score": 14.293339534,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1888,
+   "score": 14.293339534,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1889,
+   "score": 14.298043347,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1890,
+   "score": 14.298043347,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1891,
+   "score": 14.298043347,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1892,
+   "score": 14.298043347,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1893,
+   "score": 14.29650029,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1894,
+   "score": 14.29650029,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1895,
+   "score": 14.29650029,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1896,
+   "score": 14.29650029,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1897,
+   "score": 14.29650029,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1898,
+   "score": 14.29650029,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1899,
+   "score": 14.292821103,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1900,
+   "score": 14.292821103,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1901,
+   "score": 14.292821103,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1902,
+   "score": 14.293968527,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1903,
+   "score": 14.293968527,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1904,
+   "score": 14.293968527,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1905,
+   "score": 14.293968527,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1906,
+   "score": 14.293968527,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1907,
+   "score": 14.29149913,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1908,
+   "score": 14.29149913,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1909,
+   "score": 14.290915898,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1910,
+   "score": 14.290915898,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1911,
+   "score": 14.290915898,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1912,
+   "score": 14.290231751,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1913,
+   "score": 14.290231751,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1914,
+   "score": 14.290033725,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1915,
+   "score": 14.290033725,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1916,
+   "score": 14.290033725,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1917,
+   "score": 14.290033725,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1918,
+   "score": 14.290033725,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1919,
+   "score": 14.290033725,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1920,
+   "score": 14.290033725,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1921,
+   "score": 14.291311406,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1922,
+   "score": 14.291311406,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1923,
+   "score": 14.291311406,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1924,
+   "score": 14.291311406,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1925,
+   "score": 14.291311406,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1926,
+   "score": 14.291311406,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1927,
+   "score": 14.291311406,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1928,
+   "score": 14.291311406,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1929,
+   "score": 14.291311406,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1930,
+   "score": 14.290674625,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1931,
+   "score": 14.290674625,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1932,
+   "score": 14.290345077,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1933,
+   "score": 14.290345077,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1934,
+   "score": 14.289679691,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1935,
+   "score": 14.289679691,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1936,
+   "score": 14.289679691,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1937,
+   "score": 14.289679691,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1938,
+   "score": 14.289679691,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1939,
+   "score": 14.289679691,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1940,
+   "score": 14.289679691,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1941,
+   "score": 14.289679691,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1942,
+   "score": 14.289679691,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1943,
+   "score": 14.289679691,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1944,
+   "score": 14.289640269,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1945,
+   "score": 14.289640269,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1946,
+   "score": 14.289640269,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1947,
+   "score": 14.289640269,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1948,
+   "score": 14.289640269,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1949,
+   "score": 14.289640269,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1950,
+   "score": 14.289640269,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1951,
+   "score": 14.288726233,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1952,
+   "score": 14.288726233,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1953,
+   "score": 14.288726233,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1954,
+   "score": 14.287583886,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1955,
+   "score": 14.287583886,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1956,
+   "score": 14.287583886,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1957,
+   "score": 14.287583886,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1958,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1959,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1960,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1961,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1962,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1963,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1964,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1965,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1966,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1967,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1968,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1969,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1970,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1971,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1972,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1973,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1974,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1975,
+   "score": 14.287423805,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1976,
+   "score": 14.286735583,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1977,
+   "score": 14.286920316,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1978,
+   "score": 14.286855031,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1979,
+   "score": 14.286855031,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1980,
+   "score": 14.286855031,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1981,
+   "score": 14.286529446,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1982,
+   "score": 14.286529446,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1983,
+   "score": 14.286529446,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1984,
+   "score": 14.286529446,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1985,
+   "score": 14.286529446,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1986,
+   "score": 14.286529446,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1987,
+   "score": 14.286529446,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1988,
+   "score": 14.286529446,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1989,
+   "score": 14.286529446,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1990,
+   "score": 14.286344947,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1991,
+   "score": 14.286344947,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1992,
+   "score": 14.286344947,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1993,
+   "score": 14.286344947,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1994,
+   "score": 14.286344947,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1995,
+   "score": 14.286103473,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1996,
+   "score": 14.286013835,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1997,
+   "score": 14.286013835,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1998,
+   "score": 14.285892522,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 1999,
+   "score": 14.285892522,
+   "best_score": 14.284982459
+  },
+  {
+   "iteration": 2000,
+   "score": 14.285892522,
+   "best_score": 14.284982459
+  }
+ ],
+ "base_parameters_db": [
+  -2.2863,
+  -2.5596,
+  -2.6441,
+  -2.4898,
+  -2.2488,
+  -1.5002,
+  3.5637,
+  21.5136,
+  36.0
+ ],
+ "residual_db": [
+  -1.54,
+  -1.1896,
+  -1.23,
+  -1.7233,
+  -1.8595,
+  -1.4782,
+  -1.5616,
+  -1.2927,
+  -1.4203,
+  -1.7898,
+  -1.4937,
+  -1.2996,
+  -1.6472,
+  -1.2593,
+  -1.3427,
+  -1.8401,
+  -1.4139,
+  -1.4986,
+  -1.8794,
+  -1.4657,
+  -1.4717,
+  -1.7755,
+  -1.2482,
+  -1.2418,
+  -1.3399,
+  -1.7824,
+  -1.7419,
+  -1.5502,
+  -1.0684,
+  -1.1187,
+  -1.5387,
+  -1.2952,
+  -1.7534,
+  -1.7379,
+  -1.797,
+  -1.4528,
+  -0.9735,
+  -0.6595,
+  -0.905,
+  -1.5309,
+  -1.4937,
+  -1.4334,
+  -1.2429,
+  -1.4576,
+  -0.9963,
+  -0.4579,
+  -0.6484,
+  -1.4055,
+  -1.424,
+  -1.7413,
+  -1.5362,
+  -1.677,
+  -2.4168,
+  -2.1415,
+  -2.4481,
+  -3.2859,
+  -3.8774,
+  -3.6408,
+  -2.5946,
+  -4.1898,
+  -4.2996,
+  -3.1767,
+  -0.6605,
+  2.3994,
+  6.0,
+  5.5168,
+  0.7203,
+  -2.5221,
+  -4.2564,
+  -3.7992,
+  -0.5652,
+  3.4539,
+  2.2205
+ ]
+}
