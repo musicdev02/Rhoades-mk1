@@ -12,7 +12,7 @@ editor embedding, or any other DAW.
 |---|---|
 | Host | Ardour 8.4.0 (`1:8.4.0+ds1-2ubuntu8`, Ubuntu package) |
 | Runner | `/usr/lib/ardour8/luasession` |
-| Plugin | `RhodesMarkI.vst3`, built from commit `94b8321` |
+| Plugin | `RhodesMarkI.vst3`, built from the revision of this record |
 | Source script | `tools/ardour_mark_i_smoke.lua` |
 | Rates | 44.1, 48 and 96 kHz |
 
@@ -40,12 +40,12 @@ done
 ## Observed output
 
 ```text
-PASS create at 44100 Hz, 3 controls, stereo peaks -22.51 -18.83 dBFS, pedal down/up -23.53 -69.95 dBFS
-PASS recall at 44100 Hz, 3 controls, stereo peaks -19.02 -21.17 dBFS, pedal down/up -22.16 -63.79 dBFS
-PASS create at 48000 Hz, 3 controls, stereo peaks -22.40 -18.86 dBFS, pedal down/up -22.77 -63.14 dBFS
-PASS recall at 48000 Hz, 3 controls, stereo peaks -22.70 -18.60 dBFS, pedal down/up -22.05 -67.15 dBFS
-PASS create at 96000 Hz, 3 controls, stereo peaks -21.72 -19.18 dBFS, pedal down/up -23.01 -66.90 dBFS
-PASS recall at 96000 Hz, 3 controls, stereo peaks -18.30 -22.20 dBFS, pedal down/up -22.08 -64.03 dBFS
+PASS create at 44100 Hz, 3 controls, stereo peaks -22.94 -19.25 dBFS, pedal down/up -22.84 -68.68 dBFS
+PASS recall at 44100 Hz, 3 controls, stereo peaks -23.33 -18.94 dBFS, pedal down/up -23.76 -69.43 dBFS
+PASS create at 48000 Hz, 3 controls, stereo peaks -22.99 -19.33 dBFS, pedal down/up -23.25 -66.09 dBFS
+PASS recall at 48000 Hz, 3 controls, stereo peaks -18.37 -23.32 dBFS, pedal down/up -22.94 -64.27 dBFS
+PASS create at 96000 Hz, 3 controls, stereo peaks -22.16 -19.66 dBFS, pedal down/up -22.98 -62.87 dBFS
+PASS recall at 96000 Hz, 3 controls, stereo peaks -18.28 -23.01 dBFS, pedal down/up -22.96 -63.09 dBFS
 ```
 
 Each create step checks silence before MIDI, then note-on audio on both

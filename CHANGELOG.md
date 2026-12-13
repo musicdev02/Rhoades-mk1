@@ -14,6 +14,12 @@
 - Fixed GCC `-Wshadow` errors in three VST3 host fixtures so the pinned-SDK
   check aggregate builds with warnings as errors. The complete `vst3.*` suite
   passes locally: 380/380 on Linux.
+- Added a velocity-dependent level/brightness audit across all 73 keys as a
+  regression test. Replacing the raised-cosine hammer contact envelope with a
+  null-free Gaussian envelope removed the measured level inversions in the top
+  octave (4 keys to 0); the brightness proxy still shows narrow top-octave
+  dips. Synthetic proxy measurements only; see
+  [the velocity audit](docs/validation/velocity-audit-20261213.md).
 - Verified the built Mark I VST3 in Ardour 8.4.0 at 44.1, 48 and 96 kHz with
   the headless `luasession` runner: create and recall both pass, including
   stereo MIDI audio, pedal damping and restored Volume/Cabinet/Phaser state.

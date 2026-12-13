@@ -339,11 +339,15 @@ void MarkIEngine::refresh_voice_coefficients(KeyVoice& v, double free_blend) noe
 }
 
 double MarkIEngine::evaluate_pickup_substep(KeyVoice& v, double bark_drive, double gap_squared) noexcept {
-    // Finite-duration raised-cosine hammer force pulse.
+    // Finite-duration smooth hammer force pulse. The Gaussian contact
+    // envelope has no spectral nulls, unlike the earlier raised-cosine
+    // envelope, which made top-octave level non-monotonic across velocity.
     double hammer_force = 0.0;
     if (v.strike_phase < std::numbers::pi && v.strike_inc > 0.0) {
         const double s = v.strike_sine;
-        hammer_force = v.strike_amp * s * s * v.strike_inc * 0.42;
+        constexpr double sigma = 0.4 * (std::numbers::pi / 2.0);
+        const double offset = (v.strike_phase - std::numbers::pi / 2.0) / sigma;
+        hammer_force = v.strike_amp * std::exp(-0.5 * offset * offset) * v.strike_inc * 0.42;
         // Advance the pulse by one exact-sized angular step. Retain phase
         // accumulation for the original pulse cutoff at pi.
         v.strike_sine = s * v.strike_step_cosine + v.strike_cosine * v.strike_step_sine;

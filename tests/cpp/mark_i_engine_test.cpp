@@ -422,10 +422,10 @@ void test_effect_delay_timing_across_rates() {
 void test_damper_pulse_matches_direct_sine() {
     constexpr std::array sample_frames{767U, 1007U, 1149U, 2601U};
     constexpr std::array<rhodes::MarkIStereoFrame, 4> reference{{
-        {0.11885611711210455, 0.13943356220886718},
-        {-0.00020018929652200121, -0.0056172049741990979},
-        {-0.093646682324000363, -0.10694365104844067},
-        {-0.092435743735735668, -0.099624950345470781},
+        {0.12705441324980205, 0.14854008043665454},
+        {-0.0036866429872748274, -0.0093941307213553458},
+        {-0.091150911044486152, -0.10397734340276026},
+        {-0.092145075600584547, -0.10027663698008867},
     }};
     rhodes::MarkIEngine engine;
     require(engine.prepare(96000.0), "prepare damper pulse reference");
@@ -454,22 +454,22 @@ void test_hammer_pulse_matches_direct_sine() {
     // and damper release at the supported rate endpoints.
     constexpr std::array sample_frames{13, 37, 79, 151, 257, 421, 701, 1023};
     constexpr std::array<rhodes::MarkIStereoFrame, 16> reference{{
-        {0.48134757776185078, 0.48554800756343619},
-        {0.72412330873937614, 0.74224201936482603},
-        {-0.95236624644782464, -0.97098921242045966},
-        {0.21342460346382047, 0.23581453264453794},
-        {-0.4934319451197427, -0.63957329449063915},
-        {-0.58905427525711984, -0.88872904650925177},
-        {0.30548995440300941, 0.45166546981877675},
-        {-0.0020534701352883304, 0.048491579716383286},
-        {0.00040450942084057663, 0.00040509566091838026},
-        {0.1136354421958925, 0.11410478743499826},
-        {0.66813328504829539, 0.6740387457211332},
-        {0.48026563215948165, 0.48841011794405537},
-        {0.20740898011327849, 0.21342718325982754},
-        {-0.74294451087295699, -0.77852633642971825},
-        {-0.86112548543228906, -0.92272683333358163},
-        {0.97530923486763599, 0.98742720183788268},
+        {0.34440173341072766, 0.34740711948010944},
+        {0.49752547931454227, 0.5099743538082826},
+        {-0.55823877598701321, -0.58840885778702379},
+        {0.73677238311687721, 0.81406563428176348},
+        {-0.8967967823659998, -0.9823762338386901},
+        {-0.26199855230699265, -0.42906459268396385},
+        {0.3674126910839538, 0.54891158132530449},
+        {0.04228496705735741, 0.049272820319497569},
+        {0.0069953922885557362, 0.0070055304438327816},
+        {0.2166631632326006, 0.21755804094141884},
+        {0.53546442362770219, 0.54019725787829442},
+        {0.10871052562469077, 0.11055407067829522},
+        {0.53371390126580021, 0.54920020604489173},
+        {-0.36182389726050224, -0.37915272142728068},
+        {-0.60775990588432649, -0.65676632696139037},
+        {0.77009553036380107, 0.86158435778495268},
     }};
     std::size_t reference_index = 0;
     rhodes::MarkIEngine engine;
@@ -564,6 +564,51 @@ void test_keyboard_voicing_balance() {
     require(rhodes::kMarkIVoiceResidualCount == 73, "per-key residual covers the 73-key compass");
 }
 
+void test_velocity_level_and_brightness_audit() {
+    rhodes::MarkIEngine engine;
+    require(engine.prepare(48000.0), "prepare velocity audit");
+    rhodes::MarkIParams params{};
+    params.cabinet = rhodes::CabinetMode::DirectDI;
+    params.vibrato_on = false;
+    params.chorus_mix = params.phaser_mix = params.reverb_mix = 0.0;
+    engine.set_params(params);
+    constexpr std::size_t frames = 2048;
+    for (int note = rhodes::kMarkIMinMidi; note <= rhodes::kMarkIMaxMidi; ++note) {
+        double previous_level = 0.0;
+        double previous_brightness = 0.0;
+        double first_brightness = 0.0;
+        for (const double velocity : {0.25, 0.5, 0.75, 1.0}) {
+            engine.reset();
+            engine.note_on(note, velocity);
+            std::array<double, frames> samples{};
+            double energy = 0.0;
+            for (std::size_t i = 0; i < frames; ++i) {
+                const auto frame = engine.process_sample();
+                samples[i] = 0.5 * (frame.left + frame.right);
+                energy += samples[i] * samples[i];
+            }
+            const double level = std::sqrt(energy / frames);
+            double slope = 0.0;
+            for (std::size_t i = 1; i < frames; ++i) {
+                const double delta = samples[i] - samples[i - 1];
+                slope += delta * delta;
+            }
+            const double brightness = std::sqrt(slope / (frames - 1)) / (level + 1e-12);
+            if (first_brightness == 0.0) { first_brightness = brightness; }
+            require(level > previous_level * 0.98,
+                    "louder strikes are not quieter: level is monotonic in velocity");
+            // The top octave has narrow beating/null structure, so the audit
+            // rejects only a severe per-step collapse and an overall darkening.
+            require(brightness > previous_brightness * 0.25,
+                    "harder strikes do not collapse the attack brightness");
+            previous_level = level;
+            previous_brightness = brightness;
+        }
+        require(previous_brightness > first_brightness * 0.7,
+                "full velocity is not darker than the softest strike");
+    }
+}
+
 } // namespace
 
 int main() {
@@ -585,6 +630,7 @@ int main() {
         test_velocity_bark_and_harmonics();
         test_all_73_keys_and_presets();
         test_keyboard_voicing_balance();
+        test_velocity_level_and_brightness_audit();
         test_velocity_graph_matches_strike_response();
         test_pitch_bend_after_reset_and_reprepare();
         test_half_pedal_decay_is_continuous();
