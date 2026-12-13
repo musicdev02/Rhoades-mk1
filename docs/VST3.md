@@ -144,7 +144,22 @@ the [current checkpoint](#current-photo-editor-checkpoint--24-november-2026)
 records the observed CI build/test outcomes.
 Linux editor builds with `BUILD_TESTING=ON` also require `Xvfb`, `xauth` and
 `xdpyinfo` at configure time (`sudo apt-get install -y xvfb xauth x11-utils` on
-Debian/Ubuntu).
+Debian/Ubuntu). The pinned VSTGUI checkout additionally probes XCB, Cairo,
+Pango and GTKMM. On a minimal Debian/Ubuntu image the following development
+packages were required for a successful configure and build:
+
+```sh
+sudo apt-get install -y \
+  libxcb-util-dev libxcb-cursor-dev libxcb-keysyms1-dev libxcb-icccm4-dev \
+  libxcb-image0-dev libxcb-randr0-dev libxcb-render-util0-dev \
+  libxcb-shape0-dev libxcb-xfixes0-dev libxkbcommon-x11-dev \
+  libfontconfig1-dev libfreetype-dev libcairo2-dev libpango1.0-dev \
+  libgtkmm-3.0-dev
+```
+
+A missing package fails configuration explicitly in the SDK's
+`pkg_check_modules` call; the list above is the observed set, not a claim that
+it is minimal for every distribution.
 
 ### Linux or macOS
 
