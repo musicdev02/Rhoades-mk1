@@ -2,6 +2,12 @@
 
 ## 2026-12-13 — Voicing calibration, standalone affordances and VST3 portability
 
+- Added a reproducible listening-test pack generator and browser A/B harness:
+  36 register/velocity/preset renders, 3 performance phrases, matching MIDI,
+  a hashed manifest and blind preference voting with CSV export. The WAVs stay
+  in the build directory. The actual listening remains a human step; see
+  [the listening-test guide](docs/LISTENING_TEST.md).
+
 - Added a smooth per-key voicing curve after a deterministic 2000-iteration
   calibration campaign, then a second 2000-iteration bounded per-key residual
   campaign. The dry compass level spread falls from 47.3 dB to 9.2 dB overall
