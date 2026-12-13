@@ -79,9 +79,13 @@ python3 tools/voice_calibration.py emit \
 
 ## Verification
 
-- Core CTests after the change: **219/219 passed**.
-- Full `vst3.*` host suite after the change (Linux, GCC 13, pinned SDK):
+- Core CTests after both campaigns: **219/219 passed**.
+- Full `vst3.*` host suite after both campaigns (Linux, GCC 13, pinned SDK):
   **380/380 passed**.
+- Named-DAW smoke test in Ardour 8.4.0 (headless `luasession`, dummy backend):
+  create and recall pass at 44.1, 48 and 96 kHz, including stereo audio,
+  pedal damping and saved-state recall. See
+  [the Ardour record](ardour-named-daw-20261213.md).
 - Python tooling suite: **1097/1099 passed**, 1 skipped. The two failures are
   pre-existing `test_metadata_boundaries` cases tied to running as root on this
   overlay filesystem; the same two fail at the pre-change commit `a59ddee`.

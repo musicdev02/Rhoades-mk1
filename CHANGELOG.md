@@ -14,6 +14,11 @@
 - Fixed GCC `-Wshadow` errors in three VST3 host fixtures so the pinned-SDK
   check aggregate builds with warnings as errors. The complete `vst3.*` suite
   passes locally: 380/380 on Linux.
+- Verified the built Mark I VST3 in Ardour 8.4.0 at 44.1, 48 and 96 kHz with
+  the headless `luasession` runner: create and recall both pass, including
+  stereo MIDI audio, pedal damping and restored Volume/Cabinet/Phaser state.
+  This uses Ardour's dummy backend, not a physical audio device; see
+  [the named-DAW record](docs/validation/ardour-named-daw-20261213.md).
 
 ## 2026-12-01 — Usable Windows/Linux development pre-alpha
 
