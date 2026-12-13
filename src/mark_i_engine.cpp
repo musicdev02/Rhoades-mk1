@@ -142,7 +142,10 @@ void MarkIEngine::configure_keys() noexcept {
             0.34 * (0.75 + 0.50 * reg),
             0.16,
             0.14 * (1.0 - 0.30 * reg),
-            0.22
+            // Mechanical keybed thump couples mostly through the bass end;
+            // scale it down with register instead of feeding it to the pickup
+            // at the same strength as high treble.
+            0.22 * (1.0 - 0.80 * reg)
         }};
 
         const double max_safe_freq = 0.43 * internal_rate_hz_;

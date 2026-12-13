@@ -13,7 +13,7 @@ inline constexpr double kMarkIVoiceGainDb[kMarkIVoiceGainPointCount] = {-2.2863,
 
 inline constexpr std::size_t kMarkIVoiceResidualCount = 73;
 inline constexpr double kMarkIVoiceResidualDb[kMarkIVoiceResidualCount] = {
-    -1.5400, -1.1896, -1.2300, -1.7233, -1.8595, -1.4782, -1.5616, -1.2927, -1.4203, -1.7898, -1.4937, -1.2996, -1.6472, -1.2593, -1.3427, -1.8401, -1.4139, -1.4986, -1.8794, -1.4657, -1.4717, -1.7755, -1.2482, -1.2418, -1.3399, -1.7824, -1.7419, -1.5502, -1.0684, -1.1187, -1.5387, -1.2952, -1.7534, -1.7379, -1.7970, -1.4528, -0.9735, -0.6595, -0.9050, -1.5309, -1.4937, -1.4334, -1.2429, -1.4576, -0.9963, -0.4579, -0.6484, -1.4055, -1.4240, -1.7413, -1.5362, -1.6770, -2.4168, -2.1415, -2.4481, -3.2859, -3.8774, -3.6408, -2.5946, -4.1898, -4.2996, -3.1767, -0.6605, 2.3994, 6.0000, 5.5168, 0.7203, -2.5221, -4.2564, -3.7992, -0.5652, 3.4539, 2.2205};
+    -3.2676, -2.9486, -2.9094, -3.4651, -3.6505, -3.1399, -3.4082, -2.9934, -3.1592, -3.6105, -3.1973, -2.9545, -3.5320, -2.9542, -3.0300, -3.6760, -3.0402, -3.1751, -3.7165, -3.1127, -3.1352, -3.6631, -2.9537, -3.0082, -3.0054, -3.5728, -3.4804, -3.3477, -2.7270, -2.7848, -3.3658, -2.9002, -3.5486, -3.4206, -3.5482, -3.1987, -2.5890, -2.2103, -2.4779, -3.2544, -3.1324, -3.0704, -2.7585, -3.0916, -2.5747, -1.9317, -2.1308, -2.9380, -2.7693, -3.1458, -2.8071, -2.8424, -3.8895, -3.3602, -3.5403, -4.3882, -5.1479, -5.5773, -5.2016, -6.6437, -6.6861, -5.8973, -2.1823, -2.5039, 0.0000, -0.4832, -1.2367, -0.8015, -1.2209, -2.0489, -1.5533, 2.0299, 7.3105};
 
 // Smooth per-key voicing gain across the 73-key compass (E1..E7).
 // Interpolates the calibrated control points; key 0 is MIDI 28.
@@ -33,8 +33,8 @@ inline constexpr double kMarkIVoiceResidualDb[kMarkIVoiceResidualCount] = {
 
 // Measured soft-velocity treble compensation. Fades to zero as the
 // effective strike velocity reaches the pivot.
-inline constexpr double kMarkIVelocityTrimLiftDb = 7.8729;
-inline constexpr double kMarkIVelocityTrimRegisterStart = 0.5774;
+inline constexpr double kMarkIVelocityTrimLiftDb = 5.5014;
+inline constexpr double kMarkIVelocityTrimRegisterStart = 0.5725;
 inline constexpr double kMarkIVelocityTrimVelocityPivot = 1.0000;
 inline constexpr double kMarkIVelocityTrimVelocityPower = 0.5000;
 

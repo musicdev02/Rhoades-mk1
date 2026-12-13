@@ -61,6 +61,9 @@ already even. The velocity-dependent campaign below addresses that case.
 
 ## Velocity-dependent voicing campaign
 
+> This was the first trim pass. It was later recalibrated after the
+> mechanical-path change below; the latest parameters are in that section.
+
 The soft-velocity top octave stayed 8–15 dB low after the static calibration. A
 third deterministic 2000-iteration campaign fit a bounded register tilt that
 fades out as strike velocity rises:
@@ -94,30 +97,50 @@ keys whose base level is flat between steps. The audit therefore allows at
 most 2 dB of local inversion while requiring at least 8 dB of overall
 soft-to-hard dynamics. Further work needs a model-level fix, not more trim.
 
-## Model-level next target
+## Mechanical-path register scaling (implemented)
 
-A probe of the brightness proxy at the worst top-octave keys shows that the
-keybed thump mode, not the pickup gain, dominates the remaining dips. Holding
-the note and velocity fixed and varying only the `Mechanical` (thump) control:
+The brightness probe showed that the keybed thump mode, not pickup gain,
+dominated the remaining dips. The mechanical mode's pickup weight is now
+scaled by `(1 − 0.8·reg)` instead of a register-independent 0.22. This is a
+synthetic voicing assumption motivated by a lighter treble hammer coupling less
+keybed noise into the pickup; no measured coupling data exists.
 
-| Key / velocity | thump 0.00 | thump 0.35 (default) | thump 1.00 |
-|---|---|---|---|
-| 96 / 0.50 | 0.091 | 0.043 | 0.029 |
-| 96 / 0.75 | 0.216 | 0.125 | 0.066 |
-| 99 / 0.50 | 0.214 | 0.104 | 0.056 |
-| 99 / 0.75 | 0.121 | 0.054 | 0.036 |
-| 100 / 0.50 | 0.166 | 0.073 | 0.042 |
-| 100 / 0.75 | 0.050 | 0.029 | 0.029 |
+The change alters level and timbre, so two further 2000-iteration measured
+campaigns were run on the new engine:
 
-The thump is a mechanical mode summed into the magnetic pickup path with a
-register-independent weight. A real treble hammer is lighter and couples far
-less keybed noise into the pickup. The next model-level change should therefore
-separate or register-scale the mechanical path and restore tine excitation at
-the nulled velocities; another output trim would only mask it. Key 100 at
-velocity 0.75 stays dark even with the thump removed, so a tine-mode
-cancellation also remains to be explained.
+| Campaign | Initial score | Final score |
+|---|---|---|
+| residual re-fit | 6.794 | 0.738 |
+| velocity trim re-fit | 28.792 | 24.806 |
 
-Reproduce with:
+The final velocity trim is lift 5.5014 dB, register start 0.5725, pivot 1.0,
+power 0.5.
+
+Brightness proxy at the default `Mechanical` setting, before → after:
+
+| Key / velocity | Before | After |
+|---|---|---|
+| 96 / 0.50 | 0.043 | 0.125 |
+| 96 / 0.75 | 0.125 | 0.242 |
+| 99 / 0.50 | 0.104 | 0.270 |
+| 99 / 0.75 | 0.054 | 0.184 |
+| 100 / 0.50 | 0.073 | 0.244 |
+| 100 / 0.75 | 0.029 | 0.080 |
+
+Static level spread at velocity 100 improved from 9.2 to **4.8 dB** full
+compass and from 3.1 to **1.9 dB** through E6. The soft-velocity E1–E6 spread
+after the final trim is 18.1 dB at velocity 32, better than the original
+22.7 dB but worse than the 15.2 dB of the previous trim-only cycle: reducing
+the thump makes the treble brighter and the static balance better, but the
+soft-velocity level is harder to flatten. Key 100 at velocity 0.75 remains
+darker than its neighbours even after the change (0.080), so a tine-mode
+cancellation still needs explanation.
+
+Evidence: `voice-residual-thump-20261213.json`,
+`velocity-scan-thump-20261213.json`, `velocity-trim-thump-20261213.json` and
+`voice-scan-final-20261213.json`.
+
+Reproduce the probe with:
 
 ```sh
 cmake --build build --target rhodes_mechanical_probe --parallel 2

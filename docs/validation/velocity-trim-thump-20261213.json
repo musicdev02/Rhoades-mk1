@@ -1,0 +1,10125 @@
+{
+ "kind": "mark-i-velocity-trim",
+ "seed": 20261213,
+ "iterations": 2000,
+ "velocities": [
+  32,
+  64,
+  95,
+  127
+ ],
+ "bounds": [
+  [
+   0.0,
+   12.0
+  ],
+  [
+   0.3,
+   0.95
+  ],
+  [
+   0.2,
+   1.0
+  ],
+  [
+   0.5,
+   3.0
+  ]
+ ],
+ "initial_score": 28.792300614,
+ "best_score": 24.806047117,
+ "parameters": {
+  "lift_db": 5.5014,
+  "register_start": 0.5725,
+  "velocity_pivot": 1.0,
+  "velocity_power": 0.5
+ },
+ "history": [
+  {
+   "iteration": 1,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 2,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 3,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 4,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 5,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 6,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 7,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 8,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 9,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 10,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 11,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 12,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 13,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 14,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 15,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 16,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 17,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 18,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 19,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 20,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 21,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 22,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 23,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 24,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 25,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 26,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 27,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 28,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 29,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 30,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 31,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 32,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 33,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 34,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 35,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 36,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 37,
+   "score": 28.069546739,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 38,
+   "score": 28.101472102,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 39,
+   "score": 28.101472102,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 40,
+   "score": 28.107852528,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 41,
+   "score": 28.102417151,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 42,
+   "score": 28.08898225,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 43,
+   "score": 28.079344142,
+   "best_score": 28.069546739
+  },
+  {
+   "iteration": 44,
+   "score": 28.059275536,
+   "best_score": 28.059275536
+  },
+  {
+   "iteration": 45,
+   "score": 28.058216702,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 46,
+   "score": 28.271470981,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 47,
+   "score": 28.344623729,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 48,
+   "score": 28.310066493,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 49,
+   "score": 28.310066493,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 50,
+   "score": 28.310066493,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 51,
+   "score": 28.344194255,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 52,
+   "score": 28.373943546,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 53,
+   "score": 28.334047385,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 54,
+   "score": 28.396562439,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 55,
+   "score": 28.275804564,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 56,
+   "score": 28.275804564,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 57,
+   "score": 28.302825709,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 58,
+   "score": 28.310519814,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 59,
+   "score": 28.35591732,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 60,
+   "score": 28.310519814,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 61,
+   "score": 28.335627131,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 62,
+   "score": 28.323572771,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 63,
+   "score": 28.216755672,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 64,
+   "score": 29.496571423,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 65,
+   "score": 29.25336763,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 66,
+   "score": 29.25336763,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 67,
+   "score": 29.416504993,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 68,
+   "score": 29.207162742,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 69,
+   "score": 29.168874928,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 70,
+   "score": 29.168874928,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 71,
+   "score": 29.168874928,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 72,
+   "score": 29.20021583,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 73,
+   "score": 29.20021583,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 74,
+   "score": 29.20021583,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 75,
+   "score": 29.20021583,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 76,
+   "score": 28.969156697,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 77,
+   "score": 28.76175625,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 78,
+   "score": 28.757790309,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 79,
+   "score": 28.757790309,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 80,
+   "score": 28.757790309,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 81,
+   "score": 28.557539336,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 82,
+   "score": 28.557539336,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 83,
+   "score": 28.630815883,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 84,
+   "score": 28.630815883,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 85,
+   "score": 28.558961464,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 86,
+   "score": 28.603933588,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 87,
+   "score": 28.603933588,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 88,
+   "score": 28.603933588,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 89,
+   "score": 28.606202074,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 90,
+   "score": 28.717823605,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 91,
+   "score": 28.717823605,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 92,
+   "score": 28.717823605,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 93,
+   "score": 28.076512905,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 94,
+   "score": 28.075873391,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 95,
+   "score": 28.826297143,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 96,
+   "score": 28.826297143,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 97,
+   "score": 28.826297143,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 98,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 99,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 100,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 101,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 102,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 103,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 104,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 105,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 106,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 107,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 108,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 109,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 110,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 111,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 112,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 113,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 114,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 115,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 116,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 117,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 118,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 119,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 120,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 121,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 122,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 123,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 124,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 125,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 126,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 127,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 128,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 129,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 130,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 131,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 132,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 133,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 134,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 135,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 136,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 137,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 138,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 139,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 140,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 141,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 142,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 143,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 144,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 145,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 146,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 147,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 148,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 149,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 150,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 151,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 152,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 153,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 154,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 155,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 156,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 157,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 158,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 159,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 160,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 161,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 162,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 163,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 164,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 165,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 166,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 167,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 168,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 169,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 170,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 171,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 172,
+   "score": 28.073502023,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 173,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 174,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 175,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 176,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 177,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 178,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 179,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 180,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 181,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 182,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 183,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 184,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 185,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 186,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 187,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 188,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 189,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 190,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 191,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 192,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 193,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 194,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 195,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 196,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 197,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 198,
+   "score": 28.069546739,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 199,
+   "score": 28.472589878,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 200,
+   "score": 28.078894666,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 201,
+   "score": 28.078894666,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 202,
+   "score": 28.103098621,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 203,
+   "score": 28.080710463,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 204,
+   "score": 28.079723016,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 205,
+   "score": 28.080473137,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 206,
+   "score": 28.082208767,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 207,
+   "score": 28.204640231,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 208,
+   "score": 28.204640231,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 209,
+   "score": 28.204640231,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 210,
+   "score": 28.204640231,
+   "best_score": 28.058216702
+  },
+  {
+   "iteration": 211,
+   "score": 28.049732055,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 212,
+   "score": 28.204640231,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 213,
+   "score": 28.204640231,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 214,
+   "score": 28.204640231,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 215,
+   "score": 28.120356538,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 216,
+   "score": 28.078833893,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 217,
+   "score": 28.07747116,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 218,
+   "score": 28.076648255,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 219,
+   "score": 28.077098199,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 220,
+   "score": 28.077369512,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 221,
+   "score": 29.36442553,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 222,
+   "score": 29.278217538,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 223,
+   "score": 29.456116894,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 224,
+   "score": 29.476181765,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 225,
+   "score": 29.476181765,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 226,
+   "score": 29.476181765,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 227,
+   "score": 29.476181765,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 228,
+   "score": 28.421337207,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 229,
+   "score": 28.151512101,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 230,
+   "score": 28.151512101,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 231,
+   "score": 28.226362726,
+   "best_score": 28.049732055
+  },
+  {
+   "iteration": 232,
+   "score": 27.91273965,
+   "best_score": 27.91273965
+  },
+  {
+   "iteration": 233,
+   "score": 27.91273965,
+   "best_score": 27.91273965
+  },
+  {
+   "iteration": 234,
+   "score": 27.91273965,
+   "best_score": 27.91273965
+  },
+  {
+   "iteration": 235,
+   "score": 27.760028449,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 236,
+   "score": 28.643233778,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 237,
+   "score": 28.643233778,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 238,
+   "score": 28.643233778,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 239,
+   "score": 28.643233778,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 240,
+   "score": 28.327701949,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 241,
+   "score": 28.080620244,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 242,
+   "score": 28.083426534,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 243,
+   "score": 28.15347587,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 244,
+   "score": 28.070547993,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 245,
+   "score": 28.268011366,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 246,
+   "score": 28.166948495,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 247,
+   "score": 28.155700411,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 248,
+   "score": 28.133044721,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 249,
+   "score": 28.133044721,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 250,
+   "score": 28.133044721,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 251,
+   "score": 28.133044721,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 252,
+   "score": 28.169119351,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 253,
+   "score": 28.445761026,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 254,
+   "score": 28.17865788,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 255,
+   "score": 28.17865788,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 256,
+   "score": 28.17865788,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 257,
+   "score": 28.359583988,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 258,
+   "score": 28.305134866,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 259,
+   "score": 28.188128212,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 260,
+   "score": 28.188128212,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 261,
+   "score": 28.407489859,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 262,
+   "score": 28.407489859,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 263,
+   "score": 28.400737212,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 264,
+   "score": 28.400737212,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 265,
+   "score": 28.399485546,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 266,
+   "score": 28.30456294,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 267,
+   "score": 28.085711454,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 268,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 269,
+   "score": 28.345967378,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 270,
+   "score": 28.263491466,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 271,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 272,
+   "score": 28.068906511,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 273,
+   "score": 28.069467691,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 274,
+   "score": 28.069720452,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 275,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 276,
+   "score": 28.275185822,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 277,
+   "score": 28.244879497,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 278,
+   "score": 28.193310407,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 279,
+   "score": 28.113336032,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 280,
+   "score": 28.073741264,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 281,
+   "score": 28.077504215,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 282,
+   "score": 28.0644732,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 283,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 284,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 285,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 286,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 287,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 288,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 289,
+   "score": 28.072296517,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 290,
+   "score": 28.075501856,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 291,
+   "score": 28.071243973,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 292,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 293,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 294,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 295,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 296,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 297,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 298,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 299,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 300,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 301,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 302,
+   "score": 28.069546739,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 303,
+   "score": 28.083523506,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 304,
+   "score": 28.07383286,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 305,
+   "score": 28.07383286,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 306,
+   "score": 28.073540846,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 307,
+   "score": 28.073460374,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 308,
+   "score": 28.073333432,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 309,
+   "score": 28.073652606,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 310,
+   "score": 28.087761444,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 311,
+   "score": 28.252093141,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 312,
+   "score": 28.252093141,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 313,
+   "score": 28.378152453,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 314,
+   "score": 28.626692725,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 315,
+   "score": 28.378152453,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 316,
+   "score": 28.378152453,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 317,
+   "score": 28.277769,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 318,
+   "score": 28.380162699,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 319,
+   "score": 28.444851226,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 320,
+   "score": 28.695805504,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 321,
+   "score": 28.533169423,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 322,
+   "score": 28.532854473,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 323,
+   "score": 28.563969346,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 324,
+   "score": 28.596385745,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 325,
+   "score": 28.488477439,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 326,
+   "score": 28.455682975,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 327,
+   "score": 28.495704077,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 328,
+   "score": 28.089987565,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 329,
+   "score": 28.122875141,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 330,
+   "score": 28.122875141,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 331,
+   "score": 28.085595357,
+   "best_score": 27.760028449
+  },
+  {
+   "iteration": 332,
+   "score": 26.47494603,
+   "best_score": 26.47494603
+  },
+  {
+   "iteration": 333,
+   "score": 26.830231029,
+   "best_score": 26.47494603
+  },
+  {
+   "iteration": 334,
+   "score": 26.830231029,
+   "best_score": 26.47494603
+  },
+  {
+   "iteration": 335,
+   "score": 26.830231029,
+   "best_score": 26.47494603
+  },
+  {
+   "iteration": 336,
+   "score": 26.830231029,
+   "best_score": 26.47494603
+  },
+  {
+   "iteration": 337,
+   "score": 26.631688304,
+   "best_score": 26.47494603
+  },
+  {
+   "iteration": 338,
+   "score": 26.605379694,
+   "best_score": 26.47494603
+  },
+  {
+   "iteration": 339,
+   "score": 26.605379694,
+   "best_score": 26.47494603
+  },
+  {
+   "iteration": 340,
+   "score": 26.605379694,
+   "best_score": 26.47494603
+  },
+  {
+   "iteration": 341,
+   "score": 26.605379694,
+   "best_score": 26.47494603
+  },
+  {
+   "iteration": 342,
+   "score": 26.520047558,
+   "best_score": 26.47494603
+  },
+  {
+   "iteration": 343,
+   "score": 26.520047558,
+   "best_score": 26.47494603
+  },
+  {
+   "iteration": 344,
+   "score": 26.470528521,
+   "best_score": 26.470528521
+  },
+  {
+   "iteration": 345,
+   "score": 26.470528521,
+   "best_score": 26.470528521
+  },
+  {
+   "iteration": 346,
+   "score": 26.470528521,
+   "best_score": 26.470528521
+  },
+  {
+   "iteration": 347,
+   "score": 26.52857786,
+   "best_score": 26.470528521
+  },
+  {
+   "iteration": 348,
+   "score": 26.52857786,
+   "best_score": 26.470528521
+  },
+  {
+   "iteration": 349,
+   "score": 26.474802688,
+   "best_score": 26.470528521
+  },
+  {
+   "iteration": 350,
+   "score": 26.474802688,
+   "best_score": 26.470528521
+  },
+  {
+   "iteration": 351,
+   "score": 26.52434446,
+   "best_score": 26.470528521
+  },
+  {
+   "iteration": 352,
+   "score": 26.52434446,
+   "best_score": 26.470528521
+  },
+  {
+   "iteration": 353,
+   "score": 26.52434446,
+   "best_score": 26.470528521
+  },
+  {
+   "iteration": 354,
+   "score": 26.52434446,
+   "best_score": 26.470528521
+  },
+  {
+   "iteration": 355,
+   "score": 26.51079477,
+   "best_score": 26.470528521
+  },
+  {
+   "iteration": 356,
+   "score": 26.463607128,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 357,
+   "score": 26.463607128,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 358,
+   "score": 26.465980602,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 359,
+   "score": 26.472858775,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 360,
+   "score": 26.465980602,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 361,
+   "score": 26.465980602,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 362,
+   "score": 26.468712766,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 363,
+   "score": 26.468712766,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 364,
+   "score": 26.548563968,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 365,
+   "score": 26.74380226,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 366,
+   "score": 26.74380226,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 367,
+   "score": 26.716772865,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 368,
+   "score": 26.716772865,
+   "best_score": 26.463607128
+  },
+  {
+   "iteration": 369,
+   "score": 24.826936825,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 370,
+   "score": 24.870447331,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 371,
+   "score": 24.870447331,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 372,
+   "score": 24.858783505,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 373,
+   "score": 24.858783505,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 374,
+   "score": 24.858783505,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 375,
+   "score": 25.784505144,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 376,
+   "score": 24.858783505,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 377,
+   "score": 24.932220145,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 378,
+   "score": 24.932220145,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 379,
+   "score": 24.932220145,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 380,
+   "score": 24.932220145,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 381,
+   "score": 24.957382994,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 382,
+   "score": 25.076484804,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 383,
+   "score": 25.073610991,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 384,
+   "score": 25.073610991,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 385,
+   "score": 24.983661323,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 386,
+   "score": 24.983661323,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 387,
+   "score": 24.983661323,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 388,
+   "score": 25.019060588,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 389,
+   "score": 25.019060588,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 390,
+   "score": 25.019060588,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 391,
+   "score": 25.019060588,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 392,
+   "score": 25.008095,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 393,
+   "score": 25.008095,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 394,
+   "score": 25.008095,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 395,
+   "score": 25.009111731,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 396,
+   "score": 25.123843416,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 397,
+   "score": 25.123843416,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 398,
+   "score": 25.123843416,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 399,
+   "score": 25.123843416,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 400,
+   "score": 25.123843416,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 401,
+   "score": 25.123843416,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 402,
+   "score": 25.123843416,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 403,
+   "score": 25.123843416,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 404,
+   "score": 25.123843416,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 405,
+   "score": 25.123843416,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 406,
+   "score": 25.123843416,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 407,
+   "score": 24.979733668,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 408,
+   "score": 24.956149055,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 409,
+   "score": 24.956149055,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 410,
+   "score": 24.956149055,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 411,
+   "score": 24.956149055,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 412,
+   "score": 24.956149055,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 413,
+   "score": 24.959385433,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 414,
+   "score": 24.959385433,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 415,
+   "score": 24.837831376,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 416,
+   "score": 24.837831376,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 417,
+   "score": 24.837831376,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 418,
+   "score": 24.837831376,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 419,
+   "score": 24.837831376,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 420,
+   "score": 25.166609252,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 421,
+   "score": 25.166609252,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 422,
+   "score": 25.166609252,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 423,
+   "score": 25.174750449,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 424,
+   "score": 24.852246293,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 425,
+   "score": 24.852246293,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 426,
+   "score": 25.169764047,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 427,
+   "score": 25.169764047,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 428,
+   "score": 25.169764047,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 429,
+   "score": 25.169764047,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 430,
+   "score": 25.169764047,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 431,
+   "score": 25.169764047,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 432,
+   "score": 25.16313146,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 433,
+   "score": 25.16313146,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 434,
+   "score": 25.16313146,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 435,
+   "score": 25.174126547,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 436,
+   "score": 25.174126547,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 437,
+   "score": 25.174126547,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 438,
+   "score": 25.174126547,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 439,
+   "score": 25.174126547,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 440,
+   "score": 25.174126547,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 441,
+   "score": 25.174126547,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 442,
+   "score": 25.197580458,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 443,
+   "score": 25.197580458,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 444,
+   "score": 25.230171097,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 445,
+   "score": 25.197855178,
+   "best_score": 24.826936825
+  },
+  {
+   "iteration": 446,
+   "score": 24.814880629,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 447,
+   "score": 24.820494332,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 448,
+   "score": 24.820494332,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 449,
+   "score": 24.820494332,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 450,
+   "score": 24.839100492,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 451,
+   "score": 24.839100492,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 452,
+   "score": 24.839100492,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 453,
+   "score": 25.164598793,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 454,
+   "score": 25.164598793,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 455,
+   "score": 25.164598793,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 456,
+   "score": 25.264662968,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 457,
+   "score": 25.30893011,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 458,
+   "score": 25.30893011,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 459,
+   "score": 25.010178762,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 460,
+   "score": 24.949066522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 461,
+   "score": 24.949066522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 462,
+   "score": 24.949066522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 463,
+   "score": 24.949066522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 464,
+   "score": 24.949066522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 465,
+   "score": 24.949066522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 466,
+   "score": 24.949066522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 467,
+   "score": 24.949066522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 468,
+   "score": 24.949066522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 469,
+   "score": 24.949066522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 470,
+   "score": 24.949066522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 471,
+   "score": 24.94315938,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 472,
+   "score": 24.94315938,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 473,
+   "score": 24.952952822,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 474,
+   "score": 24.952952822,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 475,
+   "score": 24.952952822,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 476,
+   "score": 24.952952822,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 477,
+   "score": 26.25979172,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 478,
+   "score": 26.255199319,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 479,
+   "score": 26.254432897,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 480,
+   "score": 26.254432897,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 481,
+   "score": 26.366420161,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 482,
+   "score": 26.366420161,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 483,
+   "score": 26.366420161,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 484,
+   "score": 26.594976455,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 485,
+   "score": 25.914452438,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 486,
+   "score": 26.016069674,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 487,
+   "score": 26.612552341,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 488,
+   "score": 26.781162679,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 489,
+   "score": 26.781162679,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 490,
+   "score": 27.366826322,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 491,
+   "score": 27.463424655,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 492,
+   "score": 27.463424655,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 493,
+   "score": 27.554204819,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 494,
+   "score": 27.335525415,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 495,
+   "score": 27.335525415,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 496,
+   "score": 27.361704676,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 497,
+   "score": 26.407227658,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 498,
+   "score": 26.407227658,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 499,
+   "score": 26.086171675,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 500,
+   "score": 26.461388834,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 501,
+   "score": 26.461388834,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 502,
+   "score": 26.461388834,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 503,
+   "score": 26.411857424,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 504,
+   "score": 26.336411752,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 505,
+   "score": 26.336411752,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 506,
+   "score": 26.336411752,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 507,
+   "score": 26.531605598,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 508,
+   "score": 26.328143394,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 509,
+   "score": 26.103849324,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 510,
+   "score": 26.103849324,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 511,
+   "score": 26.09289754,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 512,
+   "score": 26.09289754,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 513,
+   "score": 26.099383657,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 514,
+   "score": 26.09289754,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 515,
+   "score": 25.96590143,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 516,
+   "score": 26.727345447,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 517,
+   "score": 26.727345447,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 518,
+   "score": 26.905515694,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 519,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 520,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 521,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 522,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 523,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 524,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 525,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 526,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 527,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 528,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 529,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 530,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 531,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 532,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 533,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 534,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 535,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 536,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 537,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 538,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 539,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 540,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 541,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 542,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 543,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 544,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 545,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 546,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 547,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 548,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 549,
+   "score": 28.189841112,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 550,
+   "score": 28.08702471,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 551,
+   "score": 28.08702471,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 552,
+   "score": 28.070495822,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 553,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 554,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 555,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 556,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 557,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 558,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 559,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 560,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 561,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 562,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 563,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 564,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 565,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 566,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 567,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 568,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 569,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 570,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 571,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 572,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 573,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 574,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 575,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 576,
+   "score": 28.205786433,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 577,
+   "score": 28.253851601,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 578,
+   "score": 28.191003523,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 579,
+   "score": 28.213267092,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 580,
+   "score": 28.183977783,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 581,
+   "score": 28.193378682,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 582,
+   "score": 27.842727535,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 583,
+   "score": 27.59804275,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 584,
+   "score": 28.054562885,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 585,
+   "score": 28.25670493,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 586,
+   "score": 28.278290296,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 587,
+   "score": 28.174268821,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 588,
+   "score": 27.830317099,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 589,
+   "score": 27.540499635,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 590,
+   "score": 27.540499635,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 591,
+   "score": 27.484777504,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 592,
+   "score": 27.624219746,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 593,
+   "score": 27.624219746,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 594,
+   "score": 27.624219746,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 595,
+   "score": 27.080949528,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 596,
+   "score": 27.080949528,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 597,
+   "score": 27.629971115,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 598,
+   "score": 26.956094124,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 599,
+   "score": 26.774607786,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 600,
+   "score": 26.755647459,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 601,
+   "score": 26.755647459,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 602,
+   "score": 26.769340935,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 603,
+   "score": 26.769340935,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 604,
+   "score": 26.630834624,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 605,
+   "score": 26.630834624,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 606,
+   "score": 26.630834624,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 607,
+   "score": 26.582825632,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 608,
+   "score": 26.582825632,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 609,
+   "score": 26.708073073,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 610,
+   "score": 26.708073073,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 611,
+   "score": 26.708073073,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 612,
+   "score": 26.708073073,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 613,
+   "score": 26.687571426,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 614,
+   "score": 26.899692455,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 615,
+   "score": 27.032939081,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 616,
+   "score": 27.032939081,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 617,
+   "score": 27.032939081,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 618,
+   "score": 27.032939081,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 619,
+   "score": 27.032939081,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 620,
+   "score": 27.120920238,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 621,
+   "score": 27.120920238,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 622,
+   "score": 27.247844522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 623,
+   "score": 27.247844522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 624,
+   "score": 27.247844522,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 625,
+   "score": 27.249036119,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 626,
+   "score": 27.249036119,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 627,
+   "score": 27.29626912,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 628,
+   "score": 27.29626912,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 629,
+   "score": 27.29626912,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 630,
+   "score": 27.249036119,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 631,
+   "score": 27.249036119,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 632,
+   "score": 27.249036119,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 633,
+   "score": 27.249036119,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 634,
+   "score": 27.410392368,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 635,
+   "score": 27.3984904,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 636,
+   "score": 27.570742158,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 637,
+   "score": 27.756088528,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 638,
+   "score": 27.621105226,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 639,
+   "score": 27.621105226,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 640,
+   "score": 27.621105226,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 641,
+   "score": 27.621105226,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 642,
+   "score": 27.645975353,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 643,
+   "score": 27.621105226,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 644,
+   "score": 27.621105226,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 645,
+   "score": 27.847757144,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 646,
+   "score": 27.743974586,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 647,
+   "score": 27.60211899,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 648,
+   "score": 27.60211899,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 649,
+   "score": 27.552007238,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 650,
+   "score": 27.401686543,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 651,
+   "score": 27.401686543,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 652,
+   "score": 27.401686543,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 653,
+   "score": 27.507799481,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 654,
+   "score": 27.426858494,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 655,
+   "score": 27.363438406,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 656,
+   "score": 27.363438406,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 657,
+   "score": 27.213451781,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 658,
+   "score": 27.213451781,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 659,
+   "score": 27.213451781,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 660,
+   "score": 27.213451781,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 661,
+   "score": 27.213451781,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 662,
+   "score": 27.738081461,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 663,
+   "score": 27.721271199,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 664,
+   "score": 27.771318145,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 665,
+   "score": 27.901697161,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 666,
+   "score": 28.071628123,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 667,
+   "score": 28.038328009,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 668,
+   "score": 28.038328009,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 669,
+   "score": 28.038328009,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 670,
+   "score": 28.026199616,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 671,
+   "score": 28.025857023,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 672,
+   "score": 28.096659314,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 673,
+   "score": 28.096553606,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 674,
+   "score": 28.09907661,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 675,
+   "score": 28.100446531,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 676,
+   "score": 28.149201633,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 677,
+   "score": 28.149201633,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 678,
+   "score": 28.149201633,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 679,
+   "score": 27.80386188,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 680,
+   "score": 27.80386188,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 681,
+   "score": 27.93357156,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 682,
+   "score": 27.93357156,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 683,
+   "score": 28.080588966,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 684,
+   "score": 28.094096914,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 685,
+   "score": 28.073312247,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 686,
+   "score": 28.070988618,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 687,
+   "score": 28.069645086,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 688,
+   "score": 28.069553964,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 689,
+   "score": 28.069559264,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 690,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 691,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 692,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 693,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 694,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 695,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 696,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 697,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 698,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 699,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 700,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 701,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 702,
+   "score": 28.069553287,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 703,
+   "score": 28.069549052,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 704,
+   "score": 28.069548653,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 705,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 706,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 707,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 708,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 709,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 710,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 711,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 712,
+   "score": 28.069570043,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 713,
+   "score": 28.069578475,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 714,
+   "score": 28.069587863,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 715,
+   "score": 28.069546797,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 716,
+   "score": 28.069546825,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 717,
+   "score": 28.069547072,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 718,
+   "score": 28.069548354,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 719,
+   "score": 28.06954925,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 720,
+   "score": 28.069551253,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 721,
+   "score": 28.069547065,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 722,
+   "score": 28.069547124,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 723,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 724,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 725,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 726,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 727,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 728,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 729,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 730,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 731,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 732,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 733,
+   "score": 28.069521524,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 734,
+   "score": 28.069501136,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 735,
+   "score": 28.069925578,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 736,
+   "score": 28.069993307,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 737,
+   "score": 28.069711785,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 738,
+   "score": 28.069703004,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 739,
+   "score": 28.071295262,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 740,
+   "score": 28.071501074,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 741,
+   "score": 28.076158952,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 742,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 743,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 744,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 745,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 746,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 747,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 748,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 749,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 750,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 751,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 752,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 753,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 754,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 755,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 756,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 757,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 758,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 759,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 760,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 761,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 762,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 763,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 764,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 765,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 766,
+   "score": 28.068501019,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 767,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 768,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 769,
+   "score": 28.076146326,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 770,
+   "score": 28.078737013,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 771,
+   "score": 28.074597769,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 772,
+   "score": 28.056700125,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 773,
+   "score": 28.04916711,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 774,
+   "score": 28.049243765,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 775,
+   "score": 28.05197694,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 776,
+   "score": 28.051621335,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 777,
+   "score": 28.038200324,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 778,
+   "score": 28.028629292,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 779,
+   "score": 27.806792768,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 780,
+   "score": 27.806792768,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 781,
+   "score": 27.806792768,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 782,
+   "score": 27.809123061,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 783,
+   "score": 27.844834719,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 784,
+   "score": 27.671144745,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 785,
+   "score": 27.671144745,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 786,
+   "score": 27.671144745,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 787,
+   "score": 27.671144745,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 788,
+   "score": 27.47516449,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 789,
+   "score": 27.47516449,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 790,
+   "score": 27.602889281,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 791,
+   "score": 27.726523186,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 792,
+   "score": 27.726523186,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 793,
+   "score": 27.949548042,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 794,
+   "score": 27.886101851,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 795,
+   "score": 27.689126995,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 796,
+   "score": 27.689126995,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 797,
+   "score": 27.689126995,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 798,
+   "score": 27.678291971,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 799,
+   "score": 27.835866103,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 800,
+   "score": 27.835866103,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 801,
+   "score": 27.929278612,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 802,
+   "score": 27.967404941,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 803,
+   "score": 27.967404941,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 804,
+   "score": 27.897805483,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 805,
+   "score": 27.897805483,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 806,
+   "score": 27.897805483,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 807,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 808,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 809,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 810,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 811,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 812,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 813,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 814,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 815,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 816,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 817,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 818,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 819,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 820,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 821,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 822,
+   "score": 28.054330965,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 823,
+   "score": 28.121526189,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 824,
+   "score": 28.076129774,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 825,
+   "score": 28.061394839,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 826,
+   "score": 28.104067987,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 827,
+   "score": 28.096108254,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 828,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 829,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 830,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 831,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 832,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 833,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 834,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 835,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 836,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 837,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 838,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 839,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 840,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 841,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 842,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 843,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 844,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 845,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 846,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 847,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 848,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 849,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 850,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 851,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 852,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 853,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 854,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 855,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 856,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 857,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 858,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 859,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 860,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 861,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 862,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 863,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 864,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 865,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 866,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 867,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 868,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 869,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 870,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 871,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 872,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 873,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 874,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 875,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 876,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 877,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 878,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 879,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 880,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 881,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 882,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 883,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 884,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 885,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 886,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 887,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 888,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 889,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 890,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 891,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 892,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 893,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 894,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 895,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 896,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 897,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 898,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 899,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 900,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 901,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 902,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 903,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 904,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 905,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 906,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 907,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 908,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 909,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 910,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 911,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 912,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 913,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 914,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 915,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 916,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 917,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 918,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 919,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 920,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 921,
+   "score": 28.216816585,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 922,
+   "score": 28.234583896,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 923,
+   "score": 28.458309117,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 924,
+   "score": 28.458309117,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 925,
+   "score": 28.915253732,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 926,
+   "score": 28.282737333,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 927,
+   "score": 28.581586533,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 928,
+   "score": 28.498694147,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 929,
+   "score": 28.498694147,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 930,
+   "score": 28.588773996,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 931,
+   "score": 28.665110614,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 932,
+   "score": 28.646502363,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 933,
+   "score": 28.687000853,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 934,
+   "score": 28.662100948,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 935,
+   "score": 28.620592092,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 936,
+   "score": 28.620592092,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 937,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 938,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 939,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 940,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 941,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 942,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 943,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 944,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 945,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 946,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 947,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 948,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 949,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 950,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 951,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 952,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 953,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 954,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 955,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 956,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 957,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 958,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 959,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 960,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 961,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 962,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 963,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 964,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 965,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 966,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 967,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 968,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 969,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 970,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 971,
+   "score": 28.059314344,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 972,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 973,
+   "score": 28.049227553,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 974,
+   "score": 28.049424175,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 975,
+   "score": 28.145746703,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 976,
+   "score": 28.112488408,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 977,
+   "score": 28.112488408,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 978,
+   "score": 28.053412938,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 979,
+   "score": 28.071779895,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 980,
+   "score": 28.071779895,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 981,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 982,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 983,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 984,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 985,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 986,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 987,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 988,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 989,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 990,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 991,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 992,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 993,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 994,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 995,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 996,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 997,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 998,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 999,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1000,
+   "score": 28.168802071,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1001,
+   "score": 28.168802071,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1002,
+   "score": 28.08108416,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1003,
+   "score": 28.08108416,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1004,
+   "score": 28.081661444,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1005,
+   "score": 28.075736672,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1006,
+   "score": 28.067378488,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1007,
+   "score": 28.075736672,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1008,
+   "score": 28.075069703,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1009,
+   "score": 28.072715729,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1010,
+   "score": 28.133203137,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1011,
+   "score": 28.065776927,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1012,
+   "score": 28.064152886,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1013,
+   "score": 28.058723274,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1014,
+   "score": 28.080318432,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1015,
+   "score": 28.060978881,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1016,
+   "score": 28.060978881,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1017,
+   "score": 28.05785077,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1018,
+   "score": 28.080000406,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1019,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1020,
+   "score": 28.062420371,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1021,
+   "score": 28.070008513,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1022,
+   "score": 28.070008513,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1023,
+   "score": 28.070008513,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1024,
+   "score": 28.074284172,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1025,
+   "score": 28.074284172,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1026,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1027,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1028,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1029,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1030,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1031,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1032,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1033,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1034,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1035,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1036,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1037,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1038,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1039,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1040,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1041,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1042,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1043,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1044,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1045,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1046,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1047,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1048,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1049,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1050,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1051,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1052,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1053,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1054,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1055,
+   "score": 28.079124121,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1056,
+   "score": 28.079992133,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1057,
+   "score": 28.080296708,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1058,
+   "score": 28.082188364,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1059,
+   "score": 28.145551746,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1060,
+   "score": 28.214705301,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1061,
+   "score": 28.253320949,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1062,
+   "score": 28.253320949,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1063,
+   "score": 28.264373308,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1064,
+   "score": 28.320552081,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1065,
+   "score": 28.288028934,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1066,
+   "score": 28.289143781,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1067,
+   "score": 28.289143781,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1068,
+   "score": 28.275888083,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1069,
+   "score": 28.340273386,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1070,
+   "score": 28.340273386,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1071,
+   "score": 28.142470202,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1072,
+   "score": 28.140657202,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1073,
+   "score": 28.142735264,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1074,
+   "score": 28.131777469,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1075,
+   "score": 28.165490497,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1076,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1077,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1078,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1079,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1080,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1081,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1082,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1083,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1084,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1085,
+   "score": 28.065965831,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1086,
+   "score": 28.047573411,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1087,
+   "score": 28.08076373,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1088,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1089,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1090,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1091,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1092,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1093,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1094,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1095,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1096,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1097,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1098,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1099,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1100,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1101,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1102,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1103,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1104,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1105,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1106,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1107,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1108,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1109,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1110,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1111,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1112,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1113,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1114,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1115,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1116,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1117,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1118,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1119,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1120,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1121,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1122,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1123,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1124,
+   "score": 28.065659859,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1125,
+   "score": 28.071305091,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1126,
+   "score": 28.091397239,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1127,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1128,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1129,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1130,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1131,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1132,
+   "score": 28.07317362,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1133,
+   "score": 28.105018107,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1134,
+   "score": 28.251004094,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1135,
+   "score": 28.271025424,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1136,
+   "score": 28.196444428,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1137,
+   "score": 28.165715461,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1138,
+   "score": 28.184424804,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1139,
+   "score": 28.184424804,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1140,
+   "score": 28.192187041,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1141,
+   "score": 28.144263541,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1142,
+   "score": 28.137300416,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1143,
+   "score": 28.128474678,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1144,
+   "score": 28.134947336,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1145,
+   "score": 28.15010437,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1146,
+   "score": 28.15010437,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1147,
+   "score": 28.15010437,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1148,
+   "score": 28.15010437,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1149,
+   "score": 28.071463601,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1150,
+   "score": 28.069829547,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1151,
+   "score": 28.069829547,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1152,
+   "score": 28.069829547,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1153,
+   "score": 28.250393297,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1154,
+   "score": 28.250393297,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1155,
+   "score": 28.237724809,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1156,
+   "score": 28.080677392,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1157,
+   "score": 28.080740865,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1158,
+   "score": 28.051852488,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1159,
+   "score": 28.051852488,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1160,
+   "score": 28.055313376,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1161,
+   "score": 28.054842816,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1162,
+   "score": 28.0586906,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1163,
+   "score": 28.094814655,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1164,
+   "score": 28.022642333,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1165,
+   "score": 28.042686633,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1166,
+   "score": 28.042698547,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1167,
+   "score": 27.983869173,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1168,
+   "score": 28.230434449,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1169,
+   "score": 28.219127991,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1170,
+   "score": 28.224087605,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1171,
+   "score": 28.266565656,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1172,
+   "score": 28.214906049,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1173,
+   "score": 28.166171469,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1174,
+   "score": 28.070598137,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1175,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1176,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1177,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1178,
+   "score": 28.077490712,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1179,
+   "score": 28.080459854,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1180,
+   "score": 28.076088566,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1181,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1182,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1183,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1184,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1185,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1186,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1187,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1188,
+   "score": 28.069546739,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1189,
+   "score": 28.109784954,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1190,
+   "score": 28.218171225,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1191,
+   "score": 28.16726668,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1192,
+   "score": 28.16726668,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1193,
+   "score": 28.04350811,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1194,
+   "score": 28.040061969,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1195,
+   "score": 28.018567129,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1196,
+   "score": 28.013735288,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1197,
+   "score": 28.002513365,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1198,
+   "score": 28.002513365,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1199,
+   "score": 28.002513365,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1200,
+   "score": 27.993102219,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1201,
+   "score": 28.137683293,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1202,
+   "score": 28.137683293,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1203,
+   "score": 28.14272772,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1204,
+   "score": 28.17539667,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1205,
+   "score": 27.84285035,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1206,
+   "score": 27.841189786,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1207,
+   "score": 27.841189786,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1208,
+   "score": 27.841189786,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1209,
+   "score": 27.841189786,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1210,
+   "score": 27.880852993,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1211,
+   "score": 27.880852993,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1212,
+   "score": 27.880867266,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1213,
+   "score": 27.996412981,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1214,
+   "score": 28.001541891,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1215,
+   "score": 28.071220899,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1216,
+   "score": 27.953540162,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1217,
+   "score": 27.777767929,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1218,
+   "score": 27.777767929,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1219,
+   "score": 27.504996768,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1220,
+   "score": 27.504996768,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1221,
+   "score": 27.504996768,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1222,
+   "score": 27.379613573,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1223,
+   "score": 27.370311195,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1224,
+   "score": 27.019631428,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1225,
+   "score": 27.021639889,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1226,
+   "score": 26.298835934,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1227,
+   "score": 26.298835934,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1228,
+   "score": 26.298835934,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1229,
+   "score": 26.298835934,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1230,
+   "score": 26.298835934,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1231,
+   "score": 25.97214078,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1232,
+   "score": 25.97214078,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1233,
+   "score": 25.97214078,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1234,
+   "score": 25.97214078,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1235,
+   "score": 25.811753494,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1236,
+   "score": 25.811753494,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1237,
+   "score": 25.920208499,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1238,
+   "score": 25.912930229,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1239,
+   "score": 25.912930229,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1240,
+   "score": 25.875110429,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1241,
+   "score": 25.875110429,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1242,
+   "score": 25.875110429,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1243,
+   "score": 25.875110429,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1244,
+   "score": 25.875110429,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1245,
+   "score": 25.909810992,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1246,
+   "score": 25.909810992,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1247,
+   "score": 26.012996625,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1248,
+   "score": 26.012996625,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1249,
+   "score": 26.012996625,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1250,
+   "score": 26.012996625,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1251,
+   "score": 26.012996625,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1252,
+   "score": 25.915841995,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1253,
+   "score": 25.915841995,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1254,
+   "score": 25.915841995,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1255,
+   "score": 25.915841995,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1256,
+   "score": 25.915841995,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1257,
+   "score": 25.805252265,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1258,
+   "score": 25.805252265,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1259,
+   "score": 25.763111046,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1260,
+   "score": 25.763111046,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1261,
+   "score": 25.763111046,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1262,
+   "score": 25.763111046,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1263,
+   "score": 25.763111046,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1264,
+   "score": 25.763111046,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1265,
+   "score": 25.763111046,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1266,
+   "score": 25.650330206,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1267,
+   "score": 25.672303198,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1268,
+   "score": 25.672303198,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1269,
+   "score": 25.67005796,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1270,
+   "score": 25.67005796,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1271,
+   "score": 25.67005796,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1272,
+   "score": 25.673384848,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1273,
+   "score": 25.673384848,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1274,
+   "score": 25.673384848,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1275,
+   "score": 25.559562937,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1276,
+   "score": 25.559562937,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1277,
+   "score": 25.559562937,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1278,
+   "score": 25.642441436,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1279,
+   "score": 25.642441436,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1280,
+   "score": 25.642441436,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1281,
+   "score": 25.608317825,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1282,
+   "score": 25.608317825,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1283,
+   "score": 25.608317825,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1284,
+   "score": 25.608317825,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1285,
+   "score": 25.608317825,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1286,
+   "score": 25.608317825,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1287,
+   "score": 25.608317825,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1288,
+   "score": 25.559562937,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1289,
+   "score": 25.523087481,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1290,
+   "score": 25.523087481,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1291,
+   "score": 25.523087481,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1292,
+   "score": 25.523087481,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1293,
+   "score": 25.523087481,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1294,
+   "score": 25.523087481,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1295,
+   "score": 25.523087481,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1296,
+   "score": 25.523087481,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1297,
+   "score": 25.422692715,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1298,
+   "score": 25.422692715,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1299,
+   "score": 25.422692715,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1300,
+   "score": 25.422692715,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1301,
+   "score": 25.329774754,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1302,
+   "score": 25.329774754,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1303,
+   "score": 25.329774754,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1304,
+   "score": 25.329774754,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1305,
+   "score": 25.349408229,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1306,
+   "score": 25.355240579,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1307,
+   "score": 25.355240579,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1308,
+   "score": 25.287545518,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1309,
+   "score": 25.287545518,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1310,
+   "score": 25.287545518,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1311,
+   "score": 25.217721165,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1312,
+   "score": 25.217721165,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1313,
+   "score": 25.217721165,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1314,
+   "score": 25.217721165,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1315,
+   "score": 25.217721165,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1316,
+   "score": 25.217721165,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1317,
+   "score": 25.217721165,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1318,
+   "score": 25.160020373,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1319,
+   "score": 25.130152738,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1320,
+   "score": 25.130152738,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1321,
+   "score": 25.130152738,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1322,
+   "score": 25.130152738,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1323,
+   "score": 25.130152738,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1324,
+   "score": 25.130152738,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1325,
+   "score": 25.130152738,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1326,
+   "score": 25.130152738,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1327,
+   "score": 25.130152738,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1328,
+   "score": 25.130152738,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1329,
+   "score": 25.14054638,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1330,
+   "score": 25.14054638,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1331,
+   "score": 25.14054638,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1332,
+   "score": 25.14054638,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1333,
+   "score": 25.130291621,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1334,
+   "score": 25.130291621,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1335,
+   "score": 25.006458488,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1336,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1337,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1338,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1339,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1340,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1341,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1342,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1343,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1344,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1345,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1346,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1347,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1348,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1349,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1350,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1351,
+   "score": 24.988857596,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1352,
+   "score": 24.961294471,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1353,
+   "score": 24.861139518,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1354,
+   "score": 24.861139518,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1355,
+   "score": 24.861139518,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1356,
+   "score": 24.861139518,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1357,
+   "score": 24.861139518,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1358,
+   "score": 24.861139518,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1359,
+   "score": 24.903418398,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1360,
+   "score": 24.903418398,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1361,
+   "score": 24.903418398,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1362,
+   "score": 24.903418398,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1363,
+   "score": 24.908683462,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1364,
+   "score": 24.908683462,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1365,
+   "score": 24.920037448,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1366,
+   "score": 24.980771726,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1367,
+   "score": 24.980771726,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1368,
+   "score": 24.980771726,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1369,
+   "score": 24.980771726,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1370,
+   "score": 24.980771726,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1371,
+   "score": 24.980771726,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1372,
+   "score": 24.980771726,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1373,
+   "score": 25.015061419,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1374,
+   "score": 25.004120256,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1375,
+   "score": 25.004120256,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1376,
+   "score": 25.004120256,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1377,
+   "score": 24.996477879,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1378,
+   "score": 24.996477879,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1379,
+   "score": 24.996477879,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1380,
+   "score": 25.012629668,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1381,
+   "score": 25.012629668,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1382,
+   "score": 25.012629668,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1383,
+   "score": 25.014537834,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1384,
+   "score": 25.014537834,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1385,
+   "score": 25.014537834,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1386,
+   "score": 25.075764729,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1387,
+   "score": 25.075764729,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1388,
+   "score": 25.075764729,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1389,
+   "score": 25.059526971,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1390,
+   "score": 25.059526971,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1391,
+   "score": 25.059526971,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1392,
+   "score": 25.059526971,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1393,
+   "score": 24.969767866,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1394,
+   "score": 24.969767866,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1395,
+   "score": 25.016150043,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1396,
+   "score": 25.016150043,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1397,
+   "score": 25.016150043,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1398,
+   "score": 25.016150043,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1399,
+   "score": 25.016150043,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1400,
+   "score": 24.983934146,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1401,
+   "score": 24.983934146,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1402,
+   "score": 24.983934146,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1403,
+   "score": 24.980107115,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1404,
+   "score": 24.898234483,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1405,
+   "score": 24.884118978,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1406,
+   "score": 24.884118978,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1407,
+   "score": 24.884118978,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1408,
+   "score": 24.884118978,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1409,
+   "score": 24.884118978,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1410,
+   "score": 24.891806703,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1411,
+   "score": 24.887063811,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1412,
+   "score": 24.887063811,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1413,
+   "score": 24.887063811,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1414,
+   "score": 24.887063811,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1415,
+   "score": 24.887063811,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1416,
+   "score": 24.887063811,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1417,
+   "score": 24.896382353,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1418,
+   "score": 24.896382353,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1419,
+   "score": 24.867389956,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1420,
+   "score": 24.867389956,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1421,
+   "score": 24.870012505,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1422,
+   "score": 24.870012505,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1423,
+   "score": 24.860528904,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1424,
+   "score": 24.860528904,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1425,
+   "score": 24.860528904,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1426,
+   "score": 24.860528904,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1427,
+   "score": 24.863360063,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1428,
+   "score": 24.852638661,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1429,
+   "score": 24.852638661,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1430,
+   "score": 24.852638661,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1431,
+   "score": 24.852638661,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1432,
+   "score": 24.852638661,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1433,
+   "score": 24.852638661,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1434,
+   "score": 24.852638661,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1435,
+   "score": 24.852638661,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1436,
+   "score": 24.852638661,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1437,
+   "score": 24.852638661,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1438,
+   "score": 24.852638661,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1439,
+   "score": 24.874365756,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1440,
+   "score": 24.874365756,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1441,
+   "score": 24.874365756,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1442,
+   "score": 24.874365756,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1443,
+   "score": 24.874365756,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1444,
+   "score": 24.874365756,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1445,
+   "score": 24.830836464,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1446,
+   "score": 24.830836464,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1447,
+   "score": 24.865731999,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1448,
+   "score": 24.865731999,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1449,
+   "score": 24.870058667,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1450,
+   "score": 24.870058667,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1451,
+   "score": 24.861434493,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1452,
+   "score": 24.863564325,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1453,
+   "score": 24.863160728,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1454,
+   "score": 24.863160728,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1455,
+   "score": 24.870127865,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1456,
+   "score": 24.870127865,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1457,
+   "score": 24.870127865,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1458,
+   "score": 24.870127865,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1459,
+   "score": 24.870127865,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1460,
+   "score": 24.870127865,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1461,
+   "score": 24.870127865,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1462,
+   "score": 24.870127865,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1463,
+   "score": 24.870127865,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1464,
+   "score": 24.842337334,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1465,
+   "score": 24.842337334,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1466,
+   "score": 24.842337334,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1467,
+   "score": 24.842337334,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1468,
+   "score": 24.842337334,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1469,
+   "score": 24.831249927,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1470,
+   "score": 24.831249927,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1471,
+   "score": 24.831249927,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1472,
+   "score": 24.831249927,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1473,
+   "score": 24.823005523,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1474,
+   "score": 24.823005523,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1475,
+   "score": 24.823005523,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1476,
+   "score": 24.823005523,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1477,
+   "score": 24.823005523,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1478,
+   "score": 24.850873585,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1479,
+   "score": 24.840821125,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1480,
+   "score": 24.840821125,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1481,
+   "score": 24.840821125,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1482,
+   "score": 24.840821125,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1483,
+   "score": 24.840821125,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1484,
+   "score": 24.840821125,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1485,
+   "score": 24.826985957,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1486,
+   "score": 24.832268297,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1487,
+   "score": 24.832268297,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1488,
+   "score": 24.832268297,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1489,
+   "score": 24.832268297,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1490,
+   "score": 24.832268297,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1491,
+   "score": 24.835890884,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1492,
+   "score": 24.846410358,
+   "best_score": 24.814880629
+  },
+  {
+   "iteration": 1493,
+   "score": 24.814285991,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1494,
+   "score": 24.814285991,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1495,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1496,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1497,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1498,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1499,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1500,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1501,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1502,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1503,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1504,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1505,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1506,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1507,
+   "score": 24.880337958,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1508,
+   "score": 24.878778684,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1509,
+   "score": 24.878778684,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1510,
+   "score": 24.878778684,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1511,
+   "score": 24.878702845,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1512,
+   "score": 24.878702845,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1513,
+   "score": 24.878702845,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1514,
+   "score": 24.878702845,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1515,
+   "score": 24.878702845,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1516,
+   "score": 24.816317706,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1517,
+   "score": 24.816317706,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1518,
+   "score": 24.816317706,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1519,
+   "score": 24.816229005,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1520,
+   "score": 24.816444445,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1521,
+   "score": 24.816444445,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1522,
+   "score": 24.816105239,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1523,
+   "score": 24.816105239,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1524,
+   "score": 24.816364332,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1525,
+   "score": 24.816364332,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1526,
+   "score": 24.816364332,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1527,
+   "score": 24.816364332,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1528,
+   "score": 24.816364332,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1529,
+   "score": 24.825523277,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1530,
+   "score": 24.825180865,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1531,
+   "score": 24.816939817,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1532,
+   "score": 24.816901889,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1533,
+   "score": 24.816901889,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1534,
+   "score": 24.816901889,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1535,
+   "score": 24.816901889,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1536,
+   "score": 24.816901889,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1537,
+   "score": 24.816901889,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1538,
+   "score": 24.817685426,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1539,
+   "score": 24.817685426,
+   "best_score": 24.814285991
+  },
+  {
+   "iteration": 1540,
+   "score": 24.808798651,
+   "best_score": 24.808798651
+  },
+  {
+   "iteration": 1541,
+   "score": 24.808798651,
+   "best_score": 24.808798651
+  },
+  {
+   "iteration": 1542,
+   "score": 24.808798651,
+   "best_score": 24.808798651
+  },
+  {
+   "iteration": 1543,
+   "score": 24.808798651,
+   "best_score": 24.808798651
+  },
+  {
+   "iteration": 1544,
+   "score": 24.808798651,
+   "best_score": 24.808798651
+  },
+  {
+   "iteration": 1545,
+   "score": 24.808798651,
+   "best_score": 24.808798651
+  },
+  {
+   "iteration": 1546,
+   "score": 24.808798651,
+   "best_score": 24.808798651
+  },
+  {
+   "iteration": 1547,
+   "score": 24.808798651,
+   "best_score": 24.808798651
+  },
+  {
+   "iteration": 1548,
+   "score": 24.808798651,
+   "best_score": 24.808798651
+  },
+  {
+   "iteration": 1549,
+   "score": 24.808798651,
+   "best_score": 24.808798651
+  },
+  {
+   "iteration": 1550,
+   "score": 24.808798651,
+   "best_score": 24.808798651
+  },
+  {
+   "iteration": 1551,
+   "score": 24.808545572,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1552,
+   "score": 24.813847535,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1553,
+   "score": 24.813847535,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1554,
+   "score": 24.813847535,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1555,
+   "score": 24.814389738,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1556,
+   "score": 24.814389738,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1557,
+   "score": 24.814389738,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1558,
+   "score": 24.81546721,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1559,
+   "score": 24.81546721,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1560,
+   "score": 24.81546721,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1561,
+   "score": 24.81546721,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1562,
+   "score": 24.81546721,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1563,
+   "score": 24.81546721,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1564,
+   "score": 24.81546721,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1565,
+   "score": 24.81546721,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1566,
+   "score": 24.81546721,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1567,
+   "score": 24.81546721,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1568,
+   "score": 24.81546721,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1569,
+   "score": 24.815231957,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1570,
+   "score": 24.815231957,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1571,
+   "score": 24.815231957,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1572,
+   "score": 24.815231957,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1573,
+   "score": 24.815231957,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1574,
+   "score": 24.818054565,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1575,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1576,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1577,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1578,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1579,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1580,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1581,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1582,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1583,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1584,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1585,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1586,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1587,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1588,
+   "score": 24.82194357,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1589,
+   "score": 24.825648938,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1590,
+   "score": 24.821541278,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1591,
+   "score": 24.821541278,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1592,
+   "score": 24.81371272,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1593,
+   "score": 24.81371272,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1594,
+   "score": 24.81371272,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1595,
+   "score": 24.813175788,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1596,
+   "score": 24.813175788,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1597,
+   "score": 24.816521322,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1598,
+   "score": 24.816521322,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1599,
+   "score": 24.816521322,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1600,
+   "score": 24.816521322,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1601,
+   "score": 24.816521322,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1602,
+   "score": 24.816521322,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1603,
+   "score": 24.816521322,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1604,
+   "score": 24.816521322,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1605,
+   "score": 24.816521322,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1606,
+   "score": 24.816521322,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1607,
+   "score": 24.811962075,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1608,
+   "score": 24.825872096,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1609,
+   "score": 24.825872096,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1610,
+   "score": 24.825872096,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1611,
+   "score": 24.833347711,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1612,
+   "score": 24.833347711,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1613,
+   "score": 24.833347711,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1614,
+   "score": 24.819558045,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1615,
+   "score": 24.819558045,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1616,
+   "score": 24.819558045,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1617,
+   "score": 24.819558045,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1618,
+   "score": 24.819558045,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1619,
+   "score": 24.819558045,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1620,
+   "score": 24.819558045,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1621,
+   "score": 24.819971303,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1622,
+   "score": 24.814132533,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1623,
+   "score": 24.814132533,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1624,
+   "score": 24.814132533,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1625,
+   "score": 24.814132533,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1626,
+   "score": 24.814132533,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1627,
+   "score": 24.814132533,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1628,
+   "score": 24.814132533,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1629,
+   "score": 24.814132533,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1630,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1631,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1632,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1633,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1634,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1635,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1636,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1637,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1638,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1639,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1640,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1641,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1642,
+   "score": 24.813852745,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1643,
+   "score": 24.809886817,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1644,
+   "score": 24.809416073,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1645,
+   "score": 24.809416073,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1646,
+   "score": 24.809416073,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1647,
+   "score": 24.809416073,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1648,
+   "score": 24.809416073,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1649,
+   "score": 24.866886422,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1650,
+   "score": 24.883497761,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1651,
+   "score": 24.883497761,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1652,
+   "score": 24.910684594,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1653,
+   "score": 24.910684594,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1654,
+   "score": 24.910684594,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1655,
+   "score": 24.826844817,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1656,
+   "score": 24.826402536,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1657,
+   "score": 24.827977855,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1658,
+   "score": 24.827977855,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1659,
+   "score": 24.827977855,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1660,
+   "score": 24.827977855,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1661,
+   "score": 24.827977855,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1662,
+   "score": 24.827977855,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1663,
+   "score": 24.827977855,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1664,
+   "score": 24.827977855,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1665,
+   "score": 24.827125123,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1666,
+   "score": 24.827125123,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1667,
+   "score": 24.823931166,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1668,
+   "score": 24.823047136,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1669,
+   "score": 24.823047136,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1670,
+   "score": 24.823047136,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1671,
+   "score": 24.823047136,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1672,
+   "score": 24.823000162,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1673,
+   "score": 24.8276165,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1674,
+   "score": 24.820583694,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1675,
+   "score": 24.820583694,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1676,
+   "score": 24.812375546,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1677,
+   "score": 24.812375546,
+   "best_score": 24.808545572
+  },
+  {
+   "iteration": 1678,
+   "score": 24.807724086,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1679,
+   "score": 24.807724086,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1680,
+   "score": 24.808284821,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1681,
+   "score": 24.808284821,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1682,
+   "score": 24.808079498,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1683,
+   "score": 24.809278847,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1684,
+   "score": 24.809278847,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1685,
+   "score": 24.809278847,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1686,
+   "score": 24.809278847,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1687,
+   "score": 24.809278847,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1688,
+   "score": 24.809278847,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1689,
+   "score": 24.809278847,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1690,
+   "score": 24.809278847,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1691,
+   "score": 24.808263852,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1692,
+   "score": 24.808263852,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1693,
+   "score": 24.808263852,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1694,
+   "score": 24.808263852,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1695,
+   "score": 24.808748914,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1696,
+   "score": 24.808626277,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1697,
+   "score": 24.808626277,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1698,
+   "score": 24.808626277,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1699,
+   "score": 24.808626277,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1700,
+   "score": 24.808626277,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1701,
+   "score": 24.808579382,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1702,
+   "score": 24.808579382,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1703,
+   "score": 24.808579382,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1704,
+   "score": 24.808579382,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1705,
+   "score": 24.808769135,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1706,
+   "score": 24.808769135,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1707,
+   "score": 24.808769135,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1708,
+   "score": 24.808769135,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1709,
+   "score": 24.808646261,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1710,
+   "score": 24.808646261,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1711,
+   "score": 24.808646261,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1712,
+   "score": 24.808646261,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1713,
+   "score": 24.808646261,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1714,
+   "score": 24.808646261,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1715,
+   "score": 24.808646261,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1716,
+   "score": 24.808646261,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1717,
+   "score": 24.808646261,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1718,
+   "score": 24.808641625,
+   "best_score": 24.807724086
+  },
+  {
+   "iteration": 1719,
+   "score": 24.80770159,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1720,
+   "score": 24.80770159,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1721,
+   "score": 24.808202437,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1722,
+   "score": 24.80931942,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1723,
+   "score": 24.808037917,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1724,
+   "score": 24.808037917,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1725,
+   "score": 24.808037917,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1726,
+   "score": 24.808037917,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1727,
+   "score": 24.809206999,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1728,
+   "score": 24.809206999,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1729,
+   "score": 24.809206999,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1730,
+   "score": 24.809206999,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1731,
+   "score": 24.808893742,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1732,
+   "score": 24.808893742,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1733,
+   "score": 24.808922405,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1734,
+   "score": 24.808922405,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1735,
+   "score": 24.808922405,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1736,
+   "score": 24.809262075,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1737,
+   "score": 24.809262075,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1738,
+   "score": 24.809262075,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1739,
+   "score": 24.809262075,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1740,
+   "score": 24.809262075,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1741,
+   "score": 24.809262075,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1742,
+   "score": 24.809202059,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1743,
+   "score": 24.809202059,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1744,
+   "score": 24.809202059,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1745,
+   "score": 24.808874338,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1746,
+   "score": 24.809415625,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1747,
+   "score": 24.809415625,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1748,
+   "score": 24.809415625,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1749,
+   "score": 24.809216533,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1750,
+   "score": 24.809216533,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1751,
+   "score": 24.809216533,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1752,
+   "score": 24.809216533,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1753,
+   "score": 24.809216533,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1754,
+   "score": 24.809216533,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1755,
+   "score": 24.809216533,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1756,
+   "score": 24.809216533,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1757,
+   "score": 24.809216533,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1758,
+   "score": 24.809165724,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1759,
+   "score": 24.809165724,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1760,
+   "score": 24.809165724,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1761,
+   "score": 24.809165724,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1762,
+   "score": 24.808878851,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1763,
+   "score": 24.808878851,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1764,
+   "score": 24.808878851,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1765,
+   "score": 24.809917419,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1766,
+   "score": 24.809917419,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1767,
+   "score": 24.809917419,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1768,
+   "score": 24.809917419,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1769,
+   "score": 24.809917419,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1770,
+   "score": 24.809917419,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1771,
+   "score": 24.809917419,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1772,
+   "score": 24.809072868,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1773,
+   "score": 24.809072868,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1774,
+   "score": 24.809072868,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1775,
+   "score": 24.809072868,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1776,
+   "score": 24.809072868,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1777,
+   "score": 24.809072868,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1778,
+   "score": 24.809072868,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1779,
+   "score": 24.811099789,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1780,
+   "score": 24.811099789,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1781,
+   "score": 24.811099789,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1782,
+   "score": 24.811099789,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1783,
+   "score": 24.811099789,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1784,
+   "score": 24.811099789,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1785,
+   "score": 24.808297009,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1786,
+   "score": 24.808297009,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1787,
+   "score": 24.808297009,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1788,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1789,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1790,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1791,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1792,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1793,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1794,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1795,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1796,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1797,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1798,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1799,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1800,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1801,
+   "score": 24.808783904,
+   "best_score": 24.80770159
+  },
+  {
+   "iteration": 1802,
+   "score": 24.807090515,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1803,
+   "score": 24.807090515,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1804,
+   "score": 24.807090515,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1805,
+   "score": 24.807090515,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1806,
+   "score": 24.807090515,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1807,
+   "score": 24.807090515,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1808,
+   "score": 24.807090515,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1809,
+   "score": 24.817662789,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1810,
+   "score": 24.817662789,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1811,
+   "score": 24.817662789,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1812,
+   "score": 24.817575401,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1813,
+   "score": 24.817575401,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1814,
+   "score": 24.817575401,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1815,
+   "score": 24.817575401,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1816,
+   "score": 24.817575401,
+   "best_score": 24.807090515
+  },
+  {
+   "iteration": 1817,
+   "score": 24.806738446,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1818,
+   "score": 24.806738446,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1819,
+   "score": 24.808311037,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1820,
+   "score": 24.808311037,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1821,
+   "score": 24.808311037,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1822,
+   "score": 24.808311037,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1823,
+   "score": 24.808311037,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1824,
+   "score": 24.808311037,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1825,
+   "score": 24.808311037,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1826,
+   "score": 24.808311037,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1827,
+   "score": 24.807904408,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1828,
+   "score": 24.809045205,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1829,
+   "score": 24.811876854,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1830,
+   "score": 24.811876854,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1831,
+   "score": 24.811876854,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1832,
+   "score": 24.811876854,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1833,
+   "score": 24.811876854,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1834,
+   "score": 24.81161576,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1835,
+   "score": 24.810727145,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1836,
+   "score": 24.810625085,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1837,
+   "score": 24.810625085,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1838,
+   "score": 24.810625085,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1839,
+   "score": 24.810625085,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1840,
+   "score": 24.810512707,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1841,
+   "score": 24.810512707,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1842,
+   "score": 24.810512707,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1843,
+   "score": 24.810512707,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1844,
+   "score": 24.8106772,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1845,
+   "score": 24.810591543,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1846,
+   "score": 24.811073168,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1847,
+   "score": 24.810893804,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1848,
+   "score": 24.810893804,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1849,
+   "score": 24.812008619,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1850,
+   "score": 24.812008619,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1851,
+   "score": 24.812008619,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1852,
+   "score": 24.812008619,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1853,
+   "score": 24.811511416,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1854,
+   "score": 24.811511416,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1855,
+   "score": 24.810572294,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1856,
+   "score": 24.810572294,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1857,
+   "score": 24.810572294,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1858,
+   "score": 24.810572294,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1859,
+   "score": 24.810572294,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1860,
+   "score": 24.810572294,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1861,
+   "score": 24.810572294,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1862,
+   "score": 24.810572294,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1863,
+   "score": 24.810572294,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1864,
+   "score": 24.810572294,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1865,
+   "score": 24.810572294,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1866,
+   "score": 24.810471858,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1867,
+   "score": 24.810471858,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1868,
+   "score": 24.810471858,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1869,
+   "score": 24.810471858,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1870,
+   "score": 24.810471858,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1871,
+   "score": 24.810832076,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1872,
+   "score": 24.808645808,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1873,
+   "score": 24.808645808,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1874,
+   "score": 24.808645808,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1875,
+   "score": 24.808645808,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1876,
+   "score": 24.808645808,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1877,
+   "score": 24.808645808,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1878,
+   "score": 24.808226657,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1879,
+   "score": 24.808226657,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1880,
+   "score": 24.808476651,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1881,
+   "score": 24.808540604,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1882,
+   "score": 24.808540604,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1883,
+   "score": 24.808540604,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1884,
+   "score": 24.808540604,
+   "best_score": 24.806738446
+  },
+  {
+   "iteration": 1885,
+   "score": 24.806337637,
+   "best_score": 24.806337637
+  },
+  {
+   "iteration": 1886,
+   "score": 24.806337637,
+   "best_score": 24.806337637
+  },
+  {
+   "iteration": 1887,
+   "score": 24.806337637,
+   "best_score": 24.806337637
+  },
+  {
+   "iteration": 1888,
+   "score": 24.806414737,
+   "best_score": 24.806337637
+  },
+  {
+   "iteration": 1889,
+   "score": 24.806414737,
+   "best_score": 24.806337637
+  },
+  {
+   "iteration": 1890,
+   "score": 24.806414737,
+   "best_score": 24.806337637
+  },
+  {
+   "iteration": 1891,
+   "score": 24.806414737,
+   "best_score": 24.806337637
+  },
+  {
+   "iteration": 1892,
+   "score": 24.806095373,
+   "best_score": 24.806095373
+  },
+  {
+   "iteration": 1893,
+   "score": 24.806095373,
+   "best_score": 24.806095373
+  },
+  {
+   "iteration": 1894,
+   "score": 24.806449393,
+   "best_score": 24.806095373
+  },
+  {
+   "iteration": 1895,
+   "score": 24.806449393,
+   "best_score": 24.806095373
+  },
+  {
+   "iteration": 1896,
+   "score": 24.806497054,
+   "best_score": 24.806095373
+  },
+  {
+   "iteration": 1897,
+   "score": 24.806497054,
+   "best_score": 24.806095373
+  },
+  {
+   "iteration": 1898,
+   "score": 24.806497054,
+   "best_score": 24.806095373
+  },
+  {
+   "iteration": 1899,
+   "score": 24.806501855,
+   "best_score": 24.806095373
+  },
+  {
+   "iteration": 1900,
+   "score": 24.80609294,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1901,
+   "score": 24.80609294,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1902,
+   "score": 24.80609294,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1903,
+   "score": 24.80609294,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1904,
+   "score": 24.80609294,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1905,
+   "score": 24.80609294,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1906,
+   "score": 24.806221661,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1907,
+   "score": 24.806221661,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1908,
+   "score": 24.806221661,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1909,
+   "score": 24.806221661,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1910,
+   "score": 24.806221661,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1911,
+   "score": 24.806221661,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1912,
+   "score": 24.806119591,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1913,
+   "score": 24.806152676,
+   "best_score": 24.80609294
+  },
+  {
+   "iteration": 1914,
+   "score": 24.806085641,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1915,
+   "score": 24.806085641,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1916,
+   "score": 24.806085641,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1917,
+   "score": 24.806085641,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1918,
+   "score": 24.806085641,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1919,
+   "score": 24.806085641,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1920,
+   "score": 24.806592523,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1921,
+   "score": 24.806592523,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1922,
+   "score": 24.806592523,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1923,
+   "score": 24.806642658,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1924,
+   "score": 24.807108515,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1925,
+   "score": 24.807108515,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1926,
+   "score": 24.807108515,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1927,
+   "score": 24.807108515,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1928,
+   "score": 24.807108515,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1929,
+   "score": 24.807108515,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1930,
+   "score": 24.806228138,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1931,
+   "score": 24.806228138,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1932,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1933,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1934,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1935,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1936,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1937,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1938,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1939,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1940,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1941,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1942,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1943,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1944,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1945,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1946,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1947,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1948,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1949,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1950,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1951,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1952,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1953,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1954,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1955,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1956,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1957,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1958,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1959,
+   "score": 24.806426259,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1960,
+   "score": 24.806400173,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1961,
+   "score": 24.806400173,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1962,
+   "score": 24.806400173,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1963,
+   "score": 24.806400173,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1964,
+   "score": 24.806400173,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1965,
+   "score": 24.806400173,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1966,
+   "score": 24.806213976,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1967,
+   "score": 24.806213976,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1968,
+   "score": 24.806229741,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1969,
+   "score": 24.806229741,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1970,
+   "score": 24.806229741,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1971,
+   "score": 24.806229741,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1972,
+   "score": 24.806229741,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1973,
+   "score": 24.806161475,
+   "best_score": 24.806085641
+  },
+  {
+   "iteration": 1974,
+   "score": 24.806055466,
+   "best_score": 24.806055466
+  },
+  {
+   "iteration": 1975,
+   "score": 24.806057923,
+   "best_score": 24.806055466
+  },
+  {
+   "iteration": 1976,
+   "score": 24.806057923,
+   "best_score": 24.806055466
+  },
+  {
+   "iteration": 1977,
+   "score": 24.806057923,
+   "best_score": 24.806055466
+  },
+  {
+   "iteration": 1978,
+   "score": 24.806057923,
+   "best_score": 24.806055466
+  },
+  {
+   "iteration": 1979,
+   "score": 24.806047117,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1980,
+   "score": 24.806047117,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1981,
+   "score": 24.806047117,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1982,
+   "score": 24.806047117,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1983,
+   "score": 24.806047117,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1984,
+   "score": 24.806054289,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1985,
+   "score": 24.806054289,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1986,
+   "score": 24.806054289,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1987,
+   "score": 24.806054289,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1988,
+   "score": 24.806054289,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1989,
+   "score": 24.806054289,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1990,
+   "score": 24.806054289,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1991,
+   "score": 24.806054289,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1992,
+   "score": 24.806054289,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1993,
+   "score": 24.806054289,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1994,
+   "score": 24.806048358,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1995,
+   "score": 24.806048358,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1996,
+   "score": 24.806048358,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1997,
+   "score": 24.806048358,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1998,
+   "score": 24.806048358,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 1999,
+   "score": 24.806048358,
+   "best_score": 24.806047117
+  },
+  {
+   "iteration": 2000,
+   "score": 24.806048358,
+   "best_score": 24.806047117
+  }
+ ],
+ "base_parameters_db": [
+  -2.2863,
+  -2.5596,
+  -2.6441,
+  -2.4898,
+  -2.2488,
+  -1.5002,
+  3.5637,
+  21.5136,
+  36.0
+ ],
+ "residual_db": [
+  -3.2676,
+  -2.9486,
+  -2.9094,
+  -3.4651,
+  -3.6505,
+  -3.1399,
+  -3.4082,
+  -2.9934,
+  -3.1592,
+  -3.6105,
+  -3.1973,
+  -2.9545,
+  -3.532,
+  -2.9542,
+  -3.03,
+  -3.676,
+  -3.0402,
+  -3.1751,
+  -3.7165,
+  -3.1127,
+  -3.1352,
+  -3.6631,
+  -2.9537,
+  -3.0082,
+  -3.0054,
+  -3.5728,
+  -3.4804,
+  -3.3477,
+  -2.727,
+  -2.7848,
+  -3.3658,
+  -2.9002,
+  -3.5486,
+  -3.4206,
+  -3.5482,
+  -3.1987,
+  -2.589,
+  -2.2103,
+  -2.4779,
+  -3.2544,
+  -3.1324,
+  -3.0704,
+  -2.7585,
+  -3.0916,
+  -2.5747,
+  -1.9317,
+  -2.1308,
+  -2.938,
+  -2.7693,
+  -3.1458,
+  -2.8071,
+  -2.8424,
+  -3.8895,
+  -3.3602,
+  -3.5403,
+  -4.3882,
+  -5.1479,
+  -5.5773,
+  -5.2016,
+  -6.6437,
+  -6.6861,
+  -5.8973,
+  -2.1823,
+  -2.5039,
+  0.0,
+  -0.4832,
+  -1.2367,
+  -0.8015,
+  -1.2209,
+  -2.0489,
+  -1.5533,
+  2.0299,
+  7.3105
+ ]
+}

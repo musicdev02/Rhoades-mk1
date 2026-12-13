@@ -2,6 +2,14 @@
 
 ## 2026-12-13 — Voicing calibration, standalone affordances and VST3 portability
 
+- Register-scaled the mechanical keybed thump in the pickup path
+  (`1 − 0.8·reg`) and re-ran two 2000-iteration campaigns. Top-octave attack
+  brightness roughly triples at the worst keys (key 99 / velocity 0.50:
+  0.104 → 0.270), and static level spread falls to 4.8 dB full compass and
+  1.9 dB through E6. Soft-velocity spread is 18.1 dB, a tradeoff documented in
+  [the velocity audit](docs/validation/velocity-audit-20261213.md). Synthetic
+  proxies only, not physical fidelity.
+
 - Added a reproducible listening-test pack generator and browser A/B harness:
   36 register/velocity/preset renders, 3 performance phrases, matching MIDI,
   a hashed manifest and blind preference voting with CSV export. The WAVs stay
