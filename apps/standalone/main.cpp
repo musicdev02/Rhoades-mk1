@@ -572,6 +572,11 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
 
     int dragging_knob = -1;
     int focused_knob = -1;
+    int hovered_knob = -1;
+    bool help_open = false;
+    std::array<float, 2> meter_hold{};
+    std::array<int, 2> meter_hold_age{};
+    std::array<bool, 2> meter_clip{};
     mark_i_ui::KnobDrag knob_drag;
     rhodes::AuditionDrag audition_drag;
     const auto play_mouse = [&](int note, double velocity) {
@@ -640,7 +645,7 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
         cairo_fill(cr);
 
         draw_text(22, 34, "FENDER RHODES  MARK I", 20.0, 0.95, 0.89, 0.76, true);
-        draw_text(22, 54, "STANDALONE 73  |  QWERTY: Z-M / Q-I  |  SPACE: SUSTAIN", 10.5, 0.65, 0.61, 0.53);
+        draw_text(22, 54, "STANDALONE 73  |  QWERTY: Z-M / Q-I  |  SPACE: SUSTAIN  |  F1: HELP", 10.5, 0.65, 0.61, 0.53);
 
         // Preset box
         cairo_set_source_rgb(cr, 0.06, 0.065, 0.075);
@@ -691,6 +696,11 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
                 cairo_set_line_width(cr, 1.5);
                 cairo_arc(cr, k.cx, k.cy, 23.0, 0, 2.0 * std::numbers::pi);
                 cairo_stroke(cr);
+            } else if (hovered_knob == static_cast<int>(i)) {
+                cairo_set_source_rgba(cr, 0.97, 0.73, 0.28, 0.55);
+                cairo_set_line_width(cr, 1.0);
+                cairo_arc(cr, k.cx, k.cy, 24.5, 0, 2.0 * std::numbers::pi);
+                cairo_stroke(cr);
             }
             cairo_set_source_rgb(cr, 0.22, 0.23, 0.25);
             cairo_arc(cr, k.cx, k.cy, 16.0, 0, 2.0 * std::numbers::pi);
@@ -712,6 +722,31 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
             draw_text(k.cx - extents.width * 0.5 - extents.x_bearing, k.cy - 28,
                       readout, 9.0, 0.67, 0.64, 0.57, false);
             draw_text(k.cx - 24, k.cy + 36, k.label, 9.5, 0.85, 0.83, 0.78, true);
+        }
+
+        // Hover affordance: full control name and formatted value near the knob.
+        if (hovered_knob >= 0 && !browsing && !touch_open && !help_open) {
+            const auto& hovered = knobs[static_cast<std::size_t>(hovered_knob)];
+            char value[24]{};
+            rhodes::mark_i_continuous_text(value, sizeof(value), hovered.param,
+                                           params.get_normalized(hovered.param));
+            const std::string tip =
+                std::string(rhodes::kMarkIParamTable[static_cast<std::size_t>(hovered.param)].name) +
+                "  " + value;
+            cairo_select_font_face(cr, "Sans", CAIRO_FONT_SLANT_NORMAL, CAIRO_FONT_WEIGHT_NORMAL);
+            cairo_set_font_size(cr, 9.5);
+            cairo_text_extents_t tip_extents{};
+            cairo_text_extents(cr, tip.c_str(), &tip_extents);
+            const double tip_x = hovered.cx - tip_extents.width * 0.5 - 7.0;
+            const double tip_y = hovered.cy + 44.0;
+            cairo_set_source_rgba(cr, 0.04, 0.045, 0.055, 0.94);
+            cairo_rectangle(cr, tip_x, tip_y, tip_extents.width + 14.0, 17.0);
+            cairo_fill(cr);
+            cairo_set_source_rgb(cr, 0.55, 0.47, 0.32);
+            cairo_set_line_width(cr, 0.8);
+            cairo_rectangle(cr, tip_x, tip_y, tip_extents.width + 14.0, 17.0);
+            cairo_stroke(cr);
+            draw_text(tip_x + 7.0, tip_y + 12.0, tip.c_str(), 9.5, 0.93, 0.88, 0.76);
         }
 
         const auto draw_lamp = [&](double x, double y, double amount) {
@@ -764,16 +799,38 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
         // Keep the output meters on the rail, away from the Browse button.
         constexpr double meter_x = 883, meter_w = 137;
         draw_text(823, 399, "OUTPUT", 9.0, 0.92, 0.84, 0.70, true);
-        const auto draw_meter = [&](double y, float peak) {
+        const std::array<float, 2> meter_peak{
+            host.peak_l.load(std::memory_order_relaxed),
+            host.peak_r.load(std::memory_order_relaxed)};
+        const auto draw_meter = [&](double y, float peak, std::size_t channel) {
+            if (peak > meter_hold[channel] || meter_hold_age[channel] > 40) {
+                meter_hold[channel] = peak;
+                meter_hold_age[channel] = 0;
+            } else {
+                ++meter_hold_age[channel];
+            }
+            if (peak >= 0.999f) { meter_clip[channel] = true; }
             cairo_set_source_rgb(cr, 0.07, 0.08, 0.09);
             cairo_rectangle(cr, meter_x, y, meter_w, 5);
             cairo_fill(cr);
-            cairo_set_source_rgb(cr, 0.22, 0.82, 0.42);
-            cairo_rectangle(cr, meter_x, y, meter_w * standalone::meter_fraction(peak), 5);
+            const double level = standalone::meter_fraction(peak);
+            cairo_set_source_rgb(cr, level > 0.92 ? 0.92 : 0.22, level > 0.92 ? 0.32 : 0.82,
+                                 level > 0.92 ? 0.22 : 0.42);
+            cairo_rectangle(cr, meter_x, y, meter_w * level, 5);
             cairo_fill(cr);
+            cairo_set_source_rgba(cr, 0.96, 0.86, 0.58, 0.85);
+            cairo_rectangle(cr, meter_x + meter_w * standalone::meter_fraction(meter_hold[channel]),
+                            y, 1.5, 5);
+            cairo_fill(cr);
+            if (meter_clip[channel]) {
+                cairo_set_source_rgb(cr, 0.95, 0.25, 0.20);
+                cairo_rectangle(cr, meter_x - 5, y, 3, 5);
+                cairo_fill(cr);
+            }
+            meter_hold[channel] *= 0.995f;
         };
-        draw_meter(390, host.peak_l.load(std::memory_order_relaxed));
-        draw_meter(397, host.peak_r.load(std::memory_order_relaxed));
+        draw_meter(390, meter_peak[0], 0);
+        draw_meter(397, meter_peak[1], 1);
 
         // 73-Key Keyboard
         const double kw = kb_rect.w / static_cast<double>(kMarkIWhiteKeys);
@@ -888,6 +945,46 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
                 }
             }
         }
+        if (help_open) {
+            const Rect help_panel{190, 92, 660, 380};
+            cairo_set_source_rgba(cr, 0.01, 0.01, 0.018, 0.80);
+            cairo_rectangle(cr, 0, 68, kW, kH - 68);
+            cairo_fill(cr);
+            draw_panel(help_panel.x, help_panel.y, help_panel.w, help_panel.h, "KEYBOARD & MOUSE");
+            const auto line = [&](double x, double y, const char* text, bool heading = false) {
+                draw_text(x, y, text, heading ? 10.5 : 10.0,
+                          heading ? 0.92 : 0.86, heading ? 0.74 : 0.83,
+                          heading ? 0.40 : 0.78, heading);
+            };
+            constexpr double left = 212, right = 530;
+            double y = 132;
+            line(left, y, "PLAY", true);
+            line(left, y += 18, "Z-M / Q-I rows   Play notes");
+            line(left, y += 15, "Space (hold)     Sustain pedal");
+            line(left, y += 15, "- / =            Octave down / up");
+            line(left, y += 15, "Left / Right     Previous / next preset");
+            line(left, y += 28, "KNOBS", true);
+            line(left, y += 18, "Drag             Adjust");
+            line(left, y += 15, "Shift + drag     Fine");
+            line(left, y += 15, "Ctrl + click     Reset to preset");
+            line(left, y += 15, "Mouse wheel      Step");
+            line(left, y += 15, "Tab / arrows     Focus / adjust");
+            y = 132;
+            line(right, y, "PRESETS", true);
+            line(right, y += 18, "F2               Browse");
+            line(right, y += 15, "F3               Favorite");
+            line(right, y += 15, "F4               Favorites only");
+            line(right, y += 15, "F5               Style filter");
+            line(right, y += 15, "Enter            Load");
+            line(right, y += 15, "Esc              Close / quit");
+            line(right, y += 28, "USER SOUNDS", true);
+            line(right, y += 18, "Ctrl-S / Ctrl-O  Save / load");
+            line(right, y += 15, "1-4              User slot");
+            line(right, y += 28, "WINDOW", true);
+            line(right, y += 18, "Resize           Scales the panel");
+            line(right, y += 15, "F1               This help");
+            draw_text(212, 446, "CLICK ANYWHERE OR PRESS F1 TO CLOSE", 10.0, 0.70, 0.66, 0.58, true);
+        }
         cairo_restore(cr);
         XFlush(dpy);
     };
@@ -932,6 +1029,10 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
             } else if (ev.type == ButtonPress && ev.xbutton.button == 1) {
                 const auto point = panel_view.to_panel(ev.xbutton.x, ev.xbutton.y);
                 if (!panel_view.contains(point)) { continue; }
+                if (help_open) {
+                    help_open = false;
+                    continue;
+                }
                 const auto [px, py] = point;
                 focused_knob = -1;
                 if (browsing) {
@@ -1046,6 +1147,17 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
                     y < row_top + row_height * static_cast<double>(matches.size())) {
                     selected_row = static_cast<std::size_t>((y - row_top) / row_height);
                 }
+            } else if (ev.type == MotionNotify && !(ev.xmotion.state & Button1Mask)) {
+                const auto point = panel_view.to_panel(ev.xmotion.x, ev.xmotion.y);
+                hovered_knob = -1;
+                if (!browsing && !touch_open && !help_open && panel_view.contains(point)) {
+                    for (std::size_t i = 0; i < knobs.size(); ++i) {
+                        if (knobs[i].hit.contains(point.x, point.y)) {
+                            hovered_knob = static_cast<int>(i);
+                            break;
+                        }
+                    }
+                }
             } else if (ev.type == MotionNotify && (ev.xmotion.state & Button1Mask)) {
                 if (touch_drag) {
                     set_touch_from_y(panel_view.to_panel(ev.xmotion.x, ev.xmotion.y).y);
@@ -1079,6 +1191,10 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
                 shortcut_down.fill(false);
             } else if (ev.type == KeyPress) {
                 const KeySym ks = XLookupKeysym(&ev.xkey, 0);
+                if (help_open) {
+                    if (ks == XK_F1 || ks == XK_question || ks == XK_Escape) { help_open = false; }
+                    continue;
+                }
                 const bool user_shortcut = !browsing && !touch_open &&
                     (ev.xkey.state & ControlMask) && (ks == XK_s || ks == XK_o);
                 if (user_shortcut || ks == XK_F2 || (browsing && (ks == XK_F3 || ks == XK_F4 || ks == XK_F5))) {
@@ -1155,6 +1271,11 @@ int run_linux_x11_gui(StandaloneHost& host, bool smoke_test_exit) {
                                                            ks == XK_Up ? 1.0 : -1.0, fine);
                         host.engine.set_param(id, target);
                     }
+                } else if (ks == XK_F1 || ks == XK_question) {
+                    help_open = true;
+                    dragging_knob = -1;
+                    focused_knob = -1;
+                    hovered_knob = -1;
                 } else if (ks == XK_Escape) { host.running.store(false); }
                 else if (ks == XK_space) {
                     std::lock_guard<std::mutex> lock(host.mutex);
