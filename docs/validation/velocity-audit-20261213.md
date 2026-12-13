@@ -204,6 +204,16 @@ encode these actual limits.
 Evidence: `voice-residual-cf2-20261213.json`, `velocity-scan-cf2-20261213.json`,
 `velocity-trim-cf2-20261213.json` and `voice-scan-cf2-final-20261213.json`.
 
+### Isolated rig outlier at key 97
+
+The held-out preset 7 full-compass aggregate is dominated by key 97
+(−40.8 dB) against key 100 (−13.8 dB). Removing effects one at a time does
+not recover it: dry −39.0 dB, no chorus −40.8, no phaser −40.8, no reverb
+−40.3, no vibrato −39.8, direct DI −40.5. It is therefore a tine-mode null at
+that key and velocity, not an effect notch. The bounded residual table cannot
+absorb it (it would need roughly +20 dB), so it remains an open model-level
+item alongside the other narrow top-octave nulls.
+
 ## Verification
 
 - Core CTests after the final velocity-response calibration: **219/219 passed**.
