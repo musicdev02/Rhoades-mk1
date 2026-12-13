@@ -167,11 +167,11 @@ public:
 // sort decreasing offsets and erase duplicate points before the plugin sees them.
 template<class Interface>
 struct HostObject : Interface {
-    sdk::tresult PLUGIN_API queryInterface(const sdk::TUID iid, void** object) override {
+    sdk::tresult PLUGIN_API queryInterface(const sdk::TUID requested_iid, void** object) override {
         if (object == nullptr) { return sdk::kInvalidArgument; }
         *object = nullptr;
-        if (sdk::FUnknownPrivate::iidEqual(iid, Interface::iid) ||
-            sdk::FUnknownPrivate::iidEqual(iid, sdk::FUnknown::iid)) {
+        if (sdk::FUnknownPrivate::iidEqual(requested_iid, Interface::iid) ||
+            sdk::FUnknownPrivate::iidEqual(requested_iid, sdk::FUnknown::iid)) {
             *object = static_cast<Interface*>(this);
             return sdk::kResultOk;
         }

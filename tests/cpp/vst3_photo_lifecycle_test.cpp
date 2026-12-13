@@ -84,19 +84,19 @@ public:
     unsigned mark_i_velocity_edits = 0;
     std::vector<Stage> order;
 
-    sdk::tresult PLUGIN_API queryInterface(const sdk::TUID iid, void** object) override {
+    sdk::tresult PLUGIN_API queryInterface(const sdk::TUID requested_iid, void** object) override {
         if (!object) { return sdk::kInvalidArgument; }
         *object = nullptr;
-        if (sdk::FUnknownPrivate::iidEqual(iid, sdk::IPlugFrame::iid)) {
+        if (sdk::FUnknownPrivate::iidEqual(requested_iid, sdk::IPlugFrame::iid)) {
             *object = static_cast<sdk::IPlugFrame*>(this);
-        } else if (sdk::FUnknownPrivate::iidEqual(iid, linux_api::IRunLoop::iid)) {
+        } else if (sdk::FUnknownPrivate::iidEqual(requested_iid, linux_api::IRunLoop::iid)) {
             *object = static_cast<linux_api::IRunLoop*>(this);
-        } else if (sdk::FUnknownPrivate::iidEqual(iid, vst::IComponentHandler::iid)) {
+        } else if (sdk::FUnknownPrivate::iidEqual(requested_iid, vst::IComponentHandler::iid)) {
             *object = static_cast<vst::IComponentHandler*>(this);
-        } else if (sdk::FUnknownPrivate::iidEqual(iid, vst::IComponentHandler2::iid)) {
+        } else if (sdk::FUnknownPrivate::iidEqual(requested_iid, vst::IComponentHandler2::iid)) {
             *object = static_cast<vst::IComponentHandler2*>(this);
         } else {
-            return HostApplication::queryInterface(iid, object);
+            return HostApplication::queryInterface(requested_iid, object);
         }
         addRef();
         return sdk::kResultOk;

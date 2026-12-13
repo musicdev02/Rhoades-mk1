@@ -156,7 +156,7 @@ struct Host : ProcessorHost<Sample, frames + 2> {
     static constexpr Sample sentinel = Sample{0.3125};
     static constexpr sdk::uint64 sentinel_flags = 0x123456789abcdef0ULL;
 
-    explicit Host(sdk::int32 channels) : width(channels) {
+    explicit Host(sdk::int32 channel_count) : width(channel_count) {
         require(this->processor.setProcessing(false) == sdk::kResultOk &&
                 this->processor.setActive(false) == sdk::kResultOk, "suspend transaction host");
         auto arrangement = width == 1 ? vst::SpeakerArr::kMono : vst::SpeakerArr::kStereo;

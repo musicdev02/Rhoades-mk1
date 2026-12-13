@@ -121,11 +121,11 @@ void require(bool condition, std::string_view message) {
 template<class Interface> struct HostObject : Interface {
     sdk::uint32 PLUGIN_API addRef() override { return 1; }
     sdk::uint32 PLUGIN_API release() override { return 1; }
-    sdk::tresult PLUGIN_API queryInterface(const sdk::TUID iid, void** object) override {
-        if (iid == nullptr || object == nullptr) { return sdk::kInvalidArgument; }
+    sdk::tresult PLUGIN_API queryInterface(const sdk::TUID requested_iid, void** object) override {
+        if (requested_iid == nullptr || object == nullptr) { return sdk::kInvalidArgument; }
         *object = nullptr;
-        if (sdk::FUnknownPrivate::iidEqual(iid, Interface::iid) ||
-            sdk::FUnknownPrivate::iidEqual(iid, sdk::FUnknown::iid)) {
+        if (sdk::FUnknownPrivate::iidEqual(requested_iid, Interface::iid) ||
+            sdk::FUnknownPrivate::iidEqual(requested_iid, sdk::FUnknown::iid)) {
             *object = static_cast<Interface*>(this);
             return sdk::kResultOk;
         }
