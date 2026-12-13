@@ -37,15 +37,34 @@ where the raw model has narrow response nulls; the smooth nine-point curve
 cannot follow them. Those keys are documented as a remaining limitation rather
 than hidden by the aggregate.
 
+## Residual refinement
+
+A second 2000-iteration campaign (greedy coordinate descent, same seed) then
+optimized one bounded residual point per key (±6 dB) on top of the smooth curve,
+using the already-voiced scan. Its objective adds a second-difference smoothness
+penalty and a small magnitude penalty so that narrow nulls are corrected without
+turning the table into an arbitrary EQ.
+
+| Measurement | After base campaign | After residual campaign |
+|---|---|---|
+| Full-compass level spread (E1–E7) | 16.9 dB | **9.2 dB** |
+| Level spread through E6 (keys 28–88) | 3.9 dB | **3.1 dB** |
+| Proxy objective | 7.073 | **0.792** |
+
+The residual is largest around G#6/D#7 (+6.0/+3.5 dB), where the raw model has
+narrow response dips, and trims several keys around C6/C7 by 3–4 dB.
+
 ## Artifacts
 
 - `docs/validation/voice-scan-20261213.json` — per-key features of the
   unvoiced engine (captured before the gain was integrated).
 - `docs/validation/voice-calibration-20261213.json` — all 2000 iteration
   records, the seed, bounds and winning parameters.
+- `docs/validation/voice-residual-20261213.json` — the 2000 residual iteration
+  records and the final per-key table.
 - `include/rhodes/mark_i_voicing.hpp` — generated curve used by the engine.
 - `tests/cpp/mark_i_engine_test.cpp` — `test_keyboard_voicing_balance` asserts
-  the ≤6 dB spread through G5 and the ≤20 dB full-compass bound.
+  the ≤5 dB spread through G5 and the ≤12 dB full-compass bound.
 
 ## Reproduction
 
@@ -73,5 +92,6 @@ python3 tools/voice_calibration.py emit \
   instrument data.
 - The scan uses one velocity and one factory preset; velocity-dependent and
   effect-chain interactions are covered only by existing regression tests.
-- Narrow per-key nulls in the top octave remain; a future per-key residual or
-  a pickup-network correction would be needed to address them.
+- A 9.2 dB spread remains, concentrated in the top octave. The residual table
+  is a bounded correction of narrow model dips, not a physical explanation of
+  them; a pickup-network or contact-time correction would be the proper fix.

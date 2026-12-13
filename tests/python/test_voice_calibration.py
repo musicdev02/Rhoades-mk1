@@ -36,6 +36,30 @@ class VoiceCalibrationTests(unittest.TestCase):
             self.assertGreaterEqual(value, calibration.GAIN_MIN_DB)
             self.assertLessEqual(value, calibration.GAIN_MAX_DB)
 
+    def test_residual_optimizer_reduces_spread(self):
+        levels = [-26.0 + 0.4 * math.sin(i * 0.3) for i in range(73)]
+        levels[92 - 28] -= 12.0  # isolated top-octave null
+        result = calibration.optimize_residual(levels, iterations=2000, seed=3)
+        self.assertLess(result["best_score"], result["initial_score"])
+        self.assertEqual(len(result["residual_db"]), calibration.RESIDUAL_POINTS)
+        for value in result["residual_db"]:
+            self.assertGreaterEqual(value, calibration.RESIDUAL_MIN_DB)
+            self.assertLessEqual(value, calibration.RESIDUAL_MAX_DB)
+        corrected = levels[92 - 28] + result["residual_db"][92 - 28]
+        self.assertGreater(corrected, levels[92 - 28] + 2.0)
+
+    def test_residual_rejects_wrong_key_count(self):
+        with self.assertRaises(ValueError):
+            calibration.optimize_residual([0.0] * 72, iterations=10)
+
+    def test_emitted_header_contains_residual_sum(self):
+        base = [0.0] * calibration.CONTROL_POINTS
+        residual = [0.0] * calibration.RESIDUAL_POINTS
+        header = calibration._emit_header(base, residual)
+        self.assertIn("kMarkIVoiceResidualDb", header)
+        self.assertIn("return base + kMarkIVoiceResidualDb", header)
+        self.assertNotIn("kMarkIVoiceResidualDb", calibration._emit_header(base))
+
     def test_optimizer_rejects_empty_input(self):
         with self.assertRaises(ValueError):
             calibration.optimize([], iterations=10)

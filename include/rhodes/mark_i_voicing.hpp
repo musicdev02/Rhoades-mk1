@@ -9,6 +9,10 @@ namespace rhodes {
 inline constexpr std::size_t kMarkIVoiceGainPointCount = 9;
 inline constexpr double kMarkIVoiceGainDb[kMarkIVoiceGainPointCount] = {-2.2863, -2.5596, -2.6441, -2.4898, -2.2488, -1.5002, 3.5637, 21.5136, 36.0000};
 
+inline constexpr std::size_t kMarkIVoiceResidualCount = 73;
+inline constexpr double kMarkIVoiceResidualDb[kMarkIVoiceResidualCount] = {
+    -1.5400, -1.1896, -1.2300, -1.7233, -1.8595, -1.4782, -1.5616, -1.2927, -1.4203, -1.7898, -1.4937, -1.2996, -1.6472, -1.2593, -1.3427, -1.8401, -1.4139, -1.4986, -1.8794, -1.4657, -1.4717, -1.7755, -1.2482, -1.2418, -1.3399, -1.7824, -1.7419, -1.5502, -1.0684, -1.1187, -1.5387, -1.2952, -1.7534, -1.7379, -1.7970, -1.4528, -0.9735, -0.6595, -0.9050, -1.5309, -1.4937, -1.4334, -1.2429, -1.4576, -0.9963, -0.4579, -0.6484, -1.4055, -1.4240, -1.7413, -1.5362, -1.6770, -2.4168, -2.1415, -2.4481, -3.2859, -3.8774, -3.6408, -2.5946, -4.1898, -4.2996, -3.1767, -0.6605, 2.3994, 6.0000, 5.5168, 0.7203, -2.5221, -4.2564, -3.7992, -0.5652, 3.4539, 2.2205};
+
 // Smooth per-key voicing gain across the 73-key compass (E1..E7).
 // Interpolates the calibrated control points; key 0 is MIDI 28.
 [[nodiscard]] constexpr double mark_i_voice_gain_db(std::size_t key) noexcept {
@@ -19,8 +23,10 @@ inline constexpr double kMarkIVoiceGainDb[kMarkIVoiceGainPointCount] = {-2.2863,
     std::size_t index = static_cast<std::size_t>(position);
     if (index >= last) { index = last - 1; }
     const double fraction = position - static_cast<double>(index);
-    return kMarkIVoiceGainDb[index] +
-           fraction * (kMarkIVoiceGainDb[index + 1] - kMarkIVoiceGainDb[index]);
+    const double base = kMarkIVoiceGainDb[index] +
+        fraction * (kMarkIVoiceGainDb[index + 1] - kMarkIVoiceGainDb[index]);
+    const std::size_t clamped = key < kMarkIVoiceResidualCount ? key : kMarkIVoiceResidualCount - 1;
+    return base + kMarkIVoiceResidualDb[clamped];
 }
 
 } // namespace rhodes
