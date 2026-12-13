@@ -98,6 +98,10 @@ add_executable(rhodes_mark_i_performance apps/mark_i_performance.cpp)
 target_link_libraries(rhodes_mark_i_performance PRIVATE rhodes_mark_i)
 rhodes_target_options(rhodes_mark_i_performance)
 
+add_executable(rhodes_mechanical_probe apps/mechanical_probe.cpp)
+target_link_libraries(rhodes_mechanical_probe PRIVATE rhodes_mark_i)
+rhodes_target_options(rhodes_mechanical_probe)
+
 # Offline contact reference stays separate from the bounded audio core.
 add_library(rhodes_contact src/contact_reference.cpp)
 target_include_directories(rhodes_contact PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include")

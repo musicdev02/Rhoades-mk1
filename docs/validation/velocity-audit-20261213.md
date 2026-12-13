@@ -94,6 +94,36 @@ keys whose base level is flat between steps. The audit therefore allows at
 most 2 dB of local inversion while requiring at least 8 dB of overall
 soft-to-hard dynamics. Further work needs a model-level fix, not more trim.
 
+## Model-level next target
+
+A probe of the brightness proxy at the worst top-octave keys shows that the
+keybed thump mode, not the pickup gain, dominates the remaining dips. Holding
+the note and velocity fixed and varying only the `Mechanical` (thump) control:
+
+| Key / velocity | thump 0.00 | thump 0.35 (default) | thump 1.00 |
+|---|---|---|---|
+| 96 / 0.50 | 0.091 | 0.043 | 0.029 |
+| 96 / 0.75 | 0.216 | 0.125 | 0.066 |
+| 99 / 0.50 | 0.214 | 0.104 | 0.056 |
+| 99 / 0.75 | 0.121 | 0.054 | 0.036 |
+| 100 / 0.50 | 0.166 | 0.073 | 0.042 |
+| 100 / 0.75 | 0.050 | 0.029 | 0.029 |
+
+The thump is a mechanical mode summed into the magnetic pickup path with a
+register-independent weight. A real treble hammer is lighter and couples far
+less keybed noise into the pickup. The next model-level change should therefore
+separate or register-scale the mechanical path and restore tine excitation at
+the nulled velocities; another output trim would only mask it. Key 100 at
+velocity 0.75 stays dark even with the thump removed, so a tine-mode
+cancellation also remains to be explained.
+
+Reproduce with:
+
+```sh
+cmake --build build --target rhodes_mechanical_probe --parallel 2
+./build/rhodes_mechanical_probe
+```
+
 ## Verification
 
 - Core CTests after the velocity trim: **219/219 passed**.
