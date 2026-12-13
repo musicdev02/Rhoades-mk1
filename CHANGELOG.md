@@ -18,7 +18,10 @@
   regression test. Replacing the raised-cosine hammer contact envelope with a
   null-free Gaussian envelope removed the measured level inversions in the top
   octave (4 keys to 0); the brightness proxy still shows narrow top-octave
-  dips. Synthetic proxy measurements only; see
+  dips. Held-out checks at other velocities and two effect rigs confirm the
+  voicing generalizes at medium/hard velocity (E1–E6 spread 5–6 dB) while the
+  soft-velocity top octave remains 8–15 dB below target. Synthetic proxy
+  measurements only; see
   [the velocity audit](docs/validation/velocity-audit-20261213.md).
 - Verified the built Mark I VST3 in Ardour 8.4.0 at 44.1, 48 and 96 kHz with
   the headless `luasession` runner: create and recall both pass, including

@@ -609,6 +609,55 @@ void test_velocity_level_and_brightness_audit() {
     }
 }
 
+void test_voicing_generalizes_across_velocity_and_presets() {
+    rhodes::MarkIEngine engine;
+    require(engine.prepare(48000.0), "prepare held-out voicing");
+    struct Condition { const char* name; double velocity; std::size_t preset; bool dry; };
+    const std::array<Condition, 4> conditions{{
+        {"soft", 0.5, 0, true},
+        {"hard", 1.0, 0, true},
+        {"rig7", 100.0 / 127.0, 7, false},
+        {"rig5", 100.0 / 127.0, 5, false},
+    }};
+    const auto spread = [](const std::vector<double>& values, std::size_t count) {
+        const auto [low, high] = std::minmax_element(values.begin(), values.begin() + count);
+        return *high - *low;
+    };
+    constexpr int frames = 24000; // 0.5 s, matching the offline voicing scan
+    for (const auto& condition : conditions) {
+        auto params = rhodes::kMarkIPresets[condition.preset].params;
+        if (condition.dry) {
+            params.cabinet = rhodes::CabinetMode::DirectDI;
+            params.vibrato_on = false;
+            params.chorus_mix = params.phaser_mix = params.reverb_mix = 0.0;
+        }
+        engine.set_params(params);
+        std::vector<double> levels;
+        for (int note = rhodes::kMarkIMinMidi; note <= rhodes::kMarkIMaxMidi; ++note) {
+            engine.reset();
+            engine.note_on(note, condition.velocity);
+            double sum = 0.0;
+            for (int i = 0; i < frames; ++i) {
+                const auto frame = engine.process_sample();
+                const double mono = 0.5 * (frame.left + frame.right);
+                sum += mono * mono;
+            }
+            levels.push_back(10.0 * std::log10(sum / frames + 1e-30));
+        }
+        std::vector<double> unvoiced(levels.size());
+        for (std::size_t i = 0; i < levels.size(); ++i) {
+            unvoiced[i] = levels[i] - rhodes::mark_i_voice_gain_db(i);
+        }
+        const double voiced_full = spread(levels, levels.size());
+        const double voiced_e6 = spread(levels, 61);
+        const double raw_full = spread(unvoiced, unvoiced.size());
+        require(voiced_full < 24.0, "held-out full compass stays within 24 dB");
+        require(voiced_e6 < 20.0, "held-out E1-E6 stays within 20 dB");
+        require(raw_full - voiced_full > 15.0, "voicing improves every held-out condition");
+        (void)condition.name;
+    }
+}
+
 } // namespace
 
 int main() {
@@ -631,6 +680,7 @@ int main() {
         test_all_73_keys_and_presets();
         test_keyboard_voicing_balance();
         test_velocity_level_and_brightness_audit();
+        test_voicing_generalizes_across_velocity_and_presets();
         test_velocity_graph_matches_strike_response();
         test_pitch_bend_after_reset_and_reprepare();
         test_half_pedal_decay_is_continuous();

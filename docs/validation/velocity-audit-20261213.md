@@ -35,13 +35,42 @@ not a measured contact force. The brightness proxy still shows narrow dips in
 the top octave for both envelopes; that is recorded as a remaining limitation,
 not hidden by the aggregate.
 
+## Held-out generalization
+
+A second regression (`test_voicing_generalizes_across_velocity_and_presets`)
+renders all 73 keys at conditions that were not used for calibration: soft and
+hard velocity on the dry preset, plus two factory presets with their effects
+rig. Because the applied gain is known exactly, the unvoiced level is
+reconstructed as `voiced level − gain(key)`; it is a derived quantity, not a
+second render.
+
+| Held-out condition | Voiced spread full / E1–E6 | Reconstructed unvoiced full / E1–E6 |
+|---|---|---|
+| velocity 50, preset 0 dry | 22.6 / 18.5 dB | 53.1 / 33.9 dB |
+| velocity 127, preset 0 dry | 16.9 / 5.6 dB | 38.4 / 12.1 dB |
+| velocity 100, preset 7 rig | 14.3 / 5.1 dB | 36.4 / 13.7 dB |
+| velocity 100, preset 5 rig | 11.7 / 5.1 dB | 40.1 / 18.3 dB |
+
+The calibration generalizes well at medium/hard velocity and through the
+effect rigs. The soft-velocity top octave remains the weak case: keys 85–96
+are 8–15 dB below the target at velocity 50, even though the voicing still
+removes more than 30 dB of the raw spread. The regression therefore encodes
+the current validated bounds (full spread < 24 dB, E1–E6 < 20 dB, and > 15 dB
+full-spread improvement per condition) rather than pretending the soft case is
+already even. A velocity-dependent voicing trim is the next candidate fix.
+
 ## Verification
 
 - Core CTests: **219/219 passed**.
 - The exact direct-sine references in `mark_i_engine_test.cpp` were
   re-recorded for this documented envelope change.
-- VST3 host suite and Ardour smoke results for the same source revision are
-  recorded with the commit.
+- VST3 host suite: **380/380 passed** for the same plugin source.
+- Ardour 8.4.0 named-DAW create/recall passes at 44.1/48/96 kHz; see
+  [the Ardour record](ardour-named-daw-20261213.md).
+- A second named host was investigated: Carla and Qtractor are installable on
+  this image, but neither offers a headless MIDI-in/audio-out session path
+  comparable to Ardour's `luasession`. Verifying them requires a manual GUI
+  session, so it remains an open manual step.
 
 ## Limits
 
